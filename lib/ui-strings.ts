@@ -25,6 +25,12 @@ const primary = {
   // Shared tool chrome
   stepOne: "1. Add your audio",
   chooseFile: "Choose file",
+  audioChoose: "Choose an audio file to start.",
+  decoding: "Reading your file…",
+  speedQuick: "Quick pick",
+  waveformLabel: "Audio waveform",
+  selectionStart: "Selection start",
+  selectionEnd: "Selection end",
   dragHint: "or drop it here",
   dropHere: "Drop it to load",
   fileTypes: "MP3, WAV, M4A, OGG or FLAC · up to {limit}",

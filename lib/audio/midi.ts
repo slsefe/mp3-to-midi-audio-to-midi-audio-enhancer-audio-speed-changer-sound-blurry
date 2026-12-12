@@ -150,3 +150,21 @@ export function renderNotes(notes: readonly Note[], seconds: number, rate = 2205
   }
   return out;
 }
+
+/** Save transcribed notes as a .mid file; accepts either note shape. */
+export function downloadMidi(notes: readonly (Note | { pitch: number; start: number; end: number; velocity?: number })[], filename: string): void {
+  const midiNotes = notes.map((note) => ({
+    midi: "midi" in note ? note.midi : note.pitch,
+    start: note.start,
+    end: note.end,
+    velocity: note.velocity ?? 0.8,
+  }));
+  const url = URL.createObjectURL(new Blob([writeMidi(midiNotes) as BlobPart], { type: "audio/midi" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = filename.endsWith(".mid") ? filename : `${filename}.mid`;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}

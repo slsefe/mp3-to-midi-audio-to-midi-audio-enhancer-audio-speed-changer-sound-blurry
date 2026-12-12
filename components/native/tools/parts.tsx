@@ -28,6 +28,8 @@ export function InputId({ id, inputRef }: { id: string; inputRef: RefObject<HTML
   );
 }
 
+export { InputId as FileId };
+
 /** The WAV download, and an MP3 that is encoded in the background once the result exists. */
 export function AudioDownloads({
   t,

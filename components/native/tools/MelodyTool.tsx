@@ -23,4 +23,3 @@ const SCALES: { value: ScaleId; label: string }[] = [
   { value: "dorian", label: "Dorian" },
   { value: "blues", label: "Blues" },
 ];
-const RH-y = 0;

@@ -14,7 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
-- 2026-12-12 · Maker chose build: The last run was blocked before any file was edited: the runner could not download the source bundle (835441 of 1263176 bytes). Resume from there and finish the — why: The engineer did not run out of ability; it ran out of runner. Both reports say nothing was edited because the working copy could not start (source bundle download stalled at 66%, and the next try resumes from there). That is a platform fai (from run_e2e6508b-bac)
+- 2026-12-12 · Maker chose build: Get a working copy and finish the site with the same brief. First, if run_command still refuses because the source download stalls, look for anything that makes — why: The build check excerpt is a setup failure, not a code finding: "source download did not finish in 10 min (received 884594 of 1264033 bytes)". Both the engineer and the repair agent report that run_command refused to start a working copy an (from run_2f0bb48b-e5a)
 - 2026-12-12 · 关键词数据（2026-12-12 提供）：mp3 to midi 月搜索 5.4K、KD 28；audio to midi 4.4K、KD 27；Audio Enhancer 全球 57K、美国 3.6K、KD 69，搜索最多的国家是印度。Audio Speed Changer 和 Sound Blurry（声音变模糊）暂无数据。 — why: 本工作区没有接关键词搜索量工具，这些数字是手工查的，后续调研、选题和页面规划应以它为准，不要再写"未测量"。 (from dijiang:turn_db4d251da7af4c89aaa1)
 
 ## Open issues

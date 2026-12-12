@@ -3,16 +3,31 @@
 
 import { Brand, Footer, Header } from "@/components/Layout";
 import type { SiteConfig } from "@/lib/site-config";
-import { join } from "@/lib/styles";
+import { usePathname } from "next/navigation";
 
-export function SiteHeader({ config, path }: { config: SiteConfig; path: string }) {
-  const link = (href: string, label: string) => (
-    <a key={href} href={href} aria-current={href === path ? "page" : undefined}>{label}</a>
-  );
+export function SiteHeader({ config, path, currentPath }: { config: SiteConfig; path?: string; currentPath?: string }) {
+  const pathname = usePathname();
+  const here = (currentPath ?? path ?? pathname ?? "/").replace(/\/?$/, "/") || "/";
+  const link = (href: string, label: string) => {
+    const target = href.replace(/\/?$/, "/") || "/";
+    return <a key={href} href={href} aria-current={target === here ? "page" : undefined}>{label}</a>;
+  };
   const links = config.nav.map((item) => link(item.href, item.label));
+  const name = brandName;
   return (
     <Header
-      brand={<Brand name={brandName} logo={<BrandMark />} />}
+      brand={
+        <Brand
+          name={name}
+          logo={
+            config.brandLogo ? (
+              <img className="brand-logo" src={config.brandLogo} alt={name} width={28} height={28} />
+            ) : (
+              <BrandMark />
+            )
+          }
+        />
+      }
       links={links}
       menuLabel="Menu"
     />
@@ -22,7 +37,7 @@ export function SiteHeader({ config, path }: { config: SiteConfig; path: string 
 export function SiteFooter({ config }: { config: SiteConfig }) {
   return (
     <Footer smallprint={config.footerNote}>
-      {config.footerGroups.map((group) => (
+      {(config.footerGroups ?? []).map((group) => (
         <div className="ss-footer-col" key={group.title}>
           <h2>{group.title}</h2>
           <ul>

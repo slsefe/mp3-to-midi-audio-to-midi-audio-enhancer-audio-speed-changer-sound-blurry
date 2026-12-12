@@ -23,7 +23,7 @@ const PRESETS: Record<MufflePreset, { cutoff: number; intensity: number; label: 
 type Run = { state: "idle" | "working" | "done" | "error"; percent: number; error: string | null };
 
 export function MuffledAudioTool({ t }: { t: UiStrings }) {
-  const source = useSource();
+  const source = useSource(t);
   const [preset, setPreset] = useState<MufflePreset>("wall");
   const [cutoff, setCutoff] = useState("800");
   const [intensity, setIntensity] = useState("80");
