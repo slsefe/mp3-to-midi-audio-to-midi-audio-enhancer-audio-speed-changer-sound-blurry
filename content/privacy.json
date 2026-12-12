@@ -1,0 +1,114 @@
+{
+  "title": "Privacy Policy – MP3 To MIDI",
+  "description": "What this site keeps: audio stays on your device, contact messages and account details are stored by the site, and payments are handled by Stripe.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains what the site collects when you use its tools, sign in, pay or write to the owner, and how you can have it removed.",
+  "ctas": [
+    {
+      "label": "Go to the converter",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "on-your-device",
+      "title": "Your audio stays with you",
+      "body": "Files you load into the tools are processed by your own browser and are not uploaded or stored by the site.",
+      "items": [
+        {
+          "title": "Recordings",
+          "body": "Songs, voice memos and other audio never reach the site's servers, so it holds no copy to disclose or lose."
+        },
+        {
+          "title": "Generated results",
+          "body": "Cleaned audio, MIDI files and melodies are made on your device and exist only until you download or close the page."
+        },
+        {
+          "title": "Transcription of paid stems",
+          "body": "Separating a song into parts also runs on your device. The plan only counts that you used the feature."
+        }
+      ]
+    },
+    {
+      "id": "what-the-site-stores",
+      "title": "What the site stores",
+      "body": "A small amount of account and message data is kept so that plans and support work.",
+      "items": [
+        {
+          "title": "Account details",
+          "body": "When you sign in with Google, the site receives your email address and name to identify your account and your plan."
+        },
+        {
+          "title": "Usage counts",
+          "body": "The number of uses and minutes against your monthly allowance is recorded per account. The audio itself is not."
+        },
+        {
+          "title": "Contact messages",
+          "body": "What you write in the contact form, with its details, is kept by the site so the owner can answer you."
+        },
+        {
+          "title": "Payment status",
+          "body": "The site records which plan you hold and whether it is active. Card numbers are entered with Stripe and never touch the site."
+        }
+      ]
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices",
+      "body": "You can ask for the data attached to your account to be exported or deleted at any time.",
+      "items": [
+        {
+          "title": "Delete your data",
+          "body": "Write through the [contact form](/contact/) from your account's email and ask for deletion. Account, usage and message records linked to it are removed."
+        },
+        {
+          "title": "Stop using an account",
+          "body": "The free tools work without signing in, in which case no account data is created for you at all."
+        },
+        {
+          "title": "Cookies and local storage",
+          "body": "What the browser stores on your device is listed on the [cookies page](/cookies/)."
+        }
+      ]
+    },
+    {
+      "id": "who-processes",
+      "title": "Who else is involved",
+      "body": "Two services process data on the site's behalf and under their own policies: Google for sign-in and Stripe for payments. The site does not sell personal data or use it for advertising."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "#org",
+        "name": "MP3 To MIDI",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "#site",
+        "url": "https://site.example/",
+        "name": "MP3 To MIDI",
+        "publisher": {
+          "@id": "#org"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://site.example/privacy/",
+        "name": "Privacy Policy",
+        "isPartOf": {
+          "@id": "#site"
+        }
+      }
+    ]
+  }
+}

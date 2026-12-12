@@ -1,0 +1,90 @@
+{
+  "title": "About MP3 To MIDI: Who Runs It and How It Works",
+  "description": "What this site does for musicians and creators, how its tools treat your files, what they leave out, and who runs the site.",
+  "h1": "About",
+  "heroText": "This site is a set of free audio tools for people who work with recordings: musicians who want a song as MIDI notes, podcasters and students cleaning up a voice memo, and anyone who needs a track slowed, muffled or given a fresh melody.",
+  "ctas": [
+    {
+      "label": "Convert a song to MIDI",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-results-are-made",
+      "title": "How a result is made",
+      "body": "Four things decide what you get back from any of them.",
+      "items": [
+        {
+          "title": "What it reads",
+          "body": "An audio file from your device, such as an MP3, WAV, M4A, OGG or FLAC recording, or a section you mark on its waveform."
+        },
+        {
+          "title": "Where it runs",
+          "body": "Conversion, cleanup and speed changes are processed on your own device, so a recent browser such as Chrome, Edge, Firefox or Safari is needed. Very old browsers cannot run the tools."
+        },
+        {
+          "title": "What it returns",
+          "body": "A cleaned or re-timed audio file, or a MIDI file whose notes you can play and read as a piano roll before downloading."
+        },
+        {
+          "title": "What the paid plans add",
+          "body": "Pro and Studio plans add more monthly use and stem separation. Their allowances are on the [pricing page](/pricing)."
+        }
+      ]
+    },
+    {
+      "id": "what-it-leaves-out",
+      "title": "What it leaves out",
+      "body": "The tools are deliberately small. Each does one job and does not imitate a full recording studio.",
+      "items": [
+        {
+          "title": "No sheet music",
+          "body": "Notes come out as MIDI and a piano roll, not as engraved scores. You can open the MIDI file in a notation program to print it."
+        },
+        {
+          "title": "No cloud library",
+          "body": "Files are not saved in an account. When you close the page, the copy in the tool is gone, so download what you want to keep."
+        },
+        {
+          "title": "No multi-track editing",
+          "body": "Timing edits, mixing and plug-ins belong in a digital audio workstation. The [MP3 to MIDI converter](/audio-to-midi/) hands it a file to work with."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it and how to reach them",
+      "body": "The site is run by one independent owner, with no company, studio or team behind it. It is not affiliated with the makers of any audio format, instrument or editing software named on these pages. If a result looks wrong or a feature you need is missing, write through the form on the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "#org",
+        "name": "MP3 To MIDI",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "#site",
+        "url": "https://site.example/",
+        "name": "MP3 To MIDI",
+        "publisher": {
+          "@id": "#org"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://site.example/about/",
+        "name": "About",
+        "isPartOf": {
+          "@id": "#site"
+        }
+      }
+    ]
+  }
+}
