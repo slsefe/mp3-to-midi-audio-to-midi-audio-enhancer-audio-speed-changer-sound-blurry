@@ -111,7 +111,7 @@ export function downloadBlob(blob: Blob, filename: string): void {
 
 export function downloadMidi(notes: MidiNote[], filename: string, options?: MidiOptions): void {
   const bytes = encodeMidi(notes, options);
-  downloadBlob(new Blob([bytes], { type: "audio/midi" }), filename);
+  downloadBlob(new Blob([bytes as unknown as BlobPart], { type: "audio/midi" }), filename);
 }
 
 /** Note name for a MIDI number, e.g. 60 -> "C4". */

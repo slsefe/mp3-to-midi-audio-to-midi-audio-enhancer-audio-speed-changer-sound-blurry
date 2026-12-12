@@ -207,7 +207,7 @@ export function runInWorker(
   op: "speed" | "enhance",
   channels: Channels,
   sampleRate: number,
-  settings: Record<string, number | string>,
+  settings: Record<string, number | string | boolean>,
   onProgress: (percent: number) => void,
 ): Promise<Channels> | null {
   const made = worker();

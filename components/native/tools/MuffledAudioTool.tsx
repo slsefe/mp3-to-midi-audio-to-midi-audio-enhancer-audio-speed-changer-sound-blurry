@@ -23,7 +23,7 @@ const PRESETS: Record<MufflePreset, { cutoff: number; intensity: number; label: 
 type Run = { state: "idle" | "working" | "done" | "error"; percent: number; error: string | null };
 
 export function MuffledAudioTool({ t }: { t: UiStrings }) {
-  const source = useSource();
+  const source = useSource(t);
   const [preset, setPreset] = useState<MufflePreset>("wall");
   const [cutoff, setCutoff] = useState("800");
   const [intensity, setIntensity] = useState("80");
@@ -53,10 +53,10 @@ export function MuffledAudioTool({ t }: { t: UiStrings }) {
     const tick = () => new Promise<void>((resolve) => setTimeout(resolve, 30));
     (async () => {
       try {
-        let audio = source.audio;
+        const audio = source.audio;
         if (!audio) {
-          setRun((r) => ({ ...r, percent: 15 }));
-          audio = await source.decode(file);
+          setRun({ state: "error", percent: 0, error: source.error ?? t.readError });
+          return;
         }
         await tick();
         setRun((r) => ({ ...r, percent: 45 }));
@@ -77,7 +77,7 @@ export function MuffledAudioTool({ t }: { t: UiStrings }) {
 
   return (
     <ToolFrame id="tool" label={t.muffledChoose} state={state} input={<>
-      <SourceField t={t} label={t.muffledChoose} file={source.file} onFile={source.pick} accept={source.accept} disabled={run.state === "working"} />
+      <SourceField t={t} label={t.muffledChoose} file={source.file} onFile={source.pick} accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac,.aac" disabled={run.state === "working"} />
       <FileId id="source" inputRef={source.inputRef} />
       {source.error ? <ErrorLine message={source.error} /> : null}
       <div className="tool-settings">

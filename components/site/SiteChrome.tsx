@@ -3,16 +3,42 @@
 
 import { Brand, Footer, Header } from "@/components/Layout";
 import type { SiteConfig } from "@/lib/site-config";
-import { join } from "@/lib/styles";
+import { usePathname } from "next/navigation";
 
-export function SiteHeader({ config, path }: { config: SiteConfig; path: string }) {
-  const link = (href: string, label: string) => (
-    <a key={href} href={href} aria-current={href === path ? "page" : undefined}>{label}</a>
+export function BrandMark() {
+  return (
+    <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+      <rect width="28" height="28" rx="7" fill="var(--accent, #0c3b38)" />
+      <path d="M8 18.5V8.5l12-2v10" fill="none" stroke="#fff" strokeWidth="2" strokeLinejoin="round" />
+      <circle cx="6" cy="19" r="2.6" fill="#fff" />
+      <circle cx="18" cy="17" r="2.6" fill="#fff" />
+    </svg>
   );
+}
+
+export function SiteHeader({ config, path, currentPath }: { config: SiteConfig; path?: string; currentPath?: string }) {
+  const pathname = usePathname();
+  const here = (currentPath ?? path ?? pathname ?? "/").replace(/\/?$/, "/") || "/";
+  const link = (href: string, label: string) => {
+    const target = href.replace(/\/?$/, "/") || "/";
+    return <a key={href} href={href} aria-current={target === here ? "page" : undefined}>{label}</a>;
+  };
   const links = config.nav.map((item) => link(item.href, item.label));
+  const name = config.brandName;
   return (
     <Header
-      brand={<Brand name={brandName} logo={<BrandMark />} />}
+      brand={
+        <Brand
+          name={name}
+          logo={
+            config.brandLogo ? (
+              <img className="brand-logo" src={config.brandLogo} alt={name} width={28} height={28} />
+            ) : (
+              <BrandMark />
+            )
+          }
+        />
+      }
       links={links}
       menuLabel="Menu"
     />
@@ -22,7 +48,7 @@ export function SiteHeader({ config, path }: { config: SiteConfig; path: string 
 export function SiteFooter({ config }: { config: SiteConfig }) {
   return (
     <Footer smallprint={config.footerNote}>
-      {config.footerGroups.map((group) => (
+      {(config.footerGroups ?? []).map((group) => (
         <div className="ss-footer-col" key={group.title}>
           <h2>{group.title}</h2>
           <ul>
@@ -36,16 +62,3 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
   );
 }
 
-export const brandName = "MP3 To MIDI";
-
-/** A short piano-roll mark: a bar with three notes of different lengths. */
-export function BrandMark() {
-  return (
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <rect width="26" height="26" rx="6" fill="#0c3b38" />
-      <rect x="4" y="5" width="13" height="4" rx="1" fill="#ffd166" />
-      <rect x="8" y="11" width="14" height="4" rx="1" fill="#ffd166" />
-      <rect x="4" y="17" width="8" height="4" rx="1" fill="#ffd166" />
-    </svg>
-  );
-}

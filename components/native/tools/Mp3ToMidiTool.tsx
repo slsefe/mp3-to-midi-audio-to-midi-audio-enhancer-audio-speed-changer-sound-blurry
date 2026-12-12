@@ -17,6 +17,12 @@ import { ErrorLine, Figures, PianoRoll, Progress, ResultShell, SourceField, Tran
 
 type Mode = "whole" | "selection";
 
+/** The transcription's note, in the shape the synth and the MIDI writer of lib/midi take. */
+function toMidi(note: Note) {
+  const any = note as unknown as { pitch?: number; midi?: number; start: number; end: number; velocity?: number };
+  return { pitch: any.pitch ?? any.midi ?? 60, start: any.start, end: any.end, velocity: any.velocity };
+}
+
 export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = "mp3" }: { t: UiStrings; id?: string; label: string; variant?: "mp3" | "audio" }) {
   const source = useSource(t);
   const [mode, setMode] = useState<Mode>("whole");
@@ -36,7 +42,7 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
   const fileError = source.error;
 
   const run = async () => {
-    if (busy) return;
+    if (busy.current) return;
     if (!source.file) {
       source.focusInput();
       return;
@@ -80,7 +86,7 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
       const file = writeMidi(found, bpm);
       const length = mode === "selection" ? end - start : span || audio.duration;
       const bed = audio.channels.length ? silentBed(audio.sampleRate, 0.5) : undefined;
-      const wav = bed && found.length === 0 ? encodeWav(bed, audio.sampleRate) : renderNotesToWav(found, Math.max(length, 0.5), t.notes);
+      const wav = bed && found.length === 0 ? encodeWav(bed, audio.sampleRate) : renderNotesToWav(found.map(toMidi), Math.max(length, 0.5), t.notes);
       setNotes(found);
       setSeconds(length);
       setOutName(name);

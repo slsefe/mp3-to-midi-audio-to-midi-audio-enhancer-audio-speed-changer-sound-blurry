@@ -248,3 +248,10 @@ export function dbToGain(db: number): number {
 export function gainToDb(gain: number): number {
   return gain <= 0 ? -120 : 20 * Math.log10(gain);
 }
+
+// Names the tools and the older helpers import.
+export type Progress = (fraction: number, label?: string) => void;
+export const resample = resampleMono;
+export const Fft = FFT;
+export const highpassCoef = highpassCoefs;
+export const lowpassCoef = lowpassCoefs;

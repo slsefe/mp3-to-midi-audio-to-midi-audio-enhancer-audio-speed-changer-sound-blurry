@@ -1,33 +1,46 @@
+"use client";
+
+// Route path → the page's own interior. Tools keep their native component;
+// every other page is the site's own composition of its approved copy.
+
 import type { ComponentType } from "react";
-import type { Route, SiteConfig } from "../../lib/site-config";
-import type { PageContent } from "../../lib/content";
+import type { NativePageProps } from "./SitePage";
+import { ContactPage, SitePage } from "./SitePage";
+import { uiStringsFor, type UiStrings } from "@/lib/ui-strings";
+import Mp3ToMidiTool from "./tools/Mp3ToMidiTool";
+import { MuffledAudioTool } from "./tools/MuffledAudioTool";
+import { SpeedTool } from "./tools/SpeedTool";
+import { AudioEnhancerTool } from "./tools/AudioEnhancerTool";
+import { MelodyTool } from "./tools/MelodyTool";
 
-// The native authoring agent's route mount point — the one platform file that
-// ships empty on purpose.
-//
-// PageRenderer (pinned platform code) statically imports this registry and,
-// while rendering a primary-language route, looks up nativeRoutes by the
-// route's engine-normalized path (trailing slash: "/", "/pricing/"). On a hit
-// it renders the registered component as the whole page body inside the
-// document shell (head metadata and SEO/schema). Everything visible and every
-// script on the page (skip link, navigation, footer, sign-in, checkout,
-// analytics, ads, the preview notice) is the registered component's own.
-//
-// Authoring contract:
-// - Author route components as sibling files under components/native/ and
-//   register them here; an unregistered component is dead code.
-// - Read every word from the `content` prop (frozen copy) and style through
-//   the design tokens; interactive tool surfaces must call the
-//   capabilityRunners exported by ../../lib/capabilities and satisfy the
-//   data-capability/data-operation attribute contract.
-// - This module must always compile with `nativeRoutes` exported: the default
-//   is an empty map, and an empty map renders the deterministic composition
-//   for every route.
+type ToolProps = { t: UiStrings };
+type Entry = ComponentType<NativePageProps>;
 
-export type NativeRouteProps = {
-  route: Route;
-  content: PageContent;
-  config: SiteConfig;
+function strings(config: NativePageProps["config"]): UiStrings {
+  return uiStringsFor(config.language ?? "en");
+}
+
+function tool(Tool: ComponentType<ToolProps>): Entry {
+  return function ToolPage(props) {
+    return <SitePage {...props} tool={<Tool t={strings(props.config)} />} />;
+  };
+}
+
+function converter(variant: "mp3" | "audio"): Entry {
+  return function ConverterPage(props) {
+    const t = strings(props.config);
+    return <SitePage {...props} tool={<Mp3ToMidiTool t={t} label={props.content.h1} variant={variant} />} />;
+  };
+}
+
+export const nativeRoutes: Record<string, Entry> = {
+  "/": converter("mp3"),
+  "/audio-to-midi": converter("audio"),
+  "/audio-enhancer": tool(AudioEnhancerTool),
+  "/muffled-audio-maker": tool(MuffledAudioTool),
+  "/audio-speed-changer": tool(SpeedTool),
+  "/random-melody-generator": tool(MelodyTool),
+  "/contact": ContactPage,
 };
 
-export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {};
+export const nativeFallback: Entry = SitePage;

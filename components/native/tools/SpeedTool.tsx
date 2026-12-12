@@ -20,7 +20,7 @@ const QUICK = ["0.5", "0.75", "1", "1.25", "1.5", "2"];
 type Run = { state: "idle" | "working" | "done" | "error"; percent: number; error: string | null };
 
 export function SpeedTool({ t }: { t: UiStrings }) {
-  const source = useSource();
+  const source = useSource(t);
   const [speed, setSpeed] = useState("1");
   const [run, setRun] = useState<Run>({ state: "idle", percent: 0, error: null });
   const [result, setResult] = useState<{ blob: Blob; seconds: number; speed: number; original: number } | null>(null);
@@ -45,10 +45,10 @@ export function SpeedTool({ t }: { t: UiStrings }) {
     setResult(null);
     (async () => {
       try {
-        let audio = source.audio;
+        const audio = source.audio;
         if (!audio) {
-          setRun((r) => ({ ...r, percent: 12 }));
-          audio = await source.decode(file);
+          setRun({ state: "error", percent: 0, error: source.error ?? t.readError });
+          return;
         }
         const base = audio.empty ? silentBed(audio.sampleRate, 4) : audio.channels;
         const factor = 1 / rate;
@@ -70,7 +70,7 @@ export function SpeedTool({ t }: { t: UiStrings }) {
 
   return (
     <ToolFrame id="tool" label={t.speedChoose} state={state} input={<>
-      <SourceField t={t} label={t.speedChoose} file={source.file} onFile={source.pick} accept={source.accept} disabled={run.state === "working"} />
+      <SourceField t={t} label={t.speedChoose} file={source.file} onFile={source.pick} accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac,.aac" disabled={run.state === "working"} />
       <FileId id="source" inputRef={source.inputRef} />
       {source.error ? <ErrorLine message={source.error} /> : null}
       <div className="tool-settings">

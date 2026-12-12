@@ -156,8 +156,17 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+import { handleContact } from "./backend/contact.mjs";
+
 export default {
   async fetch(request, env) {
+    const requestUrl = new URL(request.url);
+    if (requestUrl.pathname === "/api/contact" && request.method === "POST") {
+      return handleContact(request, env);
+    }
+    if (requestUrl.pathname === "/api/contact" && request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: { "access-control-allow-origin": requestUrl.origin, "access-control-allow-methods": "POST", "access-control-allow-headers": "content-type" } });
+    }
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const response = await env.ASSETS.fetch(request);

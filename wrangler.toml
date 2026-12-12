@@ -61,3 +61,13 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-ce6a710c-e2b-mp3-to-midi-aud.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "site-81313ed4-db-preview"
+database_id = "a1bc8c68-e302-44c5-b840-5209ebabb92e"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "site-81313ed4-db-prod"
+database_id = "267797a7-5915-4c9e-b34b-9f410c65d79b"

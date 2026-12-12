@@ -28,6 +28,8 @@ export function InputId({ id, inputRef }: { id: string; inputRef: RefObject<HTML
   );
 }
 
+export { InputId as FileId };
+
 /** The WAV download, and an MP3 that is encoded in the background once the result exists. */
 export function AudioDownloads({
   t,
@@ -35,13 +37,20 @@ export function AudioDownloads({
   channels,
   rate,
   mp3 = false,
+  blob,
+  outName,
 }: {
   t: UiStrings;
-  name: string;
-  channels: Channels | null;
-  rate: number;
+  name?: string;
+  channels?: Channels | null;
+  rate?: number;
   mp3?: boolean;
+  /** A finished file, for a tool whose result is already encoded. */
+  blob?: Blob | null;
+  outName?: string;
 }) {
+  const fileName = outName ?? name ?? "audio";
+  const wave = blob ?? (channels && channels[0]?.length ? new Blob([wavBytes(channels, rate ?? 44100) as BlobPart], { type: "audio/wav" }) : null);
   const [mp3Bytes, setMp3Bytes] = useState<Uint8Array | null>(null);
   const [mp3State, setMp3State] = useState<"idle" | "making" | "ready">("idle");
 
@@ -52,7 +61,7 @@ export function AudioDownloads({
     let alive = true;
     setMp3State("making");
     const timer = setTimeout(() => {
-      encodeMp3({ channels, rate })
+      encodeMp3({ channels, rate: rate ?? 44100 })
         .then((bytes) => {
           if (!alive) return;
           setMp3Bytes(bytes);
@@ -70,8 +79,8 @@ export function AudioDownloads({
 
   return (
     <div className="tool-actions">
-      {channels && channels[0]?.length ? (
-        <button type="button" className="ss-primary tool-download" onClick={() => downloadBlob(new Blob([wavBytes(channels, rate) as BlobPart], { type: "audio/wav" }), `${name}.wav`, "audio/wav")}>
+      {wave ? (
+        <button type="button" className="ss-primary tool-download" onClick={() => downloadBlob(wave as Blob, `${fileName}.wav`, "audio/wav")}>
           <DownloadGlyph />
           {t.downloadWav}
         </button>
@@ -82,7 +91,7 @@ export function AudioDownloads({
           className="ss-primary tool-download"
           aria-disabled={!mp3Bytes}
           onClick={() => {
-            if (mp3Bytes) downloadBlob(mp3Bytes, `${name}.mp3`, "audio/mpeg");
+            if (mp3Bytes) downloadBlob(mp3Bytes, `${fileName}.mp3`, "audio/mpeg");
           }}
         >
           <DownloadGlyph />
