@@ -1,0 +1,159 @@
+{
+  "title": "MP3 To MIDI Pro Plans – Simple Pricing",
+  "description": "MP3 To MIDI Pro and Studio plans: more conversions, longer songs and stem-to-MIDI separation. From $9 a month, first month $4.99 for new customers. Cancel anytime.",
+  "h1": "MP3 To MIDI Pro pricing",
+  "heroText": "The plans are for people who convert songs regularly and want more of it: more conversions, longer files, and a full mix separated into one MIDI track per instrument. Every tool on the [MP3 to MIDI converter](/) is free to try before you pay.",
+  "ctas": [
+    {
+      "label": "Try the free converter",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Two paid plans, monthly or yearly. Yearly is the same plan at a lower monthly cost.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0, no account. Single-track conversion, the [muffled audio maker](/muffled-audio-maker/), the speed changer, the enhancer and the melody generator, all with no account."
+        },
+        {
+          "title": "Pro",
+          "body": "$4.99 for your first month, then $9 a month. For regular users. Cancel anytime."
+        },
+        {
+          "title": "Pro, billed yearly",
+          "body": "$7.50 a month, save 17%, billed $90 a year. For regular users who stay."
+        },
+        {
+          "title": "Studio",
+          "body": "$19 a month. For people who transcribe songs most days. Cancel anytime."
+        },
+        {
+          "title": "Studio, billed yearly",
+          "body": "$15 a month, save 17%, billed $180 a year. For people who transcribe songs most days."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare plans",
+      "body": "These rows are what separates the plans.",
+      "table": {
+        "caption": "What each plan includes",
+        "columns": [
+          "Free",
+          "Pro",
+          "Studio"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "$0",
+              "$9 a month or $90 a year"
+            ]
+          },
+          {
+            "cells": [
+              "Paid uses a month",
+              "Not needed",
+              "40"
+            ]
+          },
+          {
+            "cells": [
+              "Longest song",
+              "Free allowance",
+              "60 minutes"
+            ]
+          },
+          {
+            "cells": [
+              "Single-track conversions a month",
+              "Free allowance",
+              "200"
+            ]
+          },
+          {
+            "cells": [
+              "Separate a song into vocals, drums, bass and other, one MIDI track each",
+              "Not included",
+              "Included"
+            ]
+          },
+          {
+            "cells": [
+              "Unused allowance carried over",
+              "None",
+              "3×"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-12"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Secure checkout. Cancel anytime."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When am I charged?",
+      "answer": "At checkout, then at the start of each billing period: monthly for the monthly plans and once a year for the yearly ones."
+    },
+    {
+      "question": "Can I use the free tools without a plan?",
+      "answer": "Yes. The single-track converter, the [muffled audio maker](/muffled-audio-maker/) and the other tools stay free with no account. A plan adds conversions, longer songs and stem separation."
+    },
+    {
+      "question": "How do I cancel?",
+      "answer": "From your account, any time before the next renewal. The plan stays active until the end of the period you already paid for, and you keep your allowance meanwhile."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Refunds follow the terms on the [refund page](/refund/). To ask for one, write through the [contact form](/contact/) with the email address you paid with and the date of the payment."
+    },
+    {
+      "question": "Is my card data stored on this site?",
+      "answer": "No. Payment is handled by the payment provider at checkout, and only they see your card details. This site receives confirmation of the payment, as described in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "MP3 To MIDI Pro",
+    "description": "Paid plans for the MP3 to MIDI converter: more conversions, longer songs and stem-to-MIDI separation.",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Pro",
+        "price": "4.99",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro yearly",
+        "price": "90",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "Studio",
+        "price": "19",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "Studio yearly",
+        "price": "180",
+        "priceCurrency": "USD"
+      }
+    ]
+  }
+}

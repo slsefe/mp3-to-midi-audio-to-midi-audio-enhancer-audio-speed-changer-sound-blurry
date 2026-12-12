@@ -1,0 +1,61 @@
+{
+  "title": "Cookie Policy – MP3 To MIDI",
+  "description": "What this site stores in your browser: a sign-in session and checkout handled by the payment provider. Your audio is converted on your device.",
+  "h1": "Cookie Policy",
+  "heroText": "This page explains what this site stores in your browser. In short: very little. The tools run on your device, and the only things kept are what a sign-in session and a checkout need.",
+  "ctas": [
+    {
+      "label": "Ask a question about cookies",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-site-sets",
+      "title": "What this site sets",
+      "body": "Most of what you do here leaves nothing behind. Music transcription, the speed changer and the audio filters all run in your browser, so your recording is never sent to a server that would need to remember you.",
+      "items": [
+        {
+          "title": "Sign-in session",
+          "body": "When you sign in for a paid plan, a session identifier keeps you logged in. It contains no password and expires when you sign out or clear it."
+        },
+        {
+          "title": "Checkout",
+          "body": "Payment is handled by the payment provider, whose own cookies apply on its pages during checkout. See [Pricing](/pricing/) for the plans."
+        },
+        {
+          "title": "Player settings",
+          "body": "Small preferences such as the last volume you chose for the piano roll preview may be kept in your browser's local storage on your device only."
+        }
+      ]
+    },
+    {
+      "id": "what-this-site-does-not-do",
+      "title": "What stays out",
+      "body": "This site shows no advertising, so it sets no advertising cookies and builds no cross-site advertising profile from your visits.",
+      "items": [
+        {
+          "title": "No upload of your audio",
+          "body": "Files you drop for conversion, including detail like a pitch bend, are read and processed on your device and are not stored by this site."
+        }
+      ]
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Managing cookies",
+      "body": "Your browser can show, block or delete anything this site stores; blocking the session will simply sign you out. The wider rules are in the [Privacy Policy](/privacy/) and the [Terms of Service](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "url": "https://site.example/cookies/",
+    "inLanguage": "en",
+    "publisher": {
+      "@type": "Organization",
+      "name": "MP3 To MIDI"
+    }
+  }
+}

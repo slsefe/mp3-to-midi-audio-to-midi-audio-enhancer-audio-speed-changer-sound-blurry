@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-12T08:31:31.123Z",
+  "assets": {
+    "/images/piano-hands.jpg": {
+      "path": "/images/piano-hands.jpg",
+      "width": 1880,
+      "height": 1201,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Black-and-white close-up of a hand playing piano keys in dramatic low-key lighting, with a second hand partially visible in shadow; no screen with notes is visible.",
+      "subjectTags": [
+        "piano",
+        "hands",
+        "keyboard",
+        "music",
+        "monochrome",
+        "close-up"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 70,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-12T08:31:31.123Z",
+      "sourceEtag": "af6361ed441bea6b7de4785cd9bd725f"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-12T08:31:31.123Z"
+  }
+}
