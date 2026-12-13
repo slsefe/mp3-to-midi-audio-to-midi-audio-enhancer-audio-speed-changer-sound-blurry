@@ -49,7 +49,11 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
       source.focusInput();
       return;
     }
-    if (!source.audio) return;
+    if (!source.audio) {
+      setError(source.error ?? t.readError);
+      setState("error");
+      return;
+    }
     const audio = source.audio;
     let start = 0;
     let end = audio.duration;
@@ -122,7 +126,6 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
   };
 
   const frameState = state === "error" || fileError ? "error" : state;
-  const ready = Boolean(source.file && source.audio);
   const limit = formatBytes(MAX_BYTES);
 
   return (
@@ -133,7 +136,7 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
       state={frameState}
       input={
         <div className="tool-stack">
-          <SourceField t={{ ...t, fileTypes: formatMessage(t.fileTypes, { limit }) }} label={variant === "mp3" ? t.mp3Choose : t.audioChoose} file={source.file} onFile={source.pick} accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac" />
+          <SourceField inputProps={{ id: "source", name: "source", "data-tool-input": "source", ref: source.inputRef }} t={{ ...t, fileTypes: formatMessage(t.fileTypes, { limit }) }} label={variant === "mp3" ? t.mp3Choose : t.audioChoose} file={source.file} onFile={source.pick} accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac" />
           {fileError ? <ErrorLine message={fileError} /> : null}
           {source.decoding ? <p className="tool-note">{t.decoding}</p> : null}
           <Fields>
@@ -150,11 +153,11 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
               <p className="tool-note">{t.mp3SelectionHint}</p>
             </div>
           ) : null}
-          <PrimaryAction onClick={run} aria-disabled={!ready || state === "working"} aria-busy={state === "working"} hint={t.notReadyHint}>
+          <PrimaryAction onClick={run} aria-disabled={!source.file || state === "working"} aria-busy={state === "working"} hint={t.notReadyHint}>
             {state === "working" ? t.working : t.mp3Start}
           </PrimaryAction>
           {state === "working" ? <Progress label={formatMessage(t.mp3Working, { percent })} percent={percent} /> : null}
-          {state === "error" && error ? <ErrorLine message={error} /> : null}
+          {state === "error" && error && !fileError ? <ErrorLine message={error} /> : null}
         </div>
       }
       result={
@@ -175,15 +178,6 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
         </ResultShell>
       }
     >
-      <span className="tool-source-input" ref={(node) => {
-        const input = node?.querySelector("input[type=file]") as HTMLInputElement | null;
-        if (input) {
-          input.id = "source";
-          input.name = "source";
-          input.setAttribute("data-tool-input", "source");
-          if (source.inputRef.current !== input) source.inputRef.current = input;
-        }
-      }} aria-hidden="true" />
     </ToolFrame>
     </div>
   );

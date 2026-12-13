@@ -5,7 +5,7 @@
 // piano roll that draws the result, the figures row and the progress line.
 
 import { useEffect, useId, useMemo, useRef, useState } from "react";
-import type { ReactNode } from "react";
+import type { ComponentProps, ReactNode } from "react";
 import { Dropzone } from "@/components/Layout";
 import type { UiStrings } from "@/lib/ui-strings";
 import type { Note } from "@/lib/audio/midi";
@@ -61,6 +61,7 @@ export function SourceField({
   onFile,
   accept,
   disabled = false,
+  inputProps,
 }: {
   t: UiStrings;
   label: string;
@@ -68,6 +69,8 @@ export function SourceField({
   onFile: (file: File | null) => void;
   accept: string;
   disabled?: boolean;
+  /** Extra attributes and the ref for the native file input (its id, name, tool markers). */
+  inputProps?: ComponentProps<"input"> & Record<`data-${string}`, string | undefined>;
 }) {
   const [over, setOver] = useState(false);
   const hintId = useId();
@@ -95,6 +98,7 @@ export function SourceField({
         choose={t.chooseFile}
         file={
           <input
+            {...inputProps}
             type="file"
             accept={accept}
             aria-describedby={hintId}
