@@ -14,27 +14,27 @@
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Two paid plans, monthly or yearly. Yearly is the same plan at a lower monthly cost.",
+      "body": "Two paid plans, monthly or yearly, both coming soon. Yearly is the same plan at a lower monthly cost.",
       "items": [
         {
           "title": "Free",
-          "body": "$0, no account. Single-track conversion, the [muffled audio maker](/muffled-audio-maker/), the speed changer, the enhancer and the melody generator, all with no account."
+          "body": "$0/month, no account. Single-track conversion, the [muffled audio maker](/muffled-audio-maker/), the speed changer, the enhancer and the melody generator, all with no account."
         },
         {
           "title": "Pro",
-          "body": "$4.99 for your first month, then $9 a month. For regular users. Cancel anytime."
+          "body": "Coming soon. $9/month, with the first month at $4.99 for new customers. For regular users. Cancel anytime."
         },
         {
           "title": "Pro, billed yearly",
-          "body": "$7.50 a month, save 17%, billed $90 a year. For regular users who stay."
+          "body": "Coming soon. $90/year, billed yearly (that is $7.50 a month, 17% less than monthly). For regular users who stay."
         },
         {
           "title": "Studio",
-          "body": "$19 a month. For people who transcribe songs most days. Cancel anytime."
+          "body": "Coming soon. $19/month. For people who transcribe songs most days. Cancel anytime."
         },
         {
           "title": "Studio, billed yearly",
-          "body": "$15 a month, save 17%, billed $180 a year. For people who transcribe songs most days."
+          "body": "Coming soon. $180/year, billed yearly (that is $15 a month, 17% less than monthly). For people who transcribe songs most days."
         }
       ]
     },
@@ -54,7 +54,8 @@
             "cells": [
               "Price",
               "$0",
-              "$9 a month or $90 a year"
+              "$9 a month or $90 a year",
+            "$19 a month or $180 a year"
             ]
           },
           {
