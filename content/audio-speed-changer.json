@@ -1,212 +1,224 @@
 {
-  "title": "Audio Speed Changer – Change Tempo Online, Same Pitch",
-  "description": "Free audio speed changer: slow a recording to 0.25x or speed it up to 2x without changing the pitch. Runs in your browser, no sign-up. Preview, then download MP3 or WAV.",
+  "title": "Audio Speed Changer — Change Tempo, Keep Pitch",
+  "description": "Change the speed of a song between 0.25x and 2x without changing its pitch. Free audio speed changer in your browser with live preview and MP3 or WAV download.",
   "h1": "Audio Speed Changer",
-  "heroText": "This audio speed changer slows a recording to a quarter of its pace or speeds it up to double, while every note and every word stays at its original pitch. It is free, needs no sign-up and runs in your browser, so the file never leaves your device. Preview the result, then download it as MP3 or WAV. To clean up the sound first, run it through the [audio enhancer](/audio-enhancer/).",
+  "heroText": "Slow a song to a quarter of its speed or push it to double, and every note stays at the pitch the singer left it. It is free, it runs in your browser, nothing is uploaded, and you listen before you download an MP3 or WAV.",
   "ctas": [
     {
-      "label": "Change my audio speed",
+      "label": "Change my song's speed",
       "href": "/audio-speed-changer/",
       "primary": true
-    },
-    {
-      "label": "Turn audio into MIDI notes",
-      "href": "/audio-to-midi/",
-      "primary": false
     }
   ],
   "sections": [
     {
       "id": "how-it-works",
       "title": "How it works",
-      "body": "Four steps take a file from your device to a changed copy you can keep. Nothing is uploaded at any point.",
+      "body": "The speed can be set anywhere from 0.25x to 2x. Nothing leaves your device at any step.",
       "steps": [
         {
-          "title": "Open your file",
-          "body": "Drop an MP3, WAV, M4A, OGG or FLAC file on the tool, or pick one from your device. Your browser reads it into memory."
+          "title": "Load your audio",
+          "body": "Drop in an MP3, WAV, M4A, OGG or FLAC file. It opens in the page and is ready to play."
         },
         {
-          "title": "Pick a speed",
-          "body": "Choose anything between 0.25x and 2x. The tool moves the moments of sound closer together or further apart, then puts each one back at the pitch it had."
+          "title": "Set the speed",
+          "body": "Below 1x the song slows down, above 1x it speeds up. The pitch is kept the whole way, so a voice never turns into a chipmunk or a groan."
         },
         {
-          "title": "Listen before you save",
-          "body": "Press play to hear the changed version straight away. Too slow or too fast? Pick another value and listen again."
+          "title": "Preview while you adjust",
+          "body": "Play the song and move the speed as it runs. You hear each change at once instead of waiting for a render."
         },
         {
-          "title": "Download",
-          "body": "Save the file to your device. It keeps the speed you heard in the preview."
+          "title": "Download the result",
+          "body": "Save the new version as MP3 or WAV. Its length is the original divided by the speed: a 3:30 song at 0.5x runs 7:00."
         }
       ]
     },
     {
-      "id": "pitch-vs-tempo",
-      "title": "Fast, without the chipmunk voice",
-      "body": "Playing a record at the wrong speed has always changed two things at once. Only one of them is what most people want.",
-      "items": [
-        {
-          "title": "Tempo",
-          "body": "How quickly one sound follows the next. Changing it moves notes and words closer together or further apart."
-        },
-        {
-          "title": "Pitch",
-          "body": "How high or low a note sounds. On a fast record the voice rises with the speed. Here the voice stays exactly where it was."
-        },
-        {
-          "title": "What you hear",
-          "body": "The same speaker or singer, only quicker to get through or easier to follow."
-        }
-      ]
-    },
-    {
-      "id": "speed-guide",
-      "title": "Which speed to pick",
-      "body": "A slow setting buys clarity, a fast one buys time. This table shows what each setting does to a three-minute recording.",
+      "id": "speeds",
+      "title": "Speeds and what they are for",
+      "body": "These are the settings people reach for most, with the running time each gives a three-minute file.",
       "table": {
-        "caption": "Speed settings and their effect on a 3-minute file",
+        "caption": "Common speed settings",
         "columns": [
           "Speed",
-          "New length",
-          "Good for"
+          "A 3:00 file becomes",
+          "Typical use"
         ],
         "rows": [
           {
             "cells": [
               "0.25x",
               "12:00",
-              "Catching one very fast run of notes"
+              "Picking out one fast run note by note"
             ]
           },
           {
             "cells": [
               "0.5x",
               "6:00",
-              "Learning a difficult passage"
+              "Learning a solo or a difficult chord change"
             ]
           },
           {
             "cells": [
               "0.75x",
               "4:00",
-              "Practising at a comfortable pace"
+              "Practising along at a comfortable pace"
             ]
           },
           {
             "cells": [
               "1.25x",
               "2:24",
-              "A talk at a slightly brisker pace"
+              "A lecture or podcast you want sooner"
             ]
           },
           {
             "cells": [
               "1.5x",
               "2:00",
-              "Long interviews and lectures"
+              "Speech at the pace of a quick talker"
             ]
           },
           {
             "cells": [
               "2x",
               "1:30",
-              "Skimming something you already know"
+              "Skimming a long recording"
             ]
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-12"
       }
     },
     {
       "id": "uses",
-      "title": "Who uses it",
-      "body": "The same change solves four common jobs.",
+      "title": "What people make with it",
+      "body": "Musicians, students and editors use the same tool for very different ends.",
       "items": [
         {
-          "title": "Musicians",
-          "body": "Slow a solo to half speed to hear each note, then step back toward full speed as your hands learn it."
+          "title": "Learning by ear",
+          "body": "A solo at half speed is slow enough to follow with your hands. Play a short passage over and over until it lands, then step back up toward full speed."
         },
         {
-          "title": "Students and podcast listeners",
-          "body": "Speed up a lecture or episode so an hour of listening takes less of your evening, with every word still clear."
+          "title": "Checking a transcription",
+          "body": "Slow playback makes it easier to hear whether the notes in a MIDI file match the record. Start with the [free MP3 to MIDI converter](/) and use this page to verify what it found."
         },
         {
-          "title": "Language learners",
-          "body": "Slow a fast speaker to catch the sounds. Because the pitch holds, vowels keep the colour they have at normal speed."
+          "title": "Sped-up and slowed versions",
+          "body": "A song played faster gains energy; slower it feels heavier and calmer. Both keep the original key, so they still sit under other material in that key."
         },
         {
-          "title": "Video editors",
-          "body": "Fit a narration to a fixed clip length without asking anyone to record it again."
+          "title": "Speech and lectures",
+          "body": "A talk at 1.25x or 1.5x stays perfectly clear because the pitch of each voice is untouched. Slowing to 0.75x helps with fast or accented speech."
         }
       ]
     },
     {
-      "id": "limits",
-      "title": "What it leaves alone",
-      "body": "The tool changes timing only. Three neighbouring jobs belong to the other tools on this site.",
+      "id": "tempo-and-pitch",
+      "title": "Speed without the chipmunk",
+      "body": "Playing a record at the wrong turntable speed changes tempo and pitch together. This tool does not.",
       "items": [
         {
-          "title": "Noise and tone",
-          "body": "Hiss, hum and uneven loudness stay as they were. The [audio enhancer](/audio-enhancer/) reduces noise and evens out loudness."
+          "title": "Tempo changes, pitch stays",
+          "body": "The song takes more or less time, and every note keeps its frequency. Singers sound like themselves, only faster or slower."
         },
         {
-          "title": "Muffling",
-          "body": "A behind-the-wall effect comes from the [muffled audio maker](/muffled-audio-maker/)."
+          "title": "A different key is a different job",
+          "body": "If you want the song higher or lower but at the same speed, that is pitch shifting, and this tool does not do it."
         },
         {
-          "title": "The notes",
-          "body": "For MIDI notes or sheet music from a recording, use the [MP3 to MIDI converter](/)."
+          "title": "For the slow and blurry sound",
+          "body": "Many slow edits blur the tone as well. Set the speed here, then cut the high end in the [muffled audio maker](/muffled-audio-maker/)."
+        },
+        {
+          "title": "From slowed song to notes",
+          "body": "When you want what you hear written down, the [audio to MIDI tool](/audio-to-midi/) turns the original recording into MIDI tracks; music software can show them as sheet music or a piano roll to play from."
+        }
+      ]
+    },
+    {
+      "id": "files",
+      "title": "Before you download",
+      "body": "Two things about the file are worth knowing, and neither will surprise you afterwards.",
+      "items": [
+        {
+          "title": "Slower files are longer",
+          "body": "At 0.5x a file is twice as long and about twice the size in the same format. Choose WAV only when you will edit the result further."
+        },
+        {
+          "title": "Very fast passages at 0.25x",
+          "body": "A quarter speed is meant for short passages. For a whole song, 0.5x keeps more of its character."
+        },
+        {
+          "title": "Video is not accepted",
+          "body": "The tool takes audio files. Export the sound from your video editor first, then load that file."
+        }
+      ]
+    },
+    {
+      "id": "free-and-private",
+      "title": "Free, and on your own device",
+      "body": "This tool has no count and no sign-in. The paid plans on the [pricing page](/pricing/) pay for something else: separating a song into vocals, drums, bass and other on a cloud server, then giving each its own MIDI track.",
+      "items": [
+        {
+          "title": "Nothing is uploaded",
+          "body": "The speed change runs in your browser. Your recording stays on your computer, whatever speed you choose."
+        },
+        {
+          "title": "Try as many speeds as you like",
+          "body": "Listen at 0.75x, then 0.5x, then back to full speed before you save. Nothing is spent by trying."
         }
       ]
     },
     {
       "id": "start-now",
-      "title": "Hear it at your pace",
-      "body": "Load a file in the tool above and pick the speed that suits you: [Change my audio speed](/audio-speed-changer/). If you are slowing a part down to write down its notes, see [whether Audacity can convert MP3 to MIDI](/mp3-to-midi-in-audacity/) and the route that works."
+      "title": "Ready to hear it slower?",
+      "body": "Load a song above and move the speed while it plays."
     }
   ],
   "faq": [
     {
-      "question": "Does changing the speed lower the audio quality?",
-      "answer": "A little. The tool rebuilds the sound between the original moments, so a voice at very slow speeds can sound slightly smoother than the source. The pitch stays true and the words remain easy to understand."
+      "question": "Does changing speed lower the audio quality?",
+      "answer": "The pitch is untouched, so the tone stays close to the original and voices stay natural. Download WAV if you plan to edit the file again."
     },
     {
-      "question": "Is my file uploaded to a server?",
-      "answer": "No. Your browser reads the file and builds the new version on your device. You only need a connection to open the page itself."
+      "question": "Can I make a slowed and reverb version here?",
+      "answer": "You can make the slowed part, at any speed down to 0.25x with the pitch kept. Reverb is a separate effect: download the file here and add it in your audio or video editor."
     },
     {
-      "question": "Can I use it to change the key of a song?",
-      "answer": "No. The pitch of the original is kept. To move notes into another key, first make a [MIDI version of the recording](/audio-to-midi/) and transpose it in your music software."
+      "question": "Will the slowed song stay in its original key?",
+      "answer": "Yes. Keeping the pitch is what this tool is for, unlike a record played at the wrong speed. You can play along in the same key as the recording, or set the result under other material written in that key."
     },
     {
       "question": "Does it work on a phone?",
-      "answer": "Yes. It runs in any current browser on a phone or a desktop. On a phone, the file comes from your music library or downloads folder."
+      "answer": "Yes, in a current browser such as Chrome or Safari. Processing happens on the phone itself. Judge the result on headphones before you download."
     },
     {
-      "question": "Is the speed changer free?",
-      "answer": "Yes, with no sign-up. The [paid plans](/pricing/) on this site exist for multi-track transcription of separated stems on the main converter, not for this tool."
+      "question": "Can I speed up or slow down a voice message?",
+      "answer": "Yes. Speech at 1.5x stays clear and natural because each voice keeps its pitch. At 0.75x a fast talker becomes easy to follow, which helps with a foreign language as well."
+    },
+    {
+      "question": "Can I use the result in a video I publish?",
+      "answer": "Changing the speed does not change who owns the recording. If the song is not yours, you need the same permission you would need for the original. Speech you recorded yourself is yours to change and publish."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://site.example/audio-speed-changer/#software",
-        "name": "Audio Speed Changer",
-        "url": "https://site.example/audio-speed-changer/",
-        "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Web browser",
-        "description": "Changes the speed of an audio file between 0.25x and 2x without changing its pitch, in the browser.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://site.example/audio-speed-changer/#faq",
-        "mainEntity": []
-      }
-    ]
+    "@type": "SoftwareApplication",
+    "name": "Audio Speed Changer",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Any",
+    "description": "Change the speed of an audio file between 0.25x and 2x without changing its pitch. Free, in your browser, with live preview and MP3 or WAV download.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "MP3 To MIDI, Audio To MIDI, Audio Enhancer, Audio Speed Changer"
+    }
   }
 }

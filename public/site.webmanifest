@@ -1,11 +1,11 @@
 {
   "name": "MP3 To MIDI，Audio To MIDI，Audio Enhancer、Audio Speed Changer，Sound Blurry（声音变模糊）",
   "short_name": "MP3 To MIDI，Audio To MID",
-  "description": "Convert MP3 to MIDI online, free, with no sign-up. Your audio stays on your device, the whole song is transcribed, and you download the MIDI file.",
+  "description": "Convert MP3, WAV or M4A to MIDI free, with no upload and no sign-up. Check the notes against your audio, then download the MIDI file.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#f4633a",
-  "theme_color": "#f4633a",
+  "background_color": "#1e2416",
+  "theme_color": "#1e2416",
   "icons": [
     {
       "src": "/favicon.svg",

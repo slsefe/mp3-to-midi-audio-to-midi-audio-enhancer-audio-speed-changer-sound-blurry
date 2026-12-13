@@ -1,95 +1,53 @@
 {
-  "title": "Contact MP3 To MIDI – Send a Message",
-  "description": "Report a wrong result, ask for a feature, question a charge or request a deletion. The form on this page reaches the site's owner.",
-  "h1": "Contact",
-  "heroText": "Use the form on this page to reach the person who runs this site. Messages arrive straight in the site's own inbox and are read by the owner, not a call centre.",
-  "ctas": [
-    {
-      "label": "Convert a song to MIDI",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "title": "Contact MP3 To MIDI: Report a Wrong Note or a Billing Question",
+  "description": "Write to the team behind MP3 To MIDI through this form. Tell us what to include for a wrong transcription, a stem separation problem, a billing question or a privacy request.",
+  "h1": "Contact us",
+  "heroText": "Use the form on this page to reach the person who runs this site. Messages arrive in the site's own inbox and are read in order.",
+  "ctas": [],
   "sections": [
     {
-      "id": "what-to-write",
-      "title": "What to write about",
-      "body": "Most messages fall into four kinds. The more you include, the faster each one can be answered.",
+      "id": "wrong-result",
+      "title": "A result that looks wrong",
+      "body": "Send the file you gave the tool, the part of the song that went wrong and the notes you expected instead. A recording of a slide or a pitch bend is the most common source of extra notes in music transcription, so say whether the original has one.",
       "items": [
         {
-          "title": "A result that looks wrong",
-          "body": "Say which tool you used, the length and format of the file, and what you expected against what you got. A screenshot of the result helps."
+          "title": "What to include",
+          "body": "The file type and length, the section you selected on the waveform, and whether the wrong notes appear in the piano roll or only in the downloaded MIDI file."
         },
         {
-          "title": "A missing feature",
-          "body": "Describe the job you were trying to do. That tells us more than a list of buttons."
-        },
-        {
-          "title": "A plan or billing question",
-          "body": "Include the email you signed in with and, for a charge, the date and amount. Card details are never needed."
-        },
-        {
-          "title": "A privacy or deletion request",
-          "body": "Name the email of your account and what should be removed. You can read what is kept on the [privacy page](/privacy)."
+          "title": "What helps most",
+          "body": "The browser you used, since the free conversion runs on your device and its result can differ between browsers."
         }
       ]
     },
     {
-      "id": "what-to-expect",
-      "title": "What to expect",
-      "body": "The owner answers messages personally, in the order they arrive. A question about the plans is answered from their terms, which you can also read on the [pricing page](/pricing)."
+      "id": "paid-plan",
+      "title": "Stem separation and billing",
+      "body": "For a paid stem separation that failed or stopped, include the song's length and the plan you are on. For a charge you do not recognise, include the date and amount as they appear on your statement; never send card numbers.",
+      "items": [
+        {
+          "title": "Allowance questions",
+          "body": "If your monthly count looks too low, tell us the plan name and the month. The plans and their counts are listed on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "To stop a renewal",
+          "body": "You can cancel from your account at any time and keep this month's allowance to the end of the paid period, as the [refund page](/refund/) explains."
+        }
+      ]
     },
     {
-      "id": "not-covered",
+      "id": "privacy-requests",
+      "title": "Privacy and deletion",
+      "body": "Ask for a copy of what the site holds about you, or for it to be deleted, through the same form. What is stored, and when your audio reaches a server, is set out in the [privacy policy](/privacy/)."
+    },
+    {
+      "id": "what-we-cannot-do",
       "title": "What this site cannot help with",
-      "body": "Some requests are outside what the owner can do.",
-      "items": [
-        {
-          "title": "Recovering an edited file",
-          "body": "Files are handled on your device and are not stored, so a lost download cannot be sent back to you. Run the tool again instead."
-        },
-        {
-          "title": "Rights to a recording",
-          "body": "Questions about who owns a song or a sample go to the people who made it or released it."
-        },
-        {
-          "title": "Other companies' software",
-          "body": "Problems with an editor, a payment card account or a sign-in provider belong with that provider's own support."
-        }
-      ]
+      "body": "We cannot give permission to use a song you did not write, repair a MIDI file made in another program, or recover a project from your music software. For editing the file after download, the [Audacity guide](/mp3-to-midi-in-audacity/) covers the first steps."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "#org",
-        "name": "MP3 To MIDI",
-        "url": "https://site.example/",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "contactType": "customer support",
-          "url": "https://site.example/contact/"
-        }
-      },
-      {
-        "@type": "WebSite",
-        "@id": "#site",
-        "url": "https://site.example/",
-        "name": "MP3 To MIDI",
-        "publisher": {
-          "@id": "#org"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "url": "https://site.example/contact/",
-        "name": "Contact",
-        "isPartOf": {
-          "@id": "#site"
-        }
-      }
-    ]
+    "@type": "ContactPage"
   }
 }

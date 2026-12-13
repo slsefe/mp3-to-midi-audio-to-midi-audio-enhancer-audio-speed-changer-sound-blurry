@@ -1,65 +1,40 @@
 {
-  "title": "Cancellation & Refunds – MP3 To MIDI",
-  "description": "How to cancel a Pro or Studio plan, what happens to the rest of your paid period, and how to ask for a refund through the contact form.",
-  "h1": "Cancellation & Refund Policy",
-  "heroText": "You can cancel a paid plan at any time. Cancelling stops the next charge and keeps your plan working until the end of the period you already paid for. This page explains how both work.",
-  "ctas": [
-    {
-      "label": "Request a cancellation or refund",
-      "href": "/contact/",
-      "primary": true
-    }
-  ],
+  "title": "Refund Policy | MP3 To MIDI",
+  "description": "How refunds work at MP3 To MIDI: subscriptions cancel to the end of the paid period, how unused pack credits are treated, and how to ask.",
+  "h1": "Refund policy",
+  "heroText": "This page explains what happens when you cancel a plan or ask for your money back. Prices are on the [pricing page](/pricing/).",
+  "ctas": [],
   "sections": [
     {
-      "id": "cancelling",
-      "title": "Cancelling a plan",
-      "body": "Both the monthly and the yearly plan can be cancelled whenever you like, with no notice period.",
+      "id": "cancel",
+      "title": "Cancelling a subscription",
+      "body": "Cancel any time from your account. The plan stays active to the end of the period you paid for, and it does not renew.",
       "items": [
         {
-          "title": "Monthly plan",
-          "body": "New customers pay $4.99 for the first month, then $9 a month. Cancel anytime before the renewal date and no further charge is made."
-        },
-        {
-          "title": "Yearly plan",
-          "body": "The yearly Pro plan costs $90 a year. If you cancel partway through, your plan stays active until the end of the year you paid for."
+          "title": "After the paid period",
+          "body": "Once the period you paid for ends, the plan stops and no further charge is made."
         }
       ]
     },
     {
       "id": "refunds",
       "title": "Asking for a refund",
-      "body": "Refunds are assessed case by case and always include the rights your local consumer law gives you. Nothing on this page limits those rights.",
-      "steps": [
+      "body": "A separation that failed and was never completed is refunded. Ask through the form on the [contact page](/contact/) with the date and your plan.",
+      "items": [
         {
-          "title": "Find the charge",
-          "body": "Note the email address on your account, the amount and the date of the charge you want reviewed."
-        },
-        {
-          "title": "Write through the contact form",
-          "body": "Send those details and a short reason via the [contact page](/contact/). You will get a reply at the same address."
-        },
-        {
-          "title": "Refund or continuation",
-          "body": "If a refund is granted it goes back to the original payment method. If not, you keep the plan until the paid period ends."
+          "title": "The 5-Song Pack",
+          "body": "Credits you have not used yet are refunded when you ask within the withdrawal period your country's law gives you; used credits are not."
         }
       ]
     },
     {
-      "id": "not-refund-matters",
-      "title": "What a refund does not cover",
-      "body": "The free tools cost nothing, so there is nothing to refund on them. A transcription that simplifies what it hears, such as a sung pitch bend notated as plain notes or a dense chord reduced to its main tones, is a limit of the method shown on the [converter](/), not a billing fault."
+      "id": "law",
+      "title": "Your statutory rights",
+      "body": "Nothing here limits rights the law of your country gives you."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cancellation & Refund Policy",
-    "url": "https://site.example/refund/",
-    "inLanguage": "en",
-    "publisher": {
-      "@type": "Organization",
-      "name": "MP3 To MIDI"
-    }
+    "@type": "WebPage"
   }
 }

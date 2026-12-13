@@ -1,62 +1,71 @@
 {
-  "title": "About MP3 To MIDI: Who Runs It and How It Works",
-  "description": "What this site does for musicians and creators, how its tools treat your files, what they leave out, and who runs the site.",
-  "h1": "About",
-  "heroText": "This site is a set of free audio tools for people who work with recordings: musicians who want a song as MIDI notes, podcasters and students cleaning up a voice memo, and anyone who needs a track slowed, muffled or given a fresh melody.",
-  "ctas": [
-    {
-      "label": "Convert a song to MIDI",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "title": "About MP3 To MIDI",
+  "description": "Who runs this MP3 to MIDI converter, how the transcription works on your device, and what it does not do.",
+  "h1": "About MP3 To MIDI",
+  "heroText": "This site is for musicians, producers and students who want the notes out of a recording without installing a DAW or paying for transcription software. Drop a song, get a MIDI file, and hear whether the notes are right before you download. Start with the [MP3 to MIDI converter](/).",
+  "ctas": [],
   "sections": [
     {
-      "id": "how-results-are-made",
+      "id": "how-it-works",
       "title": "How a result is made",
-      "body": "Four things decide what you get back from any of them.",
+      "body": "The converter reads MP3, WAV, M4A, OGG or FLAC, or a section you mark on the waveform, and runs a note detection model of the same kind as [Basic Pitch](https://github.com/spotify/basic-pitch) on your own device.",
       "items": [
         {
-          "title": "What it reads",
-          "body": "An audio file from your device, such as an MP3, WAV, M4A, OGG or FLAC recording, or a section you mark on its waveform."
+          "title": "What it returns",
+          "body": "A single-track Standard MIDI File, shown as a piano roll you can play against the original, the notes, or both blended."
         },
         {
           "title": "Where it runs",
-          "body": "Conversion, cleanup and speed changes are processed on your own device, so a recent browser such as Chrome, Edge, Firefox or Safari is needed. Very old browsers cannot run the tools."
+          "body": "In your browser, on your own device. The free result is made there and the file is never uploaded."
         },
         {
-          "title": "What it returns",
-          "body": "A cleaned or re-timed audio file, or a MIDI file whose notes you can play and read as a piano roll before downloading."
-        },
-        {
-          "title": "What the paid plans add",
-          "body": "Pro and Studio plans add more monthly use and stem separation. Their allowances are on the [pricing page](/pricing)."
+          "title": "What follows from that",
+          "body": "A phone or an older browser may be too slow for the model, and very long files take longer to transcribe than a short passage."
         }
       ]
     },
     {
-      "id": "what-it-leaves-out",
-      "title": "What it leaves out",
-      "body": "The tools are deliberately small. Each does one job and does not imitate a full recording studio.",
+      "id": "other-tools",
+      "title": "The other tools",
+      "body": "The same site carries small audio tools for the jobs around a transcription.",
       "items": [
         {
-          "title": "No sheet music",
-          "body": "Notes come out as MIDI and a piano roll, not as engraved scores. You can open the MIDI file in a notation program to print it."
+          "title": "Muffled audio maker",
+          "body": "Applies a low-pass filter with presets and live preview; download as MP3 or WAV."
         },
         {
-          "title": "No cloud library",
-          "body": "Files are not saved in an account. When you close the page, the copy in the tool is gone, so download what you want to keep."
+          "title": "Audio speed changer",
+          "body": "Changes speed between 0.25x and 2x while keeping the pitch, to learn a fast part."
         },
         {
-          "title": "No multi-track editing",
-          "body": "Timing edits, mixing and plug-ins belong in a digital audio workstation. The [MP3 to MIDI converter](/audio-to-midi/) hands it a file to work with."
+          "title": "Audio enhancer",
+          "body": "Cleans up voice and music recordings."
+        },
+        {
+          "title": "Random melody generator",
+          "body": "Creates a melody in a chosen key, scale and length and exports it as MIDI."
+        }
+      ]
+    },
+    {
+      "id": "not-included",
+      "title": "What it does not do",
+      "body": "The product leaves out several things on purpose.",
+      "items": [
+        {
+          "title": "Sheet music",
+          "body": "It writes MIDI notes, not engraved notation. Any notation program turns the file into a score."
+        },
+        {
+          "title": "Drum transcription",
+          "body": "Drums are not written as a drum part; use a dedicated drum tool for that."
         }
       ]
     },
     {
       "id": "who-runs-it",
-      "title": "Who runs it and how to reach them",
-      "body": "The site is run by one independent owner, with no company, studio or team behind it. It is not affiliated with the makers of any audio format, instrument or editing software named on these pages. If a result looks wrong or a feature you need is missing, write through the form on the [contact page](/contact/)."
+      "title": "Who runs it",
+      "body": "This is an independent site run by its owner, with no affiliation with the makers of the transcription models or of Audacity. If a result looks wrong, write through the form on the [contact page](/contact/) with the file you used and the notes you expected."
     }
   ],
   "schema": {
@@ -64,25 +73,16 @@
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "#org",
         "name": "MP3 To MIDI",
         "url": "https://site.example/"
       },
       {
         "@type": "WebSite",
-        "@id": "#site",
-        "url": "https://site.example/",
         "name": "MP3 To MIDI",
+        "url": "https://site.example/",
         "publisher": {
-          "@id": "#org"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "url": "https://site.example/about/",
-        "name": "About",
-        "isPartOf": {
-          "@id": "#site"
+          "@type": "Organization",
+          "name": "MP3 To MIDI"
         }
       }
     ]
