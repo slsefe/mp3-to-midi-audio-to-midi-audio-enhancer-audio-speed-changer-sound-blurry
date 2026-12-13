@@ -121,7 +121,7 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
     }
   };
 
-  const frameState = state === "error" ? "error" : state;
+  const frameState = state === "error" || fileError ? "error" : state;
   const ready = Boolean(source.file && source.audio);
   const limit = formatBytes(MAX_BYTES);
 
@@ -138,7 +138,7 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
           {source.decoding ? <p className="tool-note">{t.decoding}</p> : null}
           <Fields>
             <Field label={t.mp3Part} htmlFor={`${uid}-part`}>
-              <select id={`${uid}-part`} name="part" value={mode} onChange={(event) => setMode(event.target.value as Mode)}>
+              <select id={`${uid}-part`} name="part" data-tool-input="part" value={mode} onChange={(event) => setMode(event.target.value as Mode)}>
                 <option value="whole">{t.mp3Whole}</option>
                 <option value="selection">{t.mp3Selection}</option>
               </select>
@@ -180,6 +180,7 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
         if (input) {
           input.id = "source";
           input.name = "source";
+          input.setAttribute("data-tool-input", "source");
           if (source.inputRef.current !== input) source.inputRef.current = input;
         }
       }} aria-hidden="true" />

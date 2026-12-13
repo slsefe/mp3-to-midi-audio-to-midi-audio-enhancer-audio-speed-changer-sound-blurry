@@ -12,9 +12,9 @@
    rounded-control → var(--radius-control), …); a variable the site does not
    define paints nothing. Rename, extend or delete it as the design needs. */
 :root {
-  --accent-ink: #0c3b38;
+  --accent-ink: #082a27;
   --accent-soft: #d9ece8;
-  --accent-line: #0c3b38;
+  --accent-line: #082a27;
   --secondary-ink: #1c1512;
   --ok: #1f7a4d;
   --warn: #a86a00;
