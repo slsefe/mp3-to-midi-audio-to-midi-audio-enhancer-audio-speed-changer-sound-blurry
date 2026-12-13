@@ -12,13 +12,27 @@
    rounded-control → var(--radius-control), …); a variable the site does not
    define paints nothing. Rename, extend or delete it as the design needs. */
 :root {
-  --accent-ink: #082a27;
-  --accent-soft: #d9ece8;
-  --accent-line: #082a27;
-  --secondary-ink: #1c1512;
-  --ok: #1f7a4d;
-  --warn: #a86a00;
-  --bad: #b3261e;
+  /* Inks for text on the dark olive ground (AA on #20221a); the on-accent
+     ink for the yellow fill is --on-accent from the recipe. */
+  --accent-ink: #f2c744;
+  --accent-soft: #3d3a22;
+  --accent-line: #f2c744;
+  --secondary-ink: #cdd6b4;
+  --text-muted: #b6bfa0;
+  --secondary-soft: #35392a;
+  --ok: #7fd1a2;
+  --warn: #f0b355;
+  --bad: #f08a80;
+  --ok-ink: #103a26;
+  --warn-ink: #3a2600;
+  --bad-ink: #3c0e0a;
+  --ok-soft: #24382a;
+  --warn-soft: #3e3419;
+  --bad-soft: #44241f;
+  --ok-line: #3f6b52;
+  --warn-line: #7a5a22;
+  --bad-line: #7a3a33;
+  --secondary-line: #4a4f3b;
   --radius-control: 10px;
 }
 
