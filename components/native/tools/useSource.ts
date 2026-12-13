@@ -30,6 +30,8 @@ export type Source = {
   audio: DecodedAudio | null;
   peaks: Float32Array;
   decoding: boolean;
+  /** Waits for the decode of the file picked now, so an action never runs on a file half-read. */
+  whenDecoded: () => Promise<DecodedAudio | null>;
   error: string | null;
   pick: (file: File | null) => void;
   clearError: () => void;
@@ -45,17 +47,19 @@ export function useSource(t: UiStrings): Source {
   const [error, setError] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement | null>(null);
   const job = useRef(0);
+  /** Resolves when the file picked now has been decoded (null when it could not be read). */
+  const decoded = useRef<Promise<DecodedAudio | null>>(Promise.resolve(null));
 
   useEffect(() => {
     if (!file) return;
     const mine = ++job.current;
     setDecoding(true);
     setError(null);
-    decodeAudioFile(file)
-      .then((decoded) => {
+    decoded.current
+      .then((result) => {
         if (job.current !== mine) return;
-        setAudio(decoded);
-        setPeaks(peaksOf(decoded.mono));
+        setAudio(result);
+        if (result) setPeaks(peaksOf(result.mono));
       })
       .catch(() => {
         if (job.current !== mine) return;
@@ -70,12 +74,14 @@ export function useSource(t: UiStrings): Source {
   const pick = (next: File | null) => {
     setAudio(null);
     setError(null);
+    decoded.current = Promise.resolve(null);
     if (!next) return;
     if (next.size > MAX_BYTES) {
       setFile(null);
       setError(formatMessage(t.sizeError, { size: formatBytes(next.size), limit: formatBytes(MAX_BYTES) }));
       return;
     }
+    decoded.current = decodeAudioFile(next).catch(() => null);
     setFile(next);
   };
 
@@ -84,6 +90,7 @@ export function useSource(t: UiStrings): Source {
     audio,
     peaks,
     decoding,
+    whenDecoded: () => decoded.current,
     error,
     pick,
     clearError: () => setError(null),

@@ -15,6 +15,9 @@ export function SitePage({ route, content, config, tool, after }: NativePageProp
   const sections = content.sections ?? [];
   const [first, ...rest] = sections;
   const faq = content.faq ?? [];
+  // Without a tool the intro repeats heroText as its lead; the first section
+  // is then rendered in full below (never swallowed into the lead).
+  const hasLead = Boolean(content.heroText);
   const lead = content.heroText || first?.body;
   return (
     <>
@@ -33,7 +36,7 @@ export function SitePage({ route, content, config, tool, after }: NativePageProp
           </Section>
         )}
         {after}
-        {(tool ? sections : rest).map((section) => (
+        {(tool || hasLead ? sections : rest).map((section) => (
           <Section key={section.id} id={section.id} title={section.title} lead={undefined}>
             {inline(section.body ?? "")}
             {section.items?.length ? (
@@ -42,6 +45,13 @@ export function SitePage({ route, content, config, tool, after }: NativePageProp
                   <li key={item.title}><div className="ss-point"><strong className="ss-point-title">{inline(item.title)}</strong><span>{inline(item.body)}</span></div></li>
                 ))}
               </ul>
+            ) : null}
+            {section.steps?.length ? (
+              <ol className="ss-points" data-columns={String(pointColumns(section.steps.length))}>
+                {section.steps.map((step) => (
+                  <li key={step.title}><div className="ss-point"><strong className="ss-point-title">{inline(step.title)}</strong><span>{inline(step.body)}</span></div></li>
+                ))}
+              </ol>
             ) : null}
             {section.table ? (
               <div className="ss-scroll"><table>
