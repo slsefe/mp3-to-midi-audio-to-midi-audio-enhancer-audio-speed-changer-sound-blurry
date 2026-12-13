@@ -1,12 +1,12 @@
 {
-  "title": "Cancellation & Refunds – MP3 To MIDI",
-  "description": "How to cancel a Pro or Studio plan, what happens to the rest of your paid period, and how to ask for a refund through the contact form.",
-  "h1": "Cancellation & Refund Policy",
-  "heroText": "You can cancel a paid plan at any time. Cancelling stops the next charge and keeps your plan working until the end of the period you already paid for. This page explains how both work.",
+  "title": "Refund and Cancellation Policy",
+  "description": "How to cancel a monthly or yearly plan, what happens to your allowance after you cancel, and when a charge is refunded.",
+  "h1": "Refund and Cancellation Policy",
+  "heroText": "Plans cancel at any time, and cancelling keeps the allowance you already paid for. This page explains both and how a refund is requested.",
   "ctas": [
     {
-      "label": "Request a cancellation or refund",
-      "href": "/contact/",
+      "label": "Compare the plans",
+      "href": "/pricing/",
       "primary": true
     }
   ],
@@ -14,52 +14,72 @@
     {
       "id": "cancelling",
       "title": "Cancelling a plan",
-      "body": "Both the monthly and the yearly plan can be cancelled whenever you like, with no notice period.",
+      "body": "A cancelled plan stops renewing; nothing is charged after the period you already paid for.",
       "items": [
         {
-          "title": "Monthly plan",
-          "body": "New customers pay $4.99 for the first month, then $9 a month. Cancel anytime before the renewal date and no further charge is made."
+          "title": "Monthly plans",
+          "body": "Cancel any time before the next renewal date. The plan stays active until the end of the month you paid for."
         },
         {
-          "title": "Yearly plan",
-          "body": "The yearly Pro plan costs $90 a year. If you cancel partway through, your plan stays active until the end of the year you paid for."
+          "title": "Yearly plans",
+          "body": "Cancel any time. The plan stays active until the end of the year you paid for."
+        },
+        {
+          "title": "One-time purchases",
+          "body": "The One Song pack is bought once and never renews, so there is nothing to cancel."
         }
       ]
     },
     {
       "id": "refunds",
-      "title": "Asking for a refund",
-      "body": "Refunds are assessed case by case and always include the rights your local consumer law gives you. Nothing on this page limits those rights.",
-      "steps": [
+      "title": "Refunds",
+      "body": "Write through the [contact form](/contact/) with the plan name, the charge date and the email you signed in with.",
+      "items": [
         {
-          "title": "Find the charge",
-          "body": "Note the email address on your account, the amount and the date of the charge you want reviewed."
+          "title": "Within 14 days",
+          "body": "A subscription's first charge is refunded in full if you ask within 14 days of it and have not used the plan's minutes."
         },
         {
-          "title": "Write through the contact form",
-          "body": "Send those details and a short reason via the [contact page](/contact/). You will get a reply at the same address."
+          "title": "After that",
+          "body": "Later charges are not refunded, but you keep the allowance until the paid period ends."
         },
         {
-          "title": "Refund or continuation",
-          "body": "If a refund is granted it goes back to the original payment method. If not, you keep the plan until the paid period ends."
+          "title": "How it is paid back",
+          "body": "A refund goes back to the same card or account you paid with and usually arrives within ten working days."
         }
       ]
     },
     {
-      "id": "not-refund-matters",
-      "title": "What a refund does not cover",
-      "body": "The free tools cost nothing, so there is nothing to refund on them. A transcription that simplifies what it hears, such as a sung pitch bend notated as plain notes or a dense chord reduced to its main tones, is a limit of the method shown on the [converter](/), not a billing fault."
+      "id": "free-trial",
+      "title": "About the free trial",
+      "body": "New customers can try Multi-Track and Studio free for 14 days with no card needed.",
+      "items": [
+        {
+          "title": "Ending a trial",
+          "body": "Because no card is taken, a trial simply ends after 14 days unless you choose a plan. Nothing is charged."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cancellation & Refund Policy",
-    "url": "https://site.example/refund/",
-    "inLanguage": "en",
-    "publisher": {
-      "@type": "Organization",
-      "name": "MP3 To MIDI"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "MP3 To MIDI",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "MP3 To MIDI",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   }
 }

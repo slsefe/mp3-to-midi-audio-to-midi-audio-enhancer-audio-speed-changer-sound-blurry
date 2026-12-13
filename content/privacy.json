@@ -1,86 +1,64 @@
 {
-  "title": "Privacy Policy – MP3 To MIDI",
-  "description": "What this site keeps: audio stays on your device, contact messages and account details are stored by the site, and payments are handled by Stripe.",
+  "title": "Privacy Policy – What This Site Stores",
+  "description": "The audio tools run on your device, so your files are never uploaded. This policy lists the little the site does keep: sign-in data, plan records and contact messages.",
   "h1": "Privacy Policy",
-  "heroText": "This policy explains what the site collects when you use its tools, sign in, pay or write to the owner, and how you can have it removed.",
+  "heroText": "This policy explains what the site keeps when you use the tools, sign in or pay for a plan. The short version: your audio stays on your device, and only what an account or a payment needs is stored.",
   "ctas": [
     {
-      "label": "Go to the converter",
+      "label": "Try the free tools",
       "href": "/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "on-your-device",
+      "id": "audio-on-your-device",
       "title": "Your audio stays with you",
-      "body": "Files you load into the tools are processed by your own browser and are not uploaded or stored by the site.",
+      "body": "Converting a song, changing its speed or making it sound muffled all happen inside your browser. No recording is uploaded to this site's servers.",
       "items": [
         {
-          "title": "Recordings",
-          "body": "Songs, voice memos and other audio never reach the site's servers, so it holds no copy to disclose or lose."
+          "title": "What is processed",
+          "body": "The file you drop, the section you select and the notes the transcription returns exist only in your browser's memory for as long as the tab is open."
         },
         {
-          "title": "Generated results",
-          "body": "Cleaned audio, MIDI files and melodies are made on your device and exist only until you download or close the page."
-        },
-        {
-          "title": "Transcription of paid stems",
-          "body": "Separating a song into parts also runs on your device. The plan only counts that you used the feature."
+          "title": "What is never stored",
+          "body": "The site keeps no copy of your recordings, transcriptions or downloads. Closing the tab discards them."
         }
       ]
     },
     {
-      "id": "what-the-site-stores",
-      "title": "What the site stores",
-      "body": "A small amount of account and message data is kept so that plans and support work.",
+      "id": "what-we-store",
+      "title": "What the site does store",
+      "body": "An account and a paid plan leave a few records behind. Each is listed here with why it exists.",
       "items": [
         {
           "title": "Account details",
-          "body": "When you sign in with Google, the site receives your email address and name to identify your account and your plan."
+          "body": "When you sign in with Google, the site keeps your email address and a sign-in identifier to recognise you."
         },
         {
-          "title": "Usage counts",
-          "body": "The number of uses and minutes against your monthly allowance is recorded per account. The audio itself is not."
+          "title": "Plan records",
+          "body": "For a paid plan, the site stores the plan, its start date, its monthly usage and the payments made, handled by the payment processor."
         },
         {
-          "title": "Contact messages",
-          "body": "What you write in the contact form, with its details, is kept by the site so the owner can answer you."
-        },
-        {
-          "title": "Payment status",
-          "body": "The site records which plan you hold and whether it is active. Card numbers are entered with Stripe and never touch the site."
+          "title": "Messages you send",
+          "body": "What you write on the [contact page](/contact/) is kept in the site's own inbox until you ask for it to be deleted."
         }
       ]
     },
     {
-      "id": "your-choices",
+      "id": "your-rights",
       "title": "Your choices",
-      "body": "You can ask for the data attached to your account to be exported or deleted at any time.",
+      "body": "You can ask at any time for your account, your plan history or your messages to be deleted, or for a copy of what is stored. Write through the contact form and name what the request covers.",
       "items": [
         {
-          "title": "Delete your data",
-          "body": "Write through the [contact form](/contact/) from your account's email and ask for deletion. Account, usage and message records linked to it are removed."
+          "title": "Cookies",
+          "body": "The few cookies the sign-in and checkout use are listed in the [cookie policy](/cookies/)."
         },
         {
-          "title": "Stop using an account",
-          "body": "The free tools work without signing in, in which case no account data is created for you at all."
-        },
-        {
-          "title": "Cookies and local storage",
-          "body": "What the browser stores on your device is listed on the [cookies page](/cookies/)."
+          "title": "The rules you use the site under",
+          "body": "The [terms of service](/terms/) cover your account and your use of the tools."
         }
       ]
-    },
-    {
-      "id": "who-processes",
-      "title": "Who else is involved",
-      "body": "Two services process data on the site's behalf and under their own policies: Google for sign-in and Stripe for payments. The site does not sell personal data or use it for advertising."
-    },
-    {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
@@ -88,26 +66,19 @@
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "#org",
+        "@id": "https://site.example/#organization",
         "name": "MP3 To MIDI",
         "url": "https://site.example/"
       },
       {
         "@type": "WebSite",
-        "@id": "#site",
+        "@id": "https://site.example/#website",
         "url": "https://site.example/",
         "name": "MP3 To MIDI",
         "publisher": {
-          "@id": "#org"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "url": "https://site.example/privacy/",
-        "name": "Privacy Policy",
-        "isPartOf": {
-          "@id": "#site"
-        }
+          "@id": "https://site.example/#organization"
+        },
+        "inLanguage": "en"
       }
     ]
   }

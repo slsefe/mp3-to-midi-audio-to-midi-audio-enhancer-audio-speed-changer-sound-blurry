@@ -1,125 +1,194 @@
 {
-  "title": "MP3 To MIDI – Free Online Converter, No Sign-Up",
-  "description": "Convert an MP3 to a MIDI file free, with no sign-up. Notes are found in your browser, so your song is never uploaded. Listen, then download.",
-  "h1": "MP3 To MIDI",
-  "heroText": "This free MP3 to MIDI converter turns a song into notes you can edit. Drop a file and get a MIDI file back with no account, because the conversion runs in your browser and nothing is uploaded. Listen to the result before you download it.",
+  "title": "MP3 to MIDI – Free, No Upload, Listen Before You Download",
+  "description": "Convert an MP3 to a MIDI file in your browser. The whole song is free, nothing is uploaded, and you can hear the notes against the original before you download.",
+  "h1": "MP3 to MIDI",
+  "heroText": "Drop an MP3 and get the whole song back as a MIDI file. It is free, needs no sign-in, and runs in your browser, so your recording is never uploaded. Play the notes against the original before you download. Other formats work on the [audio to MIDI converter](/audio-to-midi/).",
   "ctas": [
     {
-      "label": "Convert my MP3",
+      "label": "Convert my song now",
       "href": "/",
       "primary": true
     },
     {
-      "label": "See the Pro plans",
+      "label": "See the paid plans",
       "href": "/pricing/",
       "primary": false
     }
   ],
   "sections": [
     {
+      "id": "what-you-get",
+      "title": "What you get",
+      "body": "The result is a small file of editable notes, not a copy of the sound. Here is what is in it.",
+      "items": [
+        {
+          "title": "One file for the whole song",
+          "body": "Every note the model hears is written to a single-track Standard MIDI File that opens in most music software."
+        },
+        {
+          "title": "A listen before you commit",
+          "body": "Hear the original alone, the notes alone, or both blended, and loop a passage to check it closely."
+        },
+        {
+          "title": "The part you choose",
+          "body": "Convert the whole file or only a section you mark on the waveform, such as one verse or a solo."
+        },
+        {
+          "title": "Work done on your device",
+          "body": "Note detection runs on your own computer. Nothing is sent to a server and no account is needed."
+        }
+      ]
+    },
+    {
       "id": "how-it-works",
       "title": "How it works",
-      "body": "Four steps take you from a finished song to notes in your software. Each one happens on this page.",
+      "body": "Four steps take you from a recording to notes you can edit. The first visit also loads the note-detection model into your browser.",
       "steps": [
         {
-          "title": "Drop your song",
-          "body": "Drag an MP3 onto the page or pick it from your device. Convert the whole file, or select only the verse or riff you need on its waveform."
+          "title": "Add your file",
+          "body": "Drop an MP3 onto the page or pick it from your computer. Its waveform appears so you can see where the playing starts and stops."
         },
         {
-          "title": "The notes are found on your device",
-          "body": "An open-source note-recognition model [published by Spotify's researchers](https://engineering.atspotify.com/2022/6/meet-basic-pitch) listens for each pitch and when it starts and stops. Your audio never leaves your computer."
+          "title": "Pick the passage",
+          "body": "Take the whole song or select the part you want to learn, remix or rebuild."
         },
         {
-          "title": "Check it by ear",
-          "body": "The result opens as a piano roll: time runs left to right and pitch runs bottom to top. Press play to hear the detected notes and compare them with the original."
+          "title": "Check the notes",
+          "body": "The detected notes appear as a piano roll. Listen to them against your recording and spot wrong or missing notes before saving."
         },
         {
           "title": "Download the MIDI file",
-          "body": "Save a single-track Standard MIDI File. It opens in any DAW or notation program that imports .mid files."
+          "body": "Save a .mid file to open in your music software. A MIDI file stores the instructions for notes, volumes and sounds rather than recorded audio, which is why it is small and editable ([The MIDI Association](https://midi.org/about-midi-part-4midi-files))."
         }
       ]
     },
     {
       "id": "limits",
       "title": "What to expect",
-      "body": "The free conversion gives you one honest track, and it is stronger on some material than on others. Know these limits before you start.",
+      "body": "The converter is honest about where it is strong and where it is not.",
       "items": [
         {
-          "title": "Everything lands on one track",
-          "body": "Notes from every instrument are written into a single MIDI track. The Pro plan separates a song into vocals, drums, bass and other and gives each its own [track in one file](/pricing/)."
+          "title": "One instrument at a time works best",
+          "body": "The open-source model behind it works best on a single instrument ([Basic Pitch](https://github.com/spotify/basic-pitch-ts)). A solo piano, guitar or vocal line gives the cleanest notes."
         },
         {
-          "title": "Dense mixes lose detail",
-          "body": "A full band with reverb and overlapping parts gives messier notes than a clean recording of one instrument. Try a short section first."
+          "title": "Full mixes come back as one track",
+          "body": "In a song with several instruments the notes are merged. A separate track for vocals, drums, bass and the rest is on the [paid plans](/pricing/)."
         },
         {
-          "title": "Drums are not notated",
-          "body": "The model follows pitched notes. Percussion can appear as stray low notes, which you delete in your DAW."
+          "title": "How many songs",
+          "body": "You can convert 300 songs a month for free, enough for normal use. Each one is a whole song, not a preview."
+        },
+        {
+          "title": "No printed score",
+          "body": "The output is a MIDI file, not sheet music. If you edit in Audacity, see [how to convert MP3 to MIDI in Audacity](/mp3-to-midi-in-audacity/)."
         }
       ]
     },
     {
-      "id": "use-the-notes",
-      "title": "Put the notes to work",
-      "body": "A transcription is a starting point. These are the usual next steps once the file is saved.",
+      "id": "next",
+      "title": "After the conversion",
+      "body": "Two more tools on this site help once you have the notes or the recording.",
       "items": [
         {
-          "title": "Fix the odd wrong note",
-          "body": "Open the file in your DAW and drag any note that sits a semitone off. Editing MIDI tracks takes seconds where writing them by hand takes an evening."
+          "title": "Slow a difficult passage",
+          "body": "Keep the pitch and hear every note at half speed with the [audio speed changer](/audio-speed-changer/)."
         },
         {
-          "title": "Learn a part slowly",
-          "body": "Load the original recording into the [audio speed changer](/audio-speed-changer/) to hear a fast passage at half speed while the pitch stays put."
+          "title": "Start a new idea",
+          "body": "Already have the notes? Get a fresh tune to compare with the [random melody generator](/random-melody-generator/), which also exports MIDI."
         },
         {
-          "title": "Start from a cleaner recording",
-          "body": "A noisy voice memo transcribes better after the [audio enhancer](/audio-enhancer/) removes noise and evens out the loudness."
-        },
-        {
-          "title": "Need an idea, not a transcription",
-          "body": "The [random melody generator](/random-melody-generator/) writes a new tune and saves it as a MIDI file."
+          "title": "Who runs this site",
+          "body": "Read [about this site](/about/) for how the converter works and what it leaves out."
         }
       ]
     },
     {
-      "id": "start-now",
-      "title": "Convert your MP3 now",
-      "body": "The tool at the top of this page is ready for your file. Convert my MP3 now."
+      "id": "closing",
+      "title": "Ready to hear your notes?",
+      "body": "Your song is still waiting on this page."
     }
   ],
   "faq": [
     {
-      "question": "What is a MIDI file?",
-      "answer": "A MIDI file stores notes as data: which pitch started when and how long it held. It holds no sound, so your software plays it with whatever instrument you choose. Standard MIDI Files come in a single-track kind and a multi-track kind; the free conversion here writes the single-track one, as [McGill University's overview](https://caml.music.mcgill.ca/~gary/306/week9/smf.html) explains."
+      "question": "What can I do with the MIDI file afterwards?",
+      "answer": "Open it in a digital audio workstation or notation program and edit individual notes, change the instrument, transpose the key or slow the tempo. Because the file holds note events and not a recording, every change is instant."
     },
     {
-      "question": "Can Audacity convert MP3 to MIDI?",
-      "answer": "No. Audacity records and edits sound; it has no way to find notes in a recording, and its [manual's export page](https://www.audacityteam.org/manual/menu-bar/export-menu) lists the MIDI export as not yet enabled. To get notes from an MP3 you need a note-recognition tool such as this one."
+      "question": "Does it create sheet music?",
+      "answer": "No. You receive a MIDI file, which shows notes as a piano roll here but is not printed notation. Many notation programs can open a MIDI file and turn it into a score on their own."
     },
     {
-      "question": "Does it produce sheet music?",
-      "answer": "No. You get a MIDI file, not a score. Import the file into a notation program and it will lay the notes out on staves, which you then tidy up."
+      "question": "Why do some notes come out wrong?",
+      "answer": "Dense chords, heavy reverb and very fast passages are the usual causes. Try converting a shorter section where the playing is clean, then use the blended playback to compare before you download."
     },
     {
-      "question": "Does it hear chords?",
-      "answer": "Yes. The model performs polyphonic transcription, so several notes sounding at once are written as a chord rather than as a single line."
+      "question": "Does it work on a phone?",
+      "answer": "The conversion runs in a recent desktop browser such as Chrome, Edge or Firefox, where the model has enough memory to work."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "SoftwareApplication"
+        "@type": "WebPage",
+        "@id": "https://site.example/",
+        "name": "MP3 to MIDI – Free, No Upload, Listen Before You Download",
+        "description": "Convert an MP3 to a MIDI file in your browser. The whole song is free, nothing is uploaded, and you can hear the notes against the original before you download."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#tool",
+        "name": "MP3 to MIDI",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any desktop browser",
+        "description": "Converts an MP3 recording into a single-track MIDI file in the browser, with a piano roll preview before download.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://site.example/#organization",
+          "name": "MP3 To MIDI，Audio To MIDI，Audio Enhancer、Audio Speed Changer，Sound Blurry"
+        }
       },
       {
         "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can Audacity convert MP3 to MIDI?",
+            "name": "What can I do with the MIDI file afterwards?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Audacity records and edits sound; it has no way to find notes in a recording, and its manual's export page lists the MIDI export as not yet enabled. To get notes from an MP3 you need a note-recognition tool such as this one."
+              "text": "Open it in a digital audio workstation or notation program and edit individual notes, change the instrument, transpose the key or slow the tempo. Because the file holds note events and not a recording, every change is instant."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it create sheet music?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. You receive a MIDI file, which shows notes as a piano roll here but is not printed notation. Many notation programs can open a MIDI file and turn it into a score on their own."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do some notes come out wrong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dense chords, heavy reverb and very fast passages are the usual causes. Try converting a shorter section where the playing is clean, then use the blended playback to compare before you download."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work on a phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The conversion runs in a recent desktop browser such as Chrome, Edge or Firefox, where the model has enough memory to work."
             }
           }
         ]

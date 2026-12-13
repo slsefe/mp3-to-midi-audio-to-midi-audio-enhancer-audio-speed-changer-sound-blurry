@@ -1,97 +1,242 @@
 {
-  "title": "Audacity MP3 to MIDI: Can It, How To, and What to Expect",
-  "description": "Can Audacity convert MP3 to MIDI? A plain answer, the closest workflow inside Audacity, why results get messy, and a no-plugin browser route.",
-  "h1": "Can You Convert MP3 to MIDI in Audacity?",
-  "heroText": "Not directly. Audacity is an audio editor, not a note-detection tool: it records, cuts, mixes and cleans sound, but it has no built-in MP3-to-MIDI conversion. There is no one-click \"audacity mp3 to midi\" button, and any tutorial promising one is really walking you through a plugin or an export-then-reimport detour. What you can do is prepare the recording in Audacity, transcribe it with a dedicated converter, and fix the notes in your DAW. This page shows that route honestly, including where it breaks down, and offers a browser converter that needs no plugin at all.",
+  "title": "MP3 to MIDI in Audacity: Why There Is No Button and What Works",
+  "description": "Audacity has no built-in MP3 to MIDI converter. See what it can do, the working route through a note detection model, and a faster free option.",
+  "h1": "Convert MP3 to MIDI in Audacity",
+  "heroText": "Audacity has no built-in command that turns a recording into notes. The working route is to clean and export the audio in Audacity, run note detection on that file with a separate program, and open the result in a DAW. The [free converter on this site](/) does the middle step in your browser, with nothing uploaded.",
   "ctas": [
     {
-      "label": "Convert an MP3 to MIDI in the browser",
-      "href": "/audio-to-midi/",
+      "label": "Convert an MP3 to MIDI now",
+      "href": "/",
       "primary": true
-    },
-    {
-      "label": "Slow a fast recording before transcribing",
-      "href": "/audio-speed-changer/"
     }
   ],
   "sections": [
     {
-      "id": "closest-route",
-      "title": "The closest route inside Audacity",
-      "body": "Since Audacity cannot hear notes, the realistic workflow is to use it for preparation only, and let another tool do the actual transcription.",
-      "items": [
+      "id": "answer",
+      "title": "Why there is no button for this",
+      "body": "Audacity is an audio editor: it records, cuts and mixes waveforms, and the [Audacity manual](https://manual.audacityteam.org/man/faq_about_audacity.html) lists MIDI editing among the features it does not have. A converter needs a note detection model, which is a different kind of software.",
+      "table": {
+        "caption": "What Audacity can and cannot do on the way from MP3 to MIDI",
+        "columns": [
+          "Step",
+          "In Audacity",
+          "Where it is done instead"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Slow a fast passage while keeping its pitch",
+              "Yes, Change Tempo under Effect",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "audacity-tempo",
+            "evidenceRefs": [
+              "ev_244"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://manual.audacityteam.org/man/change_tempo.html"
+          },
+          {
+            "cells": [
+              "Export audio for another program",
+              "Yes, as WAV or MP3",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "audacity-export",
+            "evidenceRefs": [
+              "ev_247"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://manual.audacityteam.org/man/faq_opening_and_saving_files.html"
+          },
+          {
+            "cells": [
+              "Detect the notes in a recording",
+              "No built-in tool",
+              "A note detection model, for example Basic Pitch"
+            ],
+            "status": "working",
+            "recordKey": "audacity-detect",
+            "evidenceRefs": [
+              "ev_227",
+              "ev_248"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://github.com/spotify/basic-pitch"
+          },
+          {
+            "cells": [
+              "Fix wrong notes in a piano roll",
+              "No",
+              "A DAW"
+            ],
+            "status": "working",
+            "recordKey": "audacity-edit",
+            "evidenceRefs": [
+              "ev_229"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://github.com/audacity/audacity/discussions/893"
+          }
+        ],
+        "lastCheckedAt": "2026-12-12"
+      }
+    },
+    {
+      "id": "steps",
+      "title": "The working route, step by step",
+      "body": "Each step hands a file to the next program, so work in order and keep your original recording. The example follows one song from MP3 to a MIDI file you can edit.",
+      "steps": [
         {
-          "title": "Step 1: Import and trim the recording",
-          "body": "Open your MP3 in Audacity, select only the section you actually want as notes — a riff, a verse, a hummed phrase — and delete the rest. Note detection on a short, deliberate clip beats a whole song with silence and intro attached."
+          "title": "Clean the recording in Audacity",
+          "body": "Open the MP3 and select only the passage you want as notes. A solo instrument or a vocal line gives a far cleaner result than a full mix. Silence or delete anything you do not want transcribed.",
+          "image": {
+            "src": "/images/piano-hands.jpg",
+            "alt": "Hands playing a piano keyboard",
+            "credit": "Pixabay via Pexels",
+            "sourceUrl": "https://www.pexels.com/photo/grayscale-photo-of-person-playing-piano-221569/"
+          }
         },
         {
-          "title": "Step 2: Clean the audio",
-          "body": "Cut low rumble with a high-pass filter, trim noise, and if the part is fast, the [audio speed changer](/audio-speed-changer/) on this site can slow it down so the notes separate before transcription."
+          "title": "Export it as WAV",
+          "body": "Use File, Export Audio and pick WAV. The uncompressed file gives the note detection model more to work with than a second MP3. Put it somewhere easy to find."
         },
         {
-          "title": "Step 3: Export the prepared clip",
-          "body": "Export the trimmed section as WAV. This is where the Audacity part of \"audacity to midi\" ends: the file still contains sound, not notes."
+          "title": "Run note detection",
+          "body": "[Basic Pitch](https://github.com/spotify/basic-pitch), Spotify's open source audio-to-MIDI converter, takes the WAV and writes a MIDI file. Its repository walks through installing it. The [browser converter here](/audio-to-midi/) does the same job with no installation."
         },
         {
-          "title": "Step 4: Transcribe outside Audacity",
-          "body": "Run the exported WAV through a note-detection tool — either a third-party plugin installed into Audacity, or a browser converter like the [audio to MIDI tool](/audio-to-midi/). Only this step writes MIDI."
+          "title": "Open the MIDI in your DAW",
+          "body": "Import the file and read it in the piano roll. Correct the odd wrong note, quantise the timing if you want it tight, and assign an instrument. Audacity cannot do this part."
         },
         {
-          "title": "Where the workflow breaks down",
-          "body": "Every extra step is another place to lose time: plugins must be found, downloaded and trusted, each export is a wait, and you still have to check the result note by note. For most people the preparation steps above are the only part worth doing in Audacity at all."
+          "title": "Check fast passages",
+          "body": "Where the notes blur together, [slow the audio down](/audio-speed-changer/) without changing its pitch and listen again. Transcribe that short section on its own and paste it into the DAW."
         }
       ]
     },
     {
-      "id": "why-messy",
-      "title": "Why the result rarely comes out clean",
-      "body": "Any audacity audio to MIDI attempt — plugin or converter — runs into the same wall: note detection is hard, and the harder the input, the messier the piano roll. When several instruments play at once, their overtones overlap and the detector reports extra notes or merges two into one. Dense mixes with reverb and compression smear the pitch information further. And because Audacity-style editors were built to move samples, not to understand harmony, plugins bolted onto them tend to output one merged track of tangled notes that you then have to unpick by hand."
-    },
-    {
-      "id": "no-plugin-route",
-      "title": "The no-plugin route",
-      "body": "You can skip the plugin hunt entirely. The [browser converter on this site](/audio-to-midi/) takes your MP3 or WAV as it is: drop the file, wait while the notes are found, preview the MIDI against the original before you download, and take the file into your DAW. Everything runs in your browser — nothing is uploaded, and there is no sign-up."
-    },
-    {
-      "id": "after-the-midi",
-      "title": "After you have a MIDI file",
-      "body": "The first pass is a starting point, not a finished part. A few minutes in your DAW closes most of the gap.",
+      "id": "limits",
+      "title": "What to expect from the result",
+      "body": "No converter reads a full mix perfectly, so judge the MIDI by how close it is, not by whether every note is right. The cleaner the input, the less you correct afterwards.",
       "items": [
         {
-          "title": "Quantize",
-          "body": "Snap the detected notes to the grid so timing wobble from the recording doesn't fight the rest of your track. Start with a loose setting and tighten only where it sounds stiff."
+          "title": "Full mixes come out crowded",
+          "body": "Several instruments at once produce overlapping notes, and the model guesses. Isolate one instrument first for a usable part."
         },
         {
-          "title": "Split by instrument",
-          "body": "A single-track transcription merges everything it heard. Move the bass line, chords and melody onto separate MIDI tracks so each can play its own instrument."
+          "title": "Drums are mostly missing",
+          "body": "These models are built for pitched notes. A drum track turns into a sparse, unreliable line."
         },
         {
-          "title": "Tidy the piano roll",
-          "body": "Delete stray short notes (often drums or noise mistaken for pitch), fix the few wrong pitches, and adjust note lengths so the part breathes."
+          "title": "Long songs take time",
+          "body": "Transcribe a verse or chorus rather than the whole track when you only need a part of it."
+        },
+        {
+          "title": "Always listen before you trust it",
+          "body": "Play the notes against the original. The converter on this site plays both in sync so the errors are easy to spot."
         }
       ]
+    },
+    {
+      "id": "closing",
+      "title": "Ready to skip the setup?",
+      "body": "Drop your MP3 on the converter and listen to the notes first."
     }
   ],
   "faq": [
     {
-      "question": "Can Audacity convert MP3 to MIDI directly?",
-      "answer": "No. Audacity has no built-in note detection, so there is no export-to-MIDI option for an audio file. You either install a third-party plugin or use a separate converter for the transcription step."
+      "question": "Should I export WAV or MP3 from Audacity?",
+      "answer": "WAV. It is uncompressed, so the note detection model hears the recording as it is. A second MP3 adds compression artefacts that can blur quiet notes."
     },
     {
-      "question": "Is Audacity audio to MIDI accurate?",
-      "answer": "The accuracy comes from whatever transcription tool you pair with it, not from Audacity itself. On a clean recording of one instrument the notes are usually close; on a dense full mix, expect extra and merged notes that need manual cleanup."
+      "question": "Is Basic Pitch free to use?",
+      "answer": "Yes. It is an open source project published by Spotify on GitHub, and it converts audio to MIDI with pitch bend detection. You install and run it yourself."
     },
     {
-      "question": "Free plugins or a browser converter — which is better?",
-      "answer": "Plugins live inside Audacity but must be downloaded, installed and trusted, and they vary in quality. A browser converter such as the [one on this site](/audio-to-midi/) needs no installation, processes the file without uploading it, and lets you preview the MIDI before downloading."
+      "question": "Do I need a MIDI keyboard for this?",
+      "answer": "No. The MIDI file is written by the converter, and any DAW opens it in a piano roll where you edit notes with a mouse. A keyboard only helps if you want to play corrections in."
     },
     {
-      "question": "Clean recording or full mix — how much does the input matter?",
-      "answer": "A great deal. A monophonic recording — one voice humming, one guitar, one synth line — is the easiest case because only one note sounds at a time. A full song mix with drums, reverb and stacked parts produces far messier results; if you can, transcribe from an isolated part or a cleaner source."
+      "question": "Why are the notes from a whole song wrong?",
+      "answer": "A full mix has many instruments sounding at once, and the model cannot always tell them apart. Export a single instrument or vocal from Audacity, or from a stem splitter, and transcribe that."
     },
     {
-      "question": "Should I still use Audacity for anything in this workflow?",
-      "answer": "Yes, for preparation. Trimming to the section you need, filtering noise and exporting a WAV are exactly what it's good at. Just don't expect it to write the MIDI — that step belongs to a converter."
+      "question": "Is my MP3 kept anywhere when I use the online converter?",
+      "answer": "No. The file is read on your own device and the notes are written there, so there is no copy on a server to delete later."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://site.example/mp3-to-midi-in-audacity/#article",
+        "headline": "Convert MP3 to MIDI in Audacity",
+        "description": "Audacity has no built-in MP3 to MIDI converter. See what it can do, the working route through a note detection model, and a faster free option.",
+        "author": {
+          "@id": "https://site.example/#organization"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        },
+        "mainEntityOfPage": "https://site.example/mp3-to-midi-in-audacity/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "MP3 To MIDI，Audio To MIDI，Audio Enhancer、Audio Speed Changer，Sound Blurry",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/mp3-to-midi-in-audacity/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Should I export WAV or MP3 from Audacity?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WAV. It is uncompressed, so the note detection model hears the recording as it is. A second MP3 adds compression artefacts that can blur quiet notes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Basic Pitch free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It is an open source project published by Spotify on GitHub, and it converts audio to MIDI with pitch bend detection. You install and run it yourself."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a MIDI keyboard for this?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The MIDI file is written by the converter, and any DAW opens it in a piano roll where you edit notes with a mouse. A keyboard only helps if you want to play corrections in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why are the notes from a whole song wrong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A full mix has many instruments sounding at once, and the model cannot always tell them apart. Export a single instrument or vocal from Audacity, or from a stem splitter, and transcribe that."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my MP3 kept anywhere when I use the online converter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The file is read on your own device and the notes are written there, so there is no copy on a server to delete later."
+            }
+          }
+        ]
+      }
+    ]
+  }
 }

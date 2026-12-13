@@ -1,16 +1,16 @@
 {
-  "title": "Audio Enhancer – Clean Up Voice and Music Online Free",
-  "description": "Reduce noise, even out the loudness and improve the tone of a voice or music recording in your browser. Free to use, no sign-up, download as WAV or MP3.",
+  "title": "Audio Enhancer – Reduce Noise and Boost Voice, Free",
+  "description": "Clean up a voice recording online: reduce background noise and bring the voice forward, then play the result and download it as MP3 or WAV. Free, in your browser.",
   "h1": "Audio Enhancer",
-  "heroText": "This free audio enhancer cleans up a voice or music recording in your browser. It lowers steady background noise, brings the volume to an even level and improves the tone, then lets you listen to the result before you keep it. No sign-up and no upload: the work happens on your device. If your recording is a melody you want written out as notes, use the [MP3 to MIDI converter](/) instead.",
+  "heroText": "This free audio enhancer takes a voice recording, reduces the background noise and lifts the voice so it stands out. You hear the result before you download it as an MP3 or WAV file.",
   "ctas": [
     {
-      "label": "Enhance my recording",
+      "label": "Enhance my audio",
       "href": "/audio-enhancer/",
       "primary": true
     },
     {
-      "label": "See what Pro adds",
+      "label": "See what the plans add",
       "href": "/pricing/",
       "primary": false
     }
@@ -19,233 +19,201 @@
     {
       "id": "how-it-works",
       "title": "How it works",
-      "body": "Cleanup takes one pass from the file you start with to the file you keep. You can listen to each result before downloading it.",
+      "body": "One file goes in and a cleaner copy comes out. You hear it before you save it.",
       "steps": [
         {
-          "title": "Add your recording",
-          "body": "Drop a voice memo, podcast take, instrument recording or song onto the tool above. Long files take a little longer to load on slower devices."
+          "title": "Open your recording",
+          "body": "Load the voice file you want to clean. Nothing else has to be set up first."
         },
         {
-          "title": "Noise comes down",
-          "body": "The enhancer picks out the steady background sound, such as a computer fan, air conditioning or tape hiss, and lowers it under the voice or instrument."
+          "title": "Let it enhance",
+          "body": "The tool works on the sound in two ways at once: it lowers the steady background noise and raises the voice."
         },
         {
-          "title": "Loudness and tone are set",
-          "body": "The volume is levelled so quiet passages and loud ones sit closer together, and the tone is adjusted so the voice or instrument comes through more clearly."
-        },
-        {
-          "title": "Listen, then keep it",
-          "body": "Play the result. If it sounds right, download it as WAV for further editing or as MP3 for sharing. Need a slower copy for practice? Open it in the [Audio Speed Changer](/audio-speed-changer/)."
+          "title": "Listen, then download",
+          "body": "Play the enhanced version. If it sounds right, download it as an MP3 to share or a WAV to keep full quality."
         }
       ]
     },
     {
       "id": "what-it-fixes",
       "title": "What it fixes",
-      "body": "Three problems make most home and phone recordings hard to listen to. The enhancer treats all three in one go.",
+      "body": "Enhancement means two separate jobs, and simply turning the volume up does neither. Knowing which one your recording needs helps you judge the result.",
       "items": [
         {
-          "title": "Hum, hiss and fan noise",
-          "body": "A constant background sound sits under everything you recorded. It is reduced so the pauses between words sound quiet rather than gritty."
+          "title": "Background noise",
+          "body": "Hums, hiss, air-conditioning and room tone are lowered so they sit under the voice instead of beside it."
         },
         {
-          "title": "Uneven volume",
-          "body": "A speaker who leans away from the microphone, or a take with quiet and loud passages, ends up at one consistent level. Loudness is a better guide than peak volume here: broadcasters set their programme target in LUFS, and the European Broadcasting Union recommends −23 LUFS in its [loudness guidance](http://tech.ebu.ch/loudness)."
+          "title": "Quiet voice",
+          "body": "The voice is brought forward in level, so a speaker who sat too far from the microphone becomes clear."
         },
         {
-          "title": "Muffled or thin tone",
-          "body": "A voice that booms or sounds like a phone call gets its frequency balance corrected, so words are easier to make out at normal volume."
+          "title": "Why not just turn it up",
+          "body": "Raising the volume of the whole file raises the noise with it. Enhancing lowers the noise first, then lifts the voice on its own."
         }
       ]
     },
     {
-      "id": "troubleshooting",
-      "title": "If the result is not what you hoped",
-      "body": "Some faults are baked into a recording before any cleanup starts. This table shows what each one sounds like and what to do about it.",
-      "table": {
-        "caption": "Common recording faults and what cleanup can do",
-        "columns": [
-          "What you hear",
-          "Cause",
-          "What to do"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Distortion or crackle on loud words",
-              "The microphone overloaded while recording",
-              "It cannot be rebuilt. Re-record with the input gain lower"
-            ]
-          },
-          {
-            "cells": [
-              "A metallic or robotic voice",
-              "Noise was almost as loud as the voice",
-              "Reduce noise at the source next time; a closer microphone helps"
-            ]
-          },
-          {
-            "cells": [
-              "Another voice or music in the background",
-              "Cleanup targets steady noise, not sounds that change",
-              "It stays in the file. Record again in a quiet room"
-            ]
-          },
-          {
-            "cells": [
-              "Two files at different volumes",
-              "Each file is levelled on its own",
-              "Compare the previews one after another, not with the originals"
-            ]
-          },
-          {
-            "cells": [
-              "Noise still audible in long pauses",
-              "The background sound changes during the take",
-              "Cut or re-record the longest silent passages"
-            ]
-          },
-          {
-            "cells": [
-              "Echo or reverb around the voice",
-              "Sound bouncing off hard walls or a bare room",
-              "Only partly reduced. Soft furnishings and a smaller room help most"
-            ]
-          }
-        ],
-        "lastCheckedAt": "2026-12-12"
-      }
-    },
-    {
-      "id": "limits",
-      "title": "What it does not do",
-      "body": "The enhancer edits the sound of one file. It does not separate parts, write notes or change timing.",
+      "id": "good-sources",
+      "title": "Recordings it suits",
+      "body": "It is built for speech and single voices. These are the cases where the difference is easiest to hear.",
       "items": [
         {
-          "title": "A clean source beats any repair",
-          "body": "The [Boris FX guide to removing hiss](https://borisfx.com/blog/how-to-remove-hiss-from-audio-step-by-step-guide) makes the same point: the cheapest fix is a quieter room and a closer microphone before you record, not a stronger cleanup afterwards."
+          "title": "Podcast episodes",
+          "body": "Recorded in a home studio with a little fan or computer noise."
         },
         {
-          "title": "It does not split a song into parts",
-          "body": "Vocals, drums and bass stay mixed together here. Stem separation is part of the paid plans on the [pricing page](/pricing)."
+          "title": "Voiceovers",
+          "body": "Narration for videos where the microphone picked up the room."
         },
         {
-          "title": "It does not write out notes",
-          "body": "For a melody you want to read or edit as notes, the [Audio To MIDI converter](/audio-to-midi/) turns the recording into a piano roll. To sketch a new line from scratch, the [Random Melody Generator](/random-melody-generator/) writes one in the key signature you pick."
+          "title": "Interviews",
+          "body": "Phone or recorder captures of a conversation you want people to hear comfortably."
+        },
+        {
+          "title": "Voice notes and lectures",
+          "body": "Talking captured on a phone at a desk or in a lecture room."
         }
       ]
     },
     {
-      "id": "clean-up-now",
-      "title": "Clean up your recording",
-      "body": "Drop your file in the enhancer at the top of this page."
+      "id": "what-to-expect",
+      "title": "What to expect",
+      "body": "An enhancer works with the sound that is there. It makes a fair recording clear; it does not turn a bad one into a studio take.",
+      "items": [
+        {
+          "title": "Heavy noise leaves a trace",
+          "body": "Traffic, music or a crowd behind the voice cannot be removed completely. Some of it stays."
+        },
+        {
+          "title": "Louder is not always cleaner",
+          "body": "A voice pushed far up can make breaths and mouth sounds more obvious. Judge by ear."
+        },
+        {
+          "title": "Music is not the target",
+          "body": "A full song is a mixed sound, and treating it as noise can thin the instruments. Use the [MP3 to MIDI converter](/) to take a song apart into notes instead."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "After you enhance",
+      "body": "A clean voice file is often one step in a longer edit. These are the usual next ones, and each has its own page here.",
+      "items": [
+        {
+          "title": "Slow it down",
+          "body": "For a transcript check or a practice take, the [audio speed changer](/audio-speed-changer/) plays it slower without changing the pitch."
+        },
+        {
+          "title": "Make it sound distant",
+          "body": "For a scene heard through a wall or a phone call, the [muffled audio maker](/muffled-audio-maker/) muffles the clean file."
+        },
+        {
+          "title": "Transcribe a performance",
+          "body": "If the recording is sung or played rather than spoken, the [audio to MIDI tool](/audio-to-midi/) turns it into notes."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Hear the difference first",
+      "body": "Load a recording and listen to the cleaned version before you keep it.",
+      "items": [
+        {
+          "title": "Ready",
+          "body": "When it sounds right, [download the enhanced file](/audio-enhancer/)."
+        }
+      ]
     }
   ],
   "faq": [
     {
-      "question": "Does the enhancer change the speed or the pitch of my recording?",
-      "answer": "No. Timing and pitch are left exactly as recorded. Only the noise floor, the loudness and the tone change. To slow a take down for practice, use the [Audio Speed Changer](/audio-speed-changer/). For the opposite of a cleanup, the [Muffled Audio Maker](/muffled-audio-maker/) makes a clear recording sound distant."
+      "question": "Which file types can I enhance?",
+      "answer": "Common audio files including MP3, WAV, M4A, OGG and FLAC can be opened. The enhanced copy is downloaded as MP3 or WAV."
     },
     {
-      "question": "Should I download WAV or MP3?",
-      "answer": "WAV keeps the cleaned audio uncompressed, so it is the better choice when you will edit or mix the file again. MP3 is much smaller and plays everywhere, which suits sharing and upload. Both come from the same cleaned result."
+      "question": "Does my recording get uploaded to a server?",
+      "answer": "The file is opened in your browser for processing. You do not need to create an account or hand over an email address to use the tool."
     },
     {
-      "question": "Why does my voice sound slightly robotic after cleanup?",
-      "answer": "This happens when background noise was almost as loud as the voice in the original. The enhancer has very little clean voice to work with. A new recording made closer to the microphone, with the fan or air conditioning off, will sound far better than any repair."
+      "question": "How long does enhancing take?",
+      "answer": "Most voice recordings are ready to play within moments of loading the file. Longer files take proportionally longer."
     },
     {
-      "question": "Can it remove one voice or instrument from a song?",
-      "answer": "No. This tool cleans the mix as a whole. Separating a song into vocals, drums, bass and other parts is a paid feature; the [pricing page](/pricing) lists which plans include it."
+      "question": "Is this the same as the muffled audio maker?",
+      "answer": "No. The enhancer makes a voice clearer. The muffled audio maker does the opposite on purpose, making a clean song sound as if heard from another room."
     },
     {
-      "question": "Can I use the cleaned file in a podcast or video?",
-      "answer": "Yes. The download is a normal WAV or MP3 that imports into any editor. You are responsible for having permission to use the recording itself, for example the consent of anyone speaking on it."
+      "question": "Is the audio enhancer free?",
+      "answer": "Yes, it is free to use with no sign-up. The paid plans on this site cover multi-track song transcription, which you can read about on the pricing page."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "SoftwareApplication",
-        "name": "Audio Enhancer",
+        "@type": "WebPage",
+        "@id": "https://site.example/audio-enhancer/",
         "url": "https://site.example/audio-enhancer/",
+        "name": "Audio Enhancer – Reduce Noise and Boost Voice, Free"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/audio-enhancer/#tool",
+        "name": "Audio Enhancer",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Web",
-        "description": "Reduces noise, normalises loudness and adjusts EQ on a voice or music recording in the browser, with preview and download as WAV or MP3.",
+        "operatingSystem": "Any",
+        "url": "https://site.example/audio-enhancer/",
+        "description": "Reduces background noise and boosts the voice in a recording, with playback before download as MP3 or WAV.",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
-        },
-        "publisher": {
-          "@id": "#org"
-        }
-      },
-      {
-        "@type": "Organization",
-        "@id": "#org",
-        "name": "MP3 To MIDI",
-        "url": "https://site.example/"
-      },
-      {
-        "@type": "WebSite",
-        "@id": "#site",
-        "url": "https://site.example/",
-        "name": "MP3 To MIDI",
-        "publisher": {
-          "@id": "#org"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "url": "https://site.example/audio-enhancer/",
-        "name": "Audio Enhancer – Clean Up Voice and Music Online Free",
-        "isPartOf": {
-          "@id": "#site"
         }
       },
       {
         "@type": "FAQPage",
+        "@id": "https://site.example/audio-enhancer/#faq",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Does the enhancer change the speed or the pitch of my recording?",
+            "name": "Which file types can I enhance?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Timing and pitch are left exactly as recorded. Only the noise floor, the loudness and the tone change."
+              "text": "Common audio files including MP3, WAV, M4A, OGG and FLAC can be opened. The enhanced copy is downloaded as MP3 or WAV."
             }
           },
           {
             "@type": "Question",
-            "name": "Should I download WAV or MP3?",
+            "name": "Does my recording get uploaded to a server?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "WAV keeps the cleaned audio uncompressed, so it is the better choice when you will edit or mix the file again. MP3 is much smaller and plays everywhere, which suits sharing and upload."
+              "text": "The file is opened in your browser for processing. You do not need to create an account or hand over an email address to use the tool."
             }
           },
           {
             "@type": "Question",
-            "name": "Why does my voice sound slightly robotic after cleanup?",
+            "name": "How long does enhancing take?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "This happens when background noise was almost as loud as the voice in the original. A new recording made closer to the microphone will sound far better than any repair."
+              "text": "Most voice recordings are ready to play within moments of loading the file. Longer files take proportionally longer."
             }
           },
           {
             "@type": "Question",
-            "name": "Can it remove one voice or instrument from a song?",
+            "name": "Is this the same as the muffled audio maker?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. This tool cleans the mix as a whole. Separating a song into vocals, drums, bass and other parts is a paid feature."
+              "text": "No. The enhancer makes a voice clearer. The muffled audio maker does the opposite on purpose, making a clean song sound as if heard from another room."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I use the cleaned file in a podcast or video?",
+            "name": "Is the audio enhancer free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The download is a normal WAV or MP3 that imports into any editor. You are responsible for having permission to use the recording itself."
+              "text": "Yes, it is free to use with no sign-up. The paid plans on this site cover multi-track song transcription, which you can read about on the pricing page."
             }
           }
         ]

@@ -1,166 +1,135 @@
 {
-  "title": "Audio To MIDI – Free Online Converter in Your Browser",
-  "description": "Turn a WAV, M4A, OGG or FLAC recording into a MIDI file, free and without an account. Notes are found in your browser, so nothing is uploaded.",
-  "h1": "Audio To MIDI",
-  "heroText": "Audio to MIDI conversion takes a recording and writes out the notes it hears. This page is set up for WAV, M4A, OGG and FLAC files: drop one and get a MIDI file back, free and with no account. The work runs in your browser and nothing is uploaded.",
+  "title": "Audio to MIDI – Free Online Converter, No Upload",
+  "description": "Turn a WAV, M4A, OGG or FLAC recording into a MIDI file in your browser. Free for the whole track, no sign-up, and no file leaves your device.",
+  "h1": "Audio to MIDI",
+  "heroText": "Turn a WAV, M4A, OGG or FLAC recording into a MIDI file. The whole track is free, with no sign-up, and no file leaves your device. Listen to the notes against the recording first, then download. For MP3 files, use the [MP3 to MIDI converter](/).",
   "ctas": [
     {
-      "label": "Convert my audio",
+      "label": "Convert my audio now",
       "href": "/audio-to-midi/",
       "primary": true
     },
     {
-      "label": "Clean up a noisy recording",
-      "href": "/audio-enhancer/",
+      "label": "See the paid plans",
+      "href": "/pricing/",
       "primary": false
     }
   ],
   "sections": [
     {
       "id": "formats",
-      "title": "Formats you can drop",
-      "body": "Every format here is an audio file that the tool reads the same way. The difference is how much of the original recording each one kept.",
-      "table": {
-        "caption": "Audio formats this converter accepts",
-        "columns": [
-          "Format",
-          "What it stores",
-          "What that means for the notes"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "WAV",
-              "Uncompressed audio; every sample kept",
-              "Nothing in the recording is missing before conversion."
-            ],
-            "status": "unconfirmed",
-            "recordKey": "fmt-wav",
-            "observedAt": "2026-12-12"
-          },
-          {
-            "cells": [
-              "FLAC",
-              "Lossless compression; smaller than WAV",
-              "The same complete signal as WAV in a smaller file."
-            ],
-            "status": "unconfirmed",
-            "recordKey": "fmt-flac",
-            "observedAt": "2026-12-12"
-          },
-          {
-            "cells": [
-              "M4A",
-              "AAC, a lossy format used by phones and iTunes",
-              "Some detail is discarded; clear recordings still convert well."
-            ],
-            "status": "unconfirmed",
-            "recordKey": "fmt-m4a",
-            "observedAt": "2026-12-12"
-          },
-          {
-            "cells": [
-              "OGG",
-              "Lossy compression common on the web",
-              "Like M4A, some detail is discarded before the notes are found."
-            ],
-            "status": "unconfirmed",
-            "recordKey": "fmt-ogg",
-            "observedAt": "2026-12-12"
-          },
-          {
-            "cells": [
-              "MP3",
-              "The most common lossy format",
-              "Also accepted; the [MP3 To MIDI page](/) is set up for it."
-            ],
-            "status": "unconfirmed",
-            "recordKey": "fmt-mp3",
-            "observedAt": "2026-12-12"
-          }
-        ],
-        "lastCheckedAt": "2026-12-12"
-      }
+      "title": "Formats you can convert",
+      "body": "Each format is read the same way and gives the same single-track MIDI file. Only the file type changes.",
+      "items": [
+        {
+          "title": "WAV",
+          "body": "The uncompressed export from a recorder or music software. It is large, but nothing is lost before the notes are detected."
+        },
+        {
+          "title": "M4A",
+          "body": "The default for phone voice memos and many downloads. Hummed or sung ideas recorded on a phone convert directly."
+        },
+        {
+          "title": "OGG",
+          "body": "An open, compressed format often used by free recording apps."
+        },
+        {
+          "title": "FLAC",
+          "body": "A compressed format with no loss of quality, common for purchased albums and studio exports."
+        },
+        {
+          "title": "What is the same for all of them",
+          "body": "Stereo audio is mixed down to one channel and any sample rate is accepted before analysis ([Basic Pitch](https://github.com/spotify/basic-pitch-ts))."
+        }
+      ]
+    },
+    {
+      "id": "get-better-notes",
+      "title": "Get better notes",
+      "body": "The recording you start with decides most of the result.",
+      "items": [
+        {
+          "title": "Pick the cleanest take",
+          "body": "A close recording of one voice or instrument gives far fewer stray notes than a room recording with echo."
+        },
+        {
+          "title": "Convert the part you need",
+          "body": "Select one verse, riff or phrase on the waveform instead of the whole track."
+        },
+        {
+          "title": "Check fast passages slowly",
+          "body": "Hear a quick line at half speed, with its pitch unchanged, using the [audio speed changer](/audio-speed-changer/)."
+        }
+      ]
     },
     {
       "id": "limits",
       "title": "What to expect",
-      "body": "The same note-recognition model [Spotify's researchers published](https://engineering.atspotify.com/2022/6/meet-basic-pitch) runs on every format above, and it has the same limits whatever the file type.",
+      "body": "The converter has clear boundaries on every format.",
       "items": [
         {
-          "title": "One track, whatever the format",
-          "body": "A stereo WAV and a phone voice memo both come back as a single MIDI track with every instrument merged into it. The Pro plan writes vocals, drums, bass and other as [separate MIDI tracks](/pricing/)."
+          "title": "One track for everything",
+          "body": "All instruments in the recording are written to one MIDI track. Separate tracks per instrument are part of the [paid plans](/pricing/)."
         },
         {
-          "title": "Pitched instruments only",
-          "body": "Voices, piano, guitar and synths are followed. Drums have no pitch to read and may show up as stray notes."
+          "title": "Very long recordings",
+          "body": "Long files are limited by the memory of your computer, so a long rehearsal or DJ set may fail where a song succeeds ([Basic Pitch](https://github.com/spotify/basic-pitch-ts))."
         },
         {
-          "title": "Heavy effects blur the result",
-          "body": "Long reverb and many parts playing at once make the detected notes less exact than on a dry, simple recording."
+          "title": "Editing the result in Audacity",
+          "body": "For editing the result in a free desktop editor, see [how to convert MP3 to MIDI in Audacity](/mp3-to-midi-in-audacity/)."
         }
       ]
     },
     {
-      "id": "better-results",
-      "title": "Get a better result from your file",
-      "body": "Note detection reads whatever you give it. A little preparation changes the output more than the choice of format does.",
-      "items": [
-        {
-          "title": "Trim to the part you need",
-          "body": "Select the verse, riff or phrase on the waveform instead of converting minutes of silence and intro around it."
-        },
-        {
-          "title": "Remove noise first",
-          "body": "Run a hissy or roomy recording through the [audio enhancer](/audio-enhancer/) and convert the cleaned file."
-        },
-        {
-          "title": "Isolate one instrument where you can",
-          "body": "A recording of one voice or one guitar yields cleaner notes than a full mix. For learning a fast part, slow the source with the [audio speed changer](/audio-speed-changer/) before you transcribe it."
-        },
-        {
-          "title": "Need a melody instead of a transcription",
-          "body": "The [random melody generator](/random-melody-generator/) creates a new tune and exports it as a MIDI file."
-        }
-      ]
-    },
-    {
-      "id": "start-now",
-      "title": "Convert your audio now",
-      "body": "The tool at the top of this page takes your WAV, M4A, OGG or FLAC file as it is. Convert my audio now. If you were trying to do this in an audio editor, see whether [Audacity can convert MP3 to MIDI](/mp3-to-midi-in-audacity/) and what to do instead."
+      "id": "closing",
+      "title": "Ready to hear your notes?",
+      "body": "Your recording is still waiting on this page."
     }
   ],
   "faq": [
     {
-      "question": "What is audio to MIDI?",
-      "answer": "It is music transcription by software: a model listens to a recording and writes the pitch and timing of each note it hears into a MIDI file. The file holds the notes, not the sound, so you can play and edit them with any instrument in your software."
+      "question": "Does it take video files or links to streaming songs?",
+      "answer": "No. The converter reads audio files you choose from your device: WAV, M4A, OGG, FLAC and, on the main page, MP3. A video or a link to a streaming service is not accepted."
     },
     {
-      "question": "Is audio to MIDI different from MP3 to MIDI?",
-      "answer": "No. MP3 is one audio format among many, and the conversion is the same. This page is set up for WAV, M4A, OGG and FLAC recordings; an [MP3 converts on the main page](/) just as well."
+      "question": "Can I record from the microphone?",
+      "answer": "Not here. Save your recording as a file first, then drop it on the page. Phone voice memos in M4A work without any other step."
     },
     {
-      "question": "Can I transcribe a voice memo or humming?",
-      "answer": "Yes. An M4A voice memo from a phone converts like any other file. A single hummed line is among the easiest inputs, because only one note sounds at a time."
+      "question": "What is the difference between this page and the MP3 converter?",
+      "answer": "Only the file type it is set up for. Both pages run the same conversion and produce the same single-track MIDI file with the same preview."
     },
     {
-      "question": "Will the MIDI file open in my DAW?",
-      "answer": "Yes, in any DAW or notation program that imports Standard MIDI Files, which covers all the common ones. The notes arrive on one track for you to assign to an instrument."
+      "question": "Do I need to install anything?",
+      "answer": "No. The converter runs in your browser on this page. The note-detection model is downloaded to your device on first use and reused afterwards."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebPage",
+        "@id": "https://site.example/audio-to-midi/",
+        "name": "Audio to MIDI – Free Online Converter, No Upload",
+        "description": "Turn a WAV, M4A, OGG or FLAC recording into a MIDI file in your browser. Free for the whole track, no sign-up, and no file leaves your device."
+      },
+      {
         "@type": "SoftwareApplication",
         "@id": "https://site.example/audio-to-midi/#tool",
-        "name": "Audio To MIDI",
+        "name": "Audio to MIDI",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Web browser",
+        "operatingSystem": "Any desktop browser",
+        "description": "Converts a WAV, M4A, OGG or FLAC recording into a single-track MIDI file in the browser, with a piano roll preview before download.",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://site.example/#organization",
+          "name": "MP3 To MIDI，Audio To MIDI，Audio Enhancer、Audio Speed Changer，Sound Blurry"
         }
       },
       {
@@ -169,34 +138,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is audio to MIDI?",
+            "name": "Does it take video files or links to streaming songs?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It is music transcription by software: a model listens to a recording and writes the pitch and timing of each note it hears into a MIDI file. The file holds the notes, not the sound, so you can play and edit them with any instrument in your software."
+              "text": "No. The converter reads audio files you choose from your device: WAV, M4A, OGG, FLAC and, on the main page, MP3. A video or a link to a streaming service is not accepted."
             }
           },
           {
             "@type": "Question",
-            "name": "Is audio to MIDI different from MP3 to MIDI?",
+            "name": "Can I record from the microphone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. MP3 is one audio format among many, and the conversion is the same. This page is set up for WAV, M4A, OGG and FLAC recordings; an MP3 converts on the main page just as well."
+              "text": "Not here. Save your recording as a file first, then drop it on the page. Phone voice memos in M4A work without any other step."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I transcribe a voice memo or humming?",
+            "name": "What is the difference between this page and the MP3 converter?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. An M4A voice memo from a phone converts like any other file. A single hummed line is among the easiest inputs, because only one note sounds at a time."
+              "text": "Only the file type it is set up for. Both pages run the same conversion and produce the same single-track MIDI file with the same preview."
             }
           },
           {
             "@type": "Question",
-            "name": "Will the MIDI file open in my DAW?",
+            "name": "Do I need to install anything?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, in any DAW or notation program that imports Standard MIDI Files, which covers all the common ones. The notes arrive on one track for you to assign to an instrument."
+              "text": "No. The converter runs in your browser on this page. The note-detection model is downloaded to your device on first use and reused afterwards."
             }
           }
         ]

@@ -1,97 +1,124 @@
 {
-  "title": "MP3 To MIDI Pro Plans – Simple Pricing",
-  "description": "MP3 To MIDI Pro and Studio plans: more conversions, longer songs and stem-to-MIDI separation. From $9 a month, first month $4.99 for new customers. Cancel anytime.",
-  "h1": "MP3 To MIDI Pro pricing",
-  "heroText": "The plans are for people who convert songs regularly and want more of it: more conversions, longer files, and a full mix separated into one MIDI track per instrument. Every tool on the [MP3 to MIDI converter](/) is free to try before you pay.",
+  "title": "Pricing: Multi-Track, Studio and One Song",
+  "description": "Plans for turning songs into multi-track MIDI: a monthly or yearly subscription with 14 days free, or a single song paid once.",
+  "h1": "MP3 to MIDI pricing",
+  "heroText": "The single-song converter on the [home page](/) is free and needs no account. The plans below are for people who want a whole song split into vocals, drums, bass and other, each written to its own track in one MIDI file.",
   "ctas": [
     {
-      "label": "Try the free converter",
-      "href": "/",
-      "primary": true
+      "label": "Start Multi-Track free for 14 days",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "multi-track"
+    },
+    {
+      "label": "Start Studio free for 14 days",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio"
+    },
+    {
+      "label": "Get One Song",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "one-song"
+    },
+    {
+      "label": "Go yearly with Multi-Track",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "multi-track-yearly"
+    },
+    {
+      "label": "Go yearly with Studio",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio-yearly"
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Plans",
-      "body": "Two paid plans, monthly or yearly, both coming soon. Yearly is the same plan at a lower monthly cost.",
+      "title": "Choose your plan",
+      "body": "Pick a subscription if you transcribe regularly, or One Song if you have a single track in mind.",
       "items": [
         {
-          "title": "Free",
-          "body": "$0/month, no account. Single-track conversion, the [muffled audio maker](/muffled-audio-maker/), the speed changer, the enhancer and the melody generator, all with no account."
+          "title": "Multi-Track",
+          "body": "$9.99 a month. For musicians who transcribe a few songs a month. 14 days free, no card needed, for new customers."
         },
         {
-          "title": "Pro",
-          "body": "Coming soon. $9/month, with the first month at $4.99 for new customers. For regular users. Cancel anytime."
-        },
-        {
-          "title": "Pro, billed yearly",
-          "body": "Coming soon. $90/year, billed yearly (that is $7.50 a month, 17% less than monthly). For regular users who stay."
+          "title": "Multi-Track (yearly)",
+          "body": "$8.33 a month, save 17% against the monthly plan, billed $99.90 yearly. For the same work, paid once a year."
         },
         {
           "title": "Studio",
-          "body": "Coming soon. $19/month. For people who transcribe songs most days. Cancel anytime."
+          "body": "$19.99 a month. For people who transcribe often and want longer songs and bigger batches. 14 days free, no card needed, for new customers."
         },
         {
-          "title": "Studio, billed yearly",
-          "body": "Coming soon. $180/year, billed yearly (that is $15 a month, 17% less than monthly). For people who transcribe songs most days."
+          "title": "Studio (yearly)",
+          "body": "$16.66 a month, save 17% against the monthly plan, billed $199.90 yearly. For regular work, paid once a year."
+        },
+        {
+          "title": "One Song",
+          "body": "$4.99 once. For one song, with no subscription to remember to cancel."
         }
       ]
     },
     {
       "id": "comparison",
-      "title": "Compare plans",
-      "body": "These rows are what separates the plans.",
+      "title": "What each plan includes",
+      "body": "The limits are what separate the plans; everything else is the same tool.",
       "table": {
-        "caption": "What each plan includes",
+        "caption": "Plan limits",
         "columns": [
-          "Free",
-          "Pro",
-          "Studio"
+          "Multi-Track",
+          "Studio",
+          "One Song"
         ],
         "rows": [
           {
             "cells": [
-              "Price",
-              "$0",
-              "$9 a month or $90 a year",
-              "$19 a month or $180 a year"
-            ]
+              "Usage per month",
+              "600",
+              "999"
+            ],
+            "status": "working",
+            "recordKey": "limit-usage",
+            "observedAt": "2026-12-12"
           },
           {
             "cells": [
-              "Paid uses a month",
-              "Not needed",
-              "40"
-            ]
+              "Multi-track minutes",
+              "60 a month",
+              "180 a month"
+            ],
+            "status": "working",
+            "recordKey": "limit-track-minutes",
+            "observedAt": "2026-12-12"
           },
           {
             "cells": [
               "Longest song",
-              "Free allowance",
-              "60 minutes"
-            ]
+              "15 minutes",
+              "30 minutes"
+            ],
+            "status": "working",
+            "recordKey": "limit-song-length",
+            "observedAt": "2026-12-12"
           },
           {
             "cells": [
-              "Single-track conversions a month",
-              "Free allowance",
-              "200"
-            ]
-          },
-          {
-            "cells": [
-              "Separate a song into vocals, drums, bass and other, one MIDI track each",
-              "Not included",
-              "Included"
-            ]
-          },
-          {
-            "cells": [
-              "Unused allowance carried over",
-              "None",
-              "3×"
-            ]
+              "Files per batch",
+              "1",
+              "10"
+            ],
+            "status": "working",
+            "recordKey": "limit-batch",
+            "observedAt": "2026-12-12"
           }
         ],
         "lastCheckedAt": "2026-12-12"
@@ -100,60 +127,95 @@
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "Secure checkout. Cancel anytime."
+      "body": "Secure checkout, cancel anytime."
     }
   ],
   "faq": [
     {
-      "question": "When am I charged?",
-      "answer": "At checkout, then at the start of each billing period: monthly for the monthly plans and once a year for the yearly ones."
-    },
-    {
-      "question": "Can I use the free tools without a plan?",
-      "answer": "Yes. The single-track converter, the [muffled audio maker](/muffled-audio-maker/) and the other tools stay free with no account. A plan adds conversions, longer songs and stem separation."
+      "question": "How does the 14 free days work?",
+      "answer": "New customers get 14 days of Multi-Track or Studio at no cost, and no card is asked for. When the 14 days end, pick a paid plan to carry on with multi-track conversion."
     },
     {
       "question": "How do I cancel?",
-      "answer": "From your account, any time before the next renewal. The plan stays active until the end of the period you already paid for, and you keep your allowance meanwhile."
+      "answer": "Cancel from your account at any time. The plan keeps working until the end of the period you paid for, and nothing is charged after that. Yearly plans work the same way."
+    },
+    {
+      "question": "Does One Song renew?",
+      "answer": "No. It is paid once and nothing is charged afterwards. If you later want more songs, buy it again or move to a subscription."
+    },
+    {
+      "question": "What happens to unused minutes?",
+      "answer": "Subscription minutes are granted per month, so each month brings a fresh allowance. One Song minutes are a total for the purchase, not a monthly amount."
     },
     {
       "question": "Can I get a refund?",
-      "answer": "Refunds follow the terms on the [refund page](/refund/). To ask for one, write through the [contact form](/contact/) with the email address you paid with and the date of the payment."
-    },
-    {
-      "question": "Is my card data stored on this site?",
-      "answer": "No. Payment is handled by the payment provider at checkout, and only they see your card details. This site receives confirmation of the payment, as described in the [privacy policy](/privacy/)."
+      "answer": "Refunds and cancellations follow the [refund policy](/refund/). If a result went wrong, write through the [contact page](/contact/) with your order and the file you used."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "MP3 To MIDI Pro",
-    "description": "Paid plans for the MP3 to MIDI converter: more conversions, longer songs and stem-to-MIDI separation.",
-    "offers": [
+    "@graph": [
       {
-        "@type": "Offer",
-        "name": "Pro",
-        "price": "4.99",
-        "priceCurrency": "USD"
+        "@type": "WebPage",
+        "@id": "https://site.example/pricing/",
+        "name": "MP3 to MIDI pricing",
+        "description": "Plans for turning songs into multi-track MIDI: a monthly or yearly subscription with 14 days free, or a single song paid once.",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
       },
       {
-        "@type": "Offer",
-        "name": "Pro yearly",
-        "price": "90",
-        "priceCurrency": "USD"
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "MP3 To MIDI，Audio To MIDI，Audio Enhancer、Audio Speed Changer，Sound Blurry",
+        "url": "https://site.example/"
       },
       {
-        "@type": "Offer",
-        "name": "Studio",
-        "price": "19",
-        "priceCurrency": "USD"
-      },
-      {
-        "@type": "Offer",
-        "name": "Studio yearly",
-        "price": "180",
-        "priceCurrency": "USD"
+        "@type": "FAQPage",
+        "@id": "https://site.example/pricing/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the 14 free days work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New customers get 14 days of Multi-Track or Studio at no cost, and no card is asked for. When the 14 days end, pick a paid plan to carry on with multi-track conversion."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel from your account at any time. The plan keeps working until the end of the period you paid for, and nothing is charged after that. Yearly plans work the same way."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does One Song renew?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It is paid once and nothing is charged afterwards. If you later want more songs, buy it again or move to a subscription."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to unused minutes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Subscription minutes are granted per month, so each month brings a fresh allowance. One Song minutes are a total for the purchase, not a monthly amount."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Refunds and cancellations follow the refund policy. If a result went wrong, write through the contact page with your order and the file you used."
+            }
+          }
+        ]
       }
     ]
   }

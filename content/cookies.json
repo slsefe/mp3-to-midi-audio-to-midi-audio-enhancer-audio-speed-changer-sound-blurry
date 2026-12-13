@@ -1,61 +1,73 @@
 {
-  "title": "Cookie Policy – MP3 To MIDI",
-  "description": "What this site stores in your browser: a sign-in session and checkout handled by the payment provider. Your audio is converted on your device.",
+  "title": "Cookie Policy – The Cookies This Site Uses",
+  "description": "The tools set no cookies. This page lists the few that signing in and checkout use, what each holds, and how to remove them.",
   "h1": "Cookie Policy",
-  "heroText": "This page explains what this site stores in your browser. In short: very little. The tools run on your device, and the only things kept are what a sign-in session and a checkout need.",
+  "heroText": "The free tools set no cookies at all. Only signing in and paying for a plan place any on your browser, and this page names each one.",
   "ctas": [
     {
-      "label": "Ask a question about cookies",
-      "href": "/contact/",
-      "primary": true
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "what-this-site-sets",
-      "title": "What this site sets",
-      "body": "Most of what you do here leaves nothing behind. Music transcription, the speed changer and the audio filters all run in your browser, so your recording is never sent to a server that would need to remember you.",
+      "id": "cookies-used",
+      "title": "The cookies this site sets",
+      "body": "Two small groups, and nothing for advertising or tracking across other websites.",
       "items": [
         {
           "title": "Sign-in session",
-          "body": "When you sign in for a paid plan, a session identifier keeps you logged in. It contains no password and expires when you sign out or clear it."
+          "body": "After you sign in with Google, a cookie keeps you signed in. It holds a session identifier, not your password."
         },
         {
-          "title": "Checkout",
-          "body": "Payment is handled by the payment provider, whose own cookies apply on its pages during checkout. See [Pricing](/pricing/) for the plans."
-        },
-        {
-          "title": "Player settings",
-          "body": "Small preferences such as the last volume you chose for the piano roll preview may be kept in your browser's local storage on your device only."
+          "title": "Checkout state",
+          "body": "While you buy a plan, a temporary cookie remembers which plan you chose. It lasts only while you are checking out."
         }
       ]
     },
     {
-      "id": "what-this-site-does-not-do",
-      "title": "What stays out",
-      "body": "This site shows no advertising, so it sets no advertising cookies and builds no cross-site advertising profile from your visits.",
+      "id": "third-party",
+      "title": "What the sign-in and payment services set",
+      "body": "Google and the payment processor may set their own cookies on their own pages during sign-in and checkout.",
       "items": [
         {
-          "title": "No upload of your audio",
-          "body": "Files you drop for conversion, including detail like a pitch bend, are read and processed on your device and are not stored by this site."
+          "title": "Where their rules apply",
+          "body": "Those cookies follow the rules of the service that sets them, not this policy."
         }
       ]
     },
     {
       "id": "managing-cookies",
-      "title": "Managing cookies",
-      "body": "Your browser can show, block or delete anything this site stores; blocking the session will simply sign you out. The wider rules are in the [Privacy Policy](/privacy/) and the [Terms of Service](/terms/)."
+      "title": "Managing or deleting cookies",
+      "body": "You can block or delete cookies in your browser's settings. The tools keep working without them; only staying signed in and buying a plan need them.",
+      "items": [
+        {
+          "title": "Related pages",
+          "body": "What else the site stores is in the [privacy policy](/privacy/), and the [terms of service](/terms/) cover your use of the site."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cookie Policy",
-    "url": "https://site.example/cookies/",
-    "inLanguage": "en",
-    "publisher": {
-      "@type": "Organization",
-      "name": "MP3 To MIDI"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "MP3 To MIDI",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "MP3 To MIDI",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   }
 }

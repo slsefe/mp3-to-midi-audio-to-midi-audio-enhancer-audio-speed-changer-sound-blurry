@@ -1,16 +1,16 @@
 {
-  "title": "Random Melody Generator – Create a MIDI Melody Online",
-  "description": "Free random melody generator: pick a key, a scale and a length, get an original tune you can play and download as a MIDI file. Runs in your browser, no sign-up.",
+  "title": "Random Melody Generator – Free, Play It, Export MIDI",
+  "description": "Generate a random melody in the key and scale you choose, play it in your browser and download it as a MIDI file. Free, no sign-up, nothing to install.",
   "h1": "Random Melody Generator",
-  "heroText": "This random melody generator writes a short original tune and plays it back. Pick a key, a scale and a length, and it chooses notes that belong together, so you have something to hum, edit or build a track on within seconds. It is free, needs no sign-up and runs in your browser. To go the other way, from a recording to notes, use the [audio to MIDI converter](/audio-to-midi/).",
+  "heroText": "Pick a key, a scale and a length, and this free random melody generator writes a melody you can play straight away and download as a MIDI file. No sign-up and nothing to install.",
   "ctas": [
     {
-      "label": "Generate my melody",
+      "label": "Generate a melody",
       "href": "/random-melody-generator/",
       "primary": true
     },
     {
-      "label": "See what the paid plans add",
+      "label": "See what the plans add",
       "href": "/pricing/",
       "primary": false
     }
@@ -19,169 +19,149 @@
     {
       "id": "how-it-works",
       "title": "How it works",
-      "body": "Three choices shape the tune. The tool does the rest on your device.",
+      "body": "You set three things and the melody appears as notes you can hear before you save it.",
       "steps": [
         {
-          "title": "Choose a key",
-          "body": "The key is the note the tune treats as home. Every note the tool picks relates to it, so the melody sounds settled when it stops."
+          "title": "Choose key, scale and length",
+          "body": "Pick the key and the scale the notes should come from, then how long the melody should run."
         },
         {
-          "title": "Choose a scale",
-          "body": "A scale is the small set of notes the tune may use. Major and minor give the familiar bright and sombre colours. The notes are drawn only from the scale you pick, so nothing clashes."
+          "title": "Play it",
+          "body": "Press play to hear the result before you save it. In a music program the notes then show as a piano roll, the same time-and-pitch view the [MP3 to MIDI converter](/) gives for transcribed songs."
         },
         {
-          "title": "Choose a length",
-          "body": "A few bars make a ringtone or a hook. A longer melody has room to develop and come back to its opening idea."
-        },
-        {
-          "title": "Listen, then save",
-          "body": "Press play to hear the result. Generate again for a different tune with the same settings, and download the one you like as a MIDI file."
+          "title": "Export the MIDI file",
+          "body": "Download the melody as a Standard MIDI File and open it in any music software."
         }
       ]
     },
     {
-      "id": "uses",
-      "title": "What people do with a melody",
-      "body": "A starting point is often the hardest part of writing. Four ways this one gets used.",
+      "id": "choosing-a-key",
+      "title": "Choosing the key",
+      "body": "The key decides which notes the melody may use and where it feels at rest. Each one is written as a key signature: the sharps or flats that sit at the start of a staff.",
       "items": [
         {
-          "title": "Beat a blank page",
-          "body": "Start a track from a tune you did not plan. Keep the first half, change the rest, and it becomes yours."
+          "title": "Major keys",
+          "body": "C, G, D and F major tend to sound bright and steady. They are a safe start for tunes you want to feel simple."
         },
         {
-          "title": "Practise improvisation",
-          "body": "Generate a line in a key you are learning, play it, then answer it with your own notes from the same scale."
+          "title": "Minor keys",
+          "body": "A, E and D minor turn up often in film and game music when a tune should feel sad or tense."
         },
         {
-          "title": "Test an idea quickly",
-          "body": "Hear how a chord progression sounds with a melody over it before you spend an evening writing one."
-        },
-        {
-          "title": "Teach",
-          "body": "Show students how a scale becomes a tune: same notes, different order, different rhythm."
+          "title": "Sharps or flats",
+          "body": "Keys with sharps (D, E, A major) often suit guitar writing. Flat keys (F, B-flat, E-flat major) sit well for brass and winds."
         }
       ]
     },
     {
-      "id": "about-midi",
-      "title": "Why you get a MIDI file",
-      "body": "MIDI stores the notes, not a recording. That is what makes the result useful.",
+      "id": "choosing-a-scale",
+      "title": "Choosing the scale",
+      "body": "The scale narrows the key to a particular mood. These are the ones worth knowing before you press play.",
       "items": [
         {
-          "title": "Editable",
-          "body": "Every note has a pitch, a start time and a length. Move them one by one in the piano roll of any music program."
+          "title": "Major and natural minor",
+          "body": "The everyday sound of most pop and folk. If you are unsure, start here."
         },
         {
-          "title": "Instrument-independent",
-          "body": "Play the same file with a piano, a synth or a whole orchestra. The notes stay; the sound is your choice."
+          "title": "Harmonic minor",
+          "body": "Raises the seventh note, which gives the melody an older, classical or eastern flavour."
         },
         {
-          "title": "Printable",
-          "body": "Notation programs turn the file into sheet music you can read, mark up and hand to a player."
+          "title": "Dorian",
+          "body": "A minor scale with a brighter sixth. Common in jazz, funk and film cues."
         },
         {
-          "title": "Small",
-          "body": "A melody file is a few kilobytes, easy to email or drop into a project folder."
+          "title": "Mixolydian",
+          "body": "A major scale with a lowered seventh. It gives blues rock and folk riffs their loose, rolling feel."
+        },
+        {
+          "title": "Pentatonic",
+          "body": "Five notes only, so almost any order of them sounds right. Good for beginners and for hooks."
         }
       ]
     },
     {
-      "id": "next-steps",
-      "title": "Where the melody goes next",
-      "body": "The tune is raw material. This table shows the usual next move and the tool for it.",
-      "table": {
-        "caption": "Next steps for a generated melody",
-        "columns": [
-          "You want",
-          "Use",
-          "Result"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Real instrument sounds",
-              "Any music program or notation software",
-              "A finished recording or printable sheet music"
-            ]
-          },
-          {
-            "cells": [
-              "A recording turned into notes instead",
-              "The MP3 to MIDI converter",
-              "A single-track MIDI file with a piano roll"
-            ]
-          },
-          {
-            "cells": [
-              "A slower copy to play along",
-              "The Audio Speed Changer",
-              "The same tune or song at a practising pace"
-            ]
-          },
-          {
-            "cells": [
-              "Voice or instruments heard more clearly",
-              "The Audio Enhancer",
-              "Less noise and even loudness"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "limits",
-      "title": "What it does not write",
-      "body": "The tool writes one melodic line. Harmony and arrangement are left to you.",
+      "id": "what-you-get",
+      "title": "What you get and what you don't",
+      "body": "The file is a single track of plain notes with a start, a length and a pitch. That keeps it small and easy to edit, and it sets a few limits.",
       "items": [
         {
-          "title": "Chords and bass",
-          "body": "Add them in your music program, or use the scale you chose as the pool for the other parts."
+          "title": "Notes, not audio",
+          "body": "A MIDI file holds no sound of its own. You choose the instrument in your music software, from piano to synth."
         },
         {
-          "title": "Lyrics and audio",
-          "body": "It gives you notes, not words or a rendered song. Pick the instrument sound in your editor."
+          "title": "One melodic line",
+          "body": "You get a melody with no chords, bass or drums. Add those yourself in a DAW."
         }
       ]
     },
     {
-      "id": "start-now",
-      "title": "Get a tune to start from",
-      "body": "Choose your settings in the tool above and press play: [Generate my melody](/random-melody-generator/)."
+      "id": "after-you-export",
+      "title": "After you export",
+      "body": "A melody is a starting point. From the MIDI file you can build an arrangement, or go the other way and turn a recording into notes with the [audio to MIDI converter](/audio-to-midi/). If you want a song taken apart into vocal, drum, bass and other tracks, the [pricing page](/pricing/) shows the plan that does it.",
+      "items": [
+        {
+          "title": "Build an arrangement",
+          "body": "Drop the file into a DAW, assign an instrument, then copy the melody to a bass or pad track and edit it."
+        },
+        {
+          "title": "Slow it down to learn it",
+          "body": "Export the melody as audio, then use the [audio speed changer](/audio-speed-changer/) to practise it at a slower speed with the pitch kept."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Out of ideas? Let the tool start",
+      "body": "Choose a key and scale, and you will have a melody to react to in seconds.",
+      "items": [
+        {
+          "title": "Ready",
+          "body": "Press play, keep what you like, and [download the MIDI](/random-melody-generator/)."
+        }
+      ]
     }
   ],
   "faq": [
     {
-      "question": "Can I use the melody in my own music?",
-      "answer": "Yes. The tune is written by the tool's own rules from plain notes, with no samples and no borrowing from existing songs, so what you generate is yours to use, change and release."
+      "question": "Can I use a generated melody in my own song?",
+      "answer": "Yes. The melody is produced from the settings you choose and is yours to keep for your own music."
     },
     {
-      "question": "Why a MIDI file and not an MP3?",
-      "answer": "A MIDI file can be edited note by note and played with any instrument sound. An MP3 is a fixed recording. If you need audio, load the file in a music program and export from there."
+      "question": "How random is the melody?",
+      "answer": "Every note is chosen by chance inside the key and scale you picked, so the result is different each time, yet stays in tune. Nothing is taken from existing songs."
     },
     {
-      "question": "Where does the tune come from?",
-      "answer": "From a set of musical rules that run in your browser, which is why it appears at once and costs nothing. No recording of a real song is used, and nothing is sent to a server."
+      "question": "What format is the download?",
+      "answer": "A Standard MIDI File with one track. It opens in Ableton Live, FL Studio, Logic Pro, Cubase, GarageBand, Reaper and free editors such as MuseScore."
     },
     {
-      "question": "Will I get the same melody twice?",
-      "answer": "Each generation picks fresh notes from your key and scale. Download a tune you like before you generate again, because the next one takes its place in the player."
+      "question": "Can I edit the notes?",
+      "answer": "Not on this page. Export the file and edit it in any MIDI editor or DAW, where you can move, delete and re-time single notes."
     },
     {
-      "question": "Can it write a song with several instruments?",
-      "answer": "No. It writes one melody line. Polyphonic transcription, several parts of a real recording into one multi-track file, is part of the [stem transcription on the Pro plans](/pricing/)."
+      "question": "Does it cost anything?",
+      "answer": "The melody generator is free and needs no sign-up. The paid plans on the pricing page are for the multi-track transcription of whole songs, not for this tool."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "SoftwareApplication",
-        "@id": "https://site.example/random-melody-generator/#software",
-        "name": "Random Melody Generator",
+        "@type": "WebPage",
+        "@id": "https://site.example/random-melody-generator/",
         "url": "https://site.example/random-melody-generator/",
+        "name": "Random Melody Generator – Free, Play It, Export MIDI"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/random-melody-generator/#tool",
+        "name": "Random Melody Generator",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Web browser",
-        "description": "Generates a random melody in a chosen key, scale and length and exports it as a MIDI file, in the browser.",
+        "operatingSystem": "Any",
+        "url": "https://site.example/random-melody-generator/",
+        "description": "Generates a random melody in a chosen key, scale and length, plays it in the browser and exports it as a Standard MIDI File.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -191,7 +171,48 @@
       {
         "@type": "FAQPage",
         "@id": "https://site.example/random-melody-generator/#faq",
-        "mainEntity": []
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I use a generated melody in my own song?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The melody is produced from the settings you choose and is yours to keep for your own music."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How random is the melody?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every note is chosen by chance inside the key and scale you picked, so the result is different each time, yet stays in tune. Nothing is taken from existing songs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What format is the download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Standard MIDI File with one track. It opens in Ableton Live, FL Studio, Logic Pro, Cubase, GarageBand, Reaper and free editors such as MuseScore."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I edit the notes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not on this page. Export the file and edit it in any MIDI editor or DAW, where you can move, delete and re-time single notes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it cost anything?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The melody generator is free and needs no sign-up. The paid plans on the pricing page are for the multi-track transcription of whole songs, not for this tool."
+            }
+          }
+        ]
       }
     ]
   }

@@ -1,89 +1,76 @@
 {
-  "title": "About MP3 To MIDI: Who Runs It and How It Works",
-  "description": "What this site does for musicians and creators, how its tools treat your files, what they leave out, and who runs the site.",
-  "h1": "About",
-  "heroText": "This site is a set of free audio tools for people who work with recordings: musicians who want a song as MIDI notes, podcasters and students cleaning up a voice memo, and anyone who needs a track slowed, muffled or given a fresh melody.",
+  "title": "About This MP3 to MIDI Site",
+  "description": "Who this site is for, how its converter works on your own device, what it does not do, and who runs it.",
+  "h1": "About MP3 To MIDI",
+  "heroText": "This site exists so anyone can turn a recording into MIDI notes without installing software or uploading a song. The tools run in your browser; [start with the MP3 to MIDI converter](/).",
   "ctas": [
     {
-      "label": "Convert a song to MIDI",
+      "label": "Convert an MP3 to MIDI now",
       "href": "/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "how-results-are-made",
-      "title": "How a result is made",
-      "body": "Four things decide what you get back from any of them.",
+      "id": "who-its-for",
+      "title": "Who it is for",
+      "body": "Musicians who want to remix, learn or reprint a passage, producers who need a starting melody, and anyone who has an MP3 and wants its notes."
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the tools work",
+      "body": "The converter reads an audio file on your own device and returns a single-track MIDI file, shown as a piano roll you can play before downloading.",
       "items": [
         {
-          "title": "What it reads",
-          "body": "An audio file from your device, such as an MP3, WAV, M4A, OGG or FLAC recording, or a section you mark on its waveform."
+          "title": "Conversion",
+          "body": "A note detection model finds the pitched notes in the recording. Nothing is sent to a server; read [how audio to MIDI works](/audio-to-midi/)."
         },
         {
-          "title": "Where it runs",
-          "body": "Conversion, cleanup and speed changes are processed on your own device, so a recent browser such as Chrome, Edge, Firefox or Safari is needed. Very old browsers cannot run the tools."
-        },
-        {
-          "title": "What it returns",
-          "body": "A cleaned or re-timed audio file, or a MIDI file whose notes you can play and read as a piano roll before downloading."
-        },
-        {
-          "title": "What the paid plans add",
-          "body": "Pro and Studio plans add more monthly use and stem separation. Their allowances are on the [pricing page](/pricing)."
+          "title": "Other tools",
+          "body": "A muffled audio maker, an [audio speed changer](/audio-speed-changer/), an audio enhancer and a random melody generator run the same way."
         }
       ]
     },
     {
-      "id": "what-it-leaves-out",
-      "title": "What it leaves out",
-      "body": "The tools are deliberately small. Each does one job and does not imitate a full recording studio.",
+      "id": "what-it-does-not-do",
+      "title": "What it does not do",
+      "body": "The free tools are deliberately small.",
       "items": [
         {
           "title": "No sheet music",
-          "body": "Notes come out as MIDI and a piano roll, not as engraved scores. You can open the MIDI file in a notation program to print it."
+          "body": "The output is MIDI notes, not a printed score."
         },
         {
-          "title": "No cloud library",
-          "body": "Files are not saved in an account. When you close the page, the copy in the tool is gone, so download what you want to keep."
-        },
-        {
-          "title": "No multi-track editing",
-          "body": "Timing edits, mixing and plug-ins belong in a digital audio workstation. The [MP3 to MIDI converter](/audio-to-midi/) hands it a file to work with."
+          "title": "No uploads or accounts for the free tools",
+          "body": "There is nothing to store because your file never leaves your device."
         }
       ]
     },
     {
       "id": "who-runs-it",
-      "title": "Who runs it and how to reach them",
-      "body": "The site is run by one independent owner, with no company, studio or team behind it. It is not affiliated with the makers of any audio format, instrument or editing software named on these pages. If a result looks wrong or a feature you need is missing, write through the form on the [contact page](/contact/)."
+      "title": "Who runs it",
+      "body": "An independent site run by its owner. Questions or a result that looks wrong go through the [contact page](/contact/); the paid multi-track plans are on the [pricing page](/pricing/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "AboutPage",
+        "@id": "https://site.example/about/",
+        "name": "About MP3 To MIDI",
+        "description": "Who this site is for, how its converter works on your own device, what it does not do, and who runs it.",
+        "inLanguage": "en",
+        "mainEntity": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
         "@type": "Organization",
-        "@id": "#org",
-        "name": "MP3 To MIDI",
-        "url": "https://site.example/"
-      },
-      {
-        "@type": "WebSite",
-        "@id": "#site",
+        "@id": "https://site.example/#organization",
+        "name": "MP3 To MIDI，Audio To MIDI，Audio Enhancer、Audio Speed Changer，Sound Blurry",
         "url": "https://site.example/",
-        "name": "MP3 To MIDI",
-        "publisher": {
-          "@id": "#org"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "url": "https://site.example/about/",
-        "name": "About",
-        "isPartOf": {
-          "@id": "#site"
-        }
+        "description": "An independent site run by its owner, offering free browser tools that turn audio into MIDI and edit sound."
       }
     ]
   }

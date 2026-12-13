@@ -1,12 +1,12 @@
 {
-  "title": "Contact MP3 To MIDI – Send a Message",
-  "description": "Report a wrong result, ask for a feature, question a charge or request a deletion. The form on this page reaches the site's owner.",
-  "h1": "Contact",
-  "heroText": "Use the form on this page to reach the person who runs this site. Messages arrive straight in the site's own inbox and are read by the owner, not a call centre.",
+  "title": "Contact Us – Get Help With Any Tool",
+  "description": "Tell us about a result that looks wrong, a missing feature or a billing question. The form on this page sends your message to the person who runs the site.",
+  "h1": "Contact Us",
+  "heroText": "Use the form on this page to reach the person who runs this site. Every message is kept in the site's own inbox and and answered in the order it arrives.",
   "ctas": [
     {
-      "label": "Convert a song to MIDI",
-      "href": "/",
+      "label": "Send my message",
+      "href": "/contact/",
       "primary": true
     }
   ],
@@ -14,49 +14,49 @@
     {
       "id": "what-to-write",
       "title": "What to write about",
-      "body": "Most messages fall into four kinds. The more you include, the faster each one can be answered.",
+      "body": "One message, one subject, is answered fastest. These are the kinds of messages this page is for.",
       "items": [
         {
           "title": "A result that looks wrong",
-          "body": "Say which tool you used, the length and format of the file, and what you expected against what you got. A screenshot of the result helps."
+          "body": "Include the tool you used, the audio file's length and format, and what you expected instead. For a transcription, say whether a wrong note, a missing chord or a lost pitch bend (a note that slides rather than sits on one pitch) is the problem."
         },
         {
           "title": "A missing feature",
-          "body": "Describe the job you were trying to do. That tells us more than a list of buttons."
+          "body": "Describe the outcome you wanted, such as a multi-track music transcription of a full band recording, and what you did instead."
         },
         {
           "title": "A plan or billing question",
-          "body": "Include the email you signed in with and, for a charge, the date and amount. Card details are never needed."
+          "body": "Add the plan name, the date of the charge and the email you signed in with, so the payment can be found."
         },
         {
-          "title": "A privacy or deletion request",
-          "body": "Name the email of your account and what should be removed. You can read what is kept on the [privacy page](/privacy)."
+          "title": "A privacy request",
+          "body": "Ask for your account, your saved messages or your sign-in data to be deleted. Say what should be removed."
         }
       ]
     },
     {
-      "id": "what-to-expect",
-      "title": "What to expect",
-      "body": "The owner answers messages personally, in the order they arrive. A question about the plans is answered from their terms, which you can also read on the [pricing page](/pricing)."
-    },
-    {
-      "id": "not-covered",
-      "title": "What this site cannot help with",
-      "body": "Some requests are outside what the owner can do.",
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "Some requests never reach a useful answer here, so check the list before you write.",
       "items": [
         {
-          "title": "Recovering an edited file",
-          "body": "Files are handled on your device and are not stored, so a lost download cannot be sent back to you. Run the tool again instead."
+          "title": "Copyrighted recordings",
+          "body": "Do not send songs you have no right to use. The free tools work on your own device and never receive your audio."
         },
         {
-          "title": "Rights to a recording",
-          "body": "Questions about who owns a song or a sample go to the people who made it or released it."
+          "title": "Clearing rights",
+          "body": "Whether you may transcribe, sample or remix a recording is a question for the rights holder."
         },
         {
-          "title": "Other companies' software",
-          "body": "Problems with an editor, a payment card account or a sign-in provider belong with that provider's own support."
+          "title": "Your audio editor",
+          "body": "Problems with software on your computer belong with its maker. For one common case there is a [guide to converting MP3 to MIDI in Audacity](/mp3-to-midi-in-audacity/)."
         }
       ]
+    },
+    {
+      "id": "before-you-write",
+      "title": "Before you write",
+      "body": "The answer to a billing question is often already on the [pricing page](/pricing/), and the [refund and cancellation policy](/refund/) explains charges and cancellations."
     }
   ],
   "schema": {
@@ -64,31 +64,19 @@
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "#org",
+        "@id": "https://site.example/#organization",
         "name": "MP3 To MIDI",
-        "url": "https://site.example/",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "contactType": "customer support",
-          "url": "https://site.example/contact/"
-        }
+        "url": "https://site.example/"
       },
       {
         "@type": "WebSite",
-        "@id": "#site",
+        "@id": "https://site.example/#website",
         "url": "https://site.example/",
         "name": "MP3 To MIDI",
         "publisher": {
-          "@id": "#org"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "url": "https://site.example/contact/",
-        "name": "Contact",
-        "isPartOf": {
-          "@id": "#site"
-        }
+          "@id": "https://site.example/#organization"
+        },
+        "inLanguage": "en"
       }
     ]
   }
