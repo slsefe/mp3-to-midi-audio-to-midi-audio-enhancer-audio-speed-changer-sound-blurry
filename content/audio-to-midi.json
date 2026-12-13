@@ -127,7 +127,7 @@
     {
       "id": "start-now",
       "title": "Convert your audio now",
-      "body": "The tool at the top of this page takes your WAV, M4A, OGG or FLAC file as it is. Convert my audio now."
+      "body": "The tool at the top of this page takes your WAV, M4A, OGG or FLAC file as it is. Convert my audio now. If you were trying to do this in an audio editor, see whether [Audacity can convert MP3 to MIDI](/mp3-to-midi-in-audacity/) and what to do instead."
     }
   ],
   "faq": [

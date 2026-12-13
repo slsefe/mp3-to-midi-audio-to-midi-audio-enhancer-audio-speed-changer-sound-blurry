@@ -22,7 +22,15 @@ export function SitePage({ route, content, config, tool, after }: NativePageProp
       <SiteHeader config={config} />
       <main id="main">
         {tool ? <HeroTool id={route.path === "/" ? "converter" : undefined} title={content.h1} intro={lead}>{tool}</HeroTool> : (
-          <Section id="intro" title={content.h1} lead={lead} level={1} className="ss-page-intro" />
+          <Section id="intro" title={content.h1} lead={lead} level={1} className="ss-page-intro">
+            {route.routeArchetype === "article_guide" && content.ctas?.length ? (
+              <p className="ss-guide-ctas">
+                {content.ctas.map((cta) => (
+                  <a key={cta.href} href={cta.href} className={cta.primary ? "ss-primary" : "ss-secondary"}>{cta.label}</a>
+                ))}
+              </p>
+            ) : null}
+          </Section>
         )}
         {after}
         {(tool ? sections : rest).map((section) => (

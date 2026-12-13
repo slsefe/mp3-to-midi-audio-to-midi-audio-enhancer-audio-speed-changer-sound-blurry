@@ -378,6 +378,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/mp3-to-midi-in-audacity/",
+      "contentKey": "mp3-to-midi-in-audacity",
+      "routeArchetype": "article_guide",
+      "title": "Audacity MP3 to MIDI: Can It, How To, and What to Expect",
+      "description": "Can Audacity convert MP3 to MIDI? A plain answer, the closest workflow inside Audacity, why results get messy, and a no-plugin browser route.",
+      "index": true,
+      "navLabel": "Audacity Guide",
+      "lastModified": "2026-12-13",
+      "canonical": "/mp3-to-midi-in-audacity/"
     }
   ],
   "nav": [
@@ -392,6 +403,10 @@
     {
       "label": "Audio To MIDI",
       "href": "/audio-to-midi/"
+    },
+    {
+      "label": "Audacity Guide",
+      "href": "/mp3-to-midi-in-audacity/"
     }
   ],
   "navGroups": [],
@@ -2665,6 +2680,15 @@
       ]
     },
     {
+      "title": "Guides",
+      "links": [
+        {
+          "label": "Audacity Guide",
+          "href": "/mp3-to-midi-in-audacity/"
+        }
+      ]
+    },
+    {
       "title": "Site",
       "links": [
         {
@@ -2710,5 +2734,8 @@
       "own_domain",
       "google_sign_in"
     ]
+  },
+  "analyticsTags": {
+    "ga4": "G-SWGF1TH34F"
   }
 }
