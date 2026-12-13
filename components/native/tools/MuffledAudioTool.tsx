@@ -10,7 +10,7 @@ import { encodeWav } from "@/lib/audio/wav";
 import { baseName } from "@/lib/audio/encode";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 import { useSource } from "./useSource";
-import { ErrorLine, Figures, Progress, ResultShell, SourceField, Transport, formatTime, useObjectUrl } from "./ui";
+import { ErrorLine, Figures, Progress, ResultShell, SourceField, Transport, formatTime, useObjectUrl, RunAction } from "./ui";
 import { FileId, AudioDownloads } from "./parts";
 
 const PRESETS: Record<MufflePreset, { cutoff: number; intensity: number; label: "muffledWall" | "muffledUnderwater" | "muffledRoom" | "muffledCustom" }> = {
@@ -105,9 +105,9 @@ export function MuffledAudioTool({ t }: { t: UiStrings }) {
             <output>{formatMessage(t.percent, { value: intensity })}</output>
           </span>
         </Field>
-        <button type="button" className="ss-primary tool-run" onClick={start} aria-busy={run.state === "working"} aria-disabled={run.state === "working"}>
+        <RunAction className="tool-run" onClick={start} aria-busy={run.state === "working"} aria-disabled={run.state === "working"}>
           {run.state === "working" ? t.muffledWorking : t.muffledStart}
-        </button>
+        </RunAction>
       </div>
     </>} result={<>
       {run.state === "working" ? <Progress label={t.muffledWorking} percent={run.percent} /> : null}

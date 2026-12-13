@@ -4,7 +4,7 @@
 // a preview of those notes and the MIDI file to download.
 
 import { useRef, useState } from "react";
-import { Field, Fields, PrimaryAction, ToolFrame } from "@/components/Layout";
+import { Field, Fields, ToolFrame } from "@/components/Layout";
 import { transcribe } from "@/lib/audio/transcribe";
 import { writeMidi, type Note } from "@/lib/audio/midi";
 import { capabilityRunners, MP3_TO_MIDI_BPM, type Mp3ToMidiRun, type Mp3ToMidiValues, type Mp3ToMidiContext } from "@/lib/capabilities";
@@ -15,7 +15,7 @@ import { encodeWav } from "@/lib/audio/wav";
 import { downloadBlob, baseName } from "@/lib/audio/encode";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 import { MAX_BYTES, formatBytes, useSource } from "./useSource";
-import { ErrorLine, Figures, PianoRoll, Progress, ResultShell, SourceField, Transport, WaveformRange, formatTime, useObjectUrl, DownloadGlyph } from "./ui";
+import { ErrorLine, Figures, PianoRoll, Progress, ResultShell, SourceField, Transport, WaveformRange, formatTime, useObjectUrl, DownloadGlyph, RunAction } from "./ui";
 
 type Mode = "whole" | "selection";
 
@@ -153,9 +153,9 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
               <p className="tool-note">{t.mp3SelectionHint}</p>
             </div>
           ) : null}
-          <PrimaryAction onClick={run} aria-disabled={!source.file || state === "working"} aria-busy={state === "working"} hint={t.notReadyHint}>
+          <RunAction onClick={run} aria-disabled={!source.file || state === "working"} aria-busy={state === "working"} hint={t.notReadyHint}>
             {state === "working" ? t.working : t.mp3Start}
-          </PrimaryAction>
+          </RunAction>
           {state === "working" ? <Progress label={formatMessage(t.mp3Working, { percent })} percent={percent} /> : null}
           {state === "error" && error && !fileError ? <ErrorLine message={error} /> : null}
         </div>

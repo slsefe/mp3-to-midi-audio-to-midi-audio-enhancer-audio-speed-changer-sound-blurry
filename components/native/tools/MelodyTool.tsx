@@ -4,13 +4,13 @@
 // piano roll, played by the synth and downloaded as a Standard MIDI File.
 
 import { useState } from "react";
-import { ToolFrame, Field, PrimaryAction } from "@/components/Layout";
+import { ToolFrame, Field } from "@/components/Layout";
 import { generateMelody, keyName, melodyLengthSeconds, type ScaleId } from "@/lib/audio/melody";
 import type { Note } from "@/lib/audio/midi";
 import { renderNotesToWav } from "@/lib/audio/synth";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 import { downloadMidi, type MidiNote } from "@/lib/midi";
-import { ErrorLine, PianoRoll, Progress, ResultShell, Transport, useObjectUrl } from "./ui";
+import { ErrorLine, PianoRoll, Progress, ResultShell, Transport, useObjectUrl, RunAction } from "./ui";
 
 const KEYS = ["C", "G", "D", "A", "F", "Bb", "Eb"].map((name) => ({ name, pitch: ({ C: 0, G: 7, D: 2, A: 9, F: 5, Bb: 10, Eb: 3 } as Record<string, number>)[name] }));
 const SCALES: { value: ScaleId; label: string }[] = [
@@ -82,7 +82,7 @@ export function MelodyTool({ t }: { t: UiStrings }) {
           <input id="bars" type="number" inputMode="numeric" min={1} max={16} step={1} value={bars} onChange={(e) => setBars(e.target.value)} />
         </Field>
       </div>
-      <PrimaryAction onClick={start} disabled={run.state === "working"}>{run.state === "done" ? t.anotherMelody : t.melodyStart}</PrimaryAction>
+      <RunAction onClick={start} disabled={run.state === "working"}>{run.state === "done" ? t.anotherMelody : t.melodyStart}</RunAction>
     </>} result={<ResultShell state={state}>
       {run.state === "working" ? <Progress label={t.melodyWorking} percent={run.percent} /> : null}
       {run.state === "error" ? <ErrorLine message={run.error ?? ""} /> : null}

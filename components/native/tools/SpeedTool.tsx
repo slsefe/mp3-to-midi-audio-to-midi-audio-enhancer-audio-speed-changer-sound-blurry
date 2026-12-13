@@ -12,7 +12,7 @@ import { baseName } from "@/lib/audio/encode";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 import { runInWorker } from "@/lib/audio/worker";
 import { useSource } from "./useSource";
-import { ErrorLine, Figures, Progress, ResultShell, SourceField, Transport, formatTime, useObjectUrl } from "./ui";
+import { ErrorLine, Figures, Progress, ResultShell, SourceField, Transport, formatTime, useObjectUrl, RunAction } from "./ui";
 import { FileId, AudioDownloads } from "./parts";
 
 const QUICK = ["0.5", "0.75", "1", "1.25", "1.5", "2"];
@@ -87,9 +87,9 @@ export function SpeedTool({ t }: { t: UiStrings }) {
             </button>
           ))}
         </div>
-        <button type="button" className="ss-primary tool-run" onClick={start} aria-busy={run.state === "working"} aria-disabled={run.state === "working"}>
+        <RunAction className="tool-run" onClick={start} aria-busy={run.state === "working"} aria-disabled={run.state === "working"}>
           {run.state === "working" ? t.speedWorking : t.speedStart}
-        </button>
+        </RunAction>
       </div>
     </>} result={<>
       {run.state === "working" ? <Progress label={t.speedWorking} percent={run.percent} /> : null}

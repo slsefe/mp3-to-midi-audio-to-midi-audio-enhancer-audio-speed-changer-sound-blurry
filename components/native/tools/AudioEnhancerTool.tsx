@@ -4,12 +4,12 @@
 // file, heard before and after and downloaded as WAV.
 
 import { useState } from "react";
-import { ToolFrame, Field, PrimaryAction } from "@/components/Layout";
+import { ToolFrame, Field } from "@/components/Layout";
 import { enhance, silentBed, type EnhanceTone } from "@/lib/audio/effects";
 import { encodeWav } from "@/lib/audio/wav";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 import { useSource } from "./useSource";
-import { ErrorLine, Figures, Progress, ResultShell, SourceField, Transport, formatTime, useObjectUrl } from "./ui";
+import { ErrorLine, Figures, Progress, ResultShell, SourceField, Transport, formatTime, useObjectUrl, RunAction } from "./ui";
 import { FileId, AudioDownloads } from "./parts";
 
 type Run = { state: "idle" | "working" | "done" | "error"; percent: number; error: string | null };
@@ -87,7 +87,7 @@ export function AudioEnhancerTool({ t }: { t: UiStrings }) {
           </span>
         </Field>
       </div>
-      <PrimaryAction onClick={start} disabled={run.state === "working"}>{t.enhanceStart}</PrimaryAction>
+      <RunAction onClick={start} disabled={run.state === "working"}>{t.enhanceStart}</RunAction>
     </>} result={<ResultShell state={state}>
       {run.state === "working" ? <Progress label={formatMessage(t.enhanceWorking, { percent: run.percent })} percent={run.percent} /> : null}
       {run.state === "error" ? <ErrorLine message={run.error ?? ""} /> : null}

@@ -6,7 +6,8 @@
 
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ComponentProps, ReactNode } from "react";
-import { Dropzone } from "@/components/Layout";
+import type { ButtonHTMLAttributes } from "react";
+import { Dropzone, PrimaryAction } from "@/components/Layout";
 import type { UiStrings } from "@/lib/ui-strings";
 import type { Note } from "@/lib/audio/midi";
 
@@ -311,6 +312,15 @@ export function ErrorLine({ message }: { message: string }) {
     <p className="tool-error" role="alert">
       {message}
     </p>
+  );
+}
+
+/** The tool's one run button: the kit's primary action, marked as the tool's own job so a journey can find it. */
+export function RunAction({ children, ...button }: ButtonHTMLAttributes<HTMLButtonElement> & { hint?: ReactNode }) {
+  return (
+    <div className="capability-actions">
+      <PrimaryAction {...button} className="primary" data-jtbd-action="run" data-tool-primary="">{children}</PrimaryAction>
+    </div>
   );
 }
 
