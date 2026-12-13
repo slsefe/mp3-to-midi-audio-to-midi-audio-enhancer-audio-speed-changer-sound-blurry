@@ -5,7 +5,9 @@
 
 import type { ComponentType } from "react";
 import type { NativePageProps } from "./SitePage";
-import { ContactPage, SitePage } from "./SitePage";
+import { Section } from "@/components/Layout";
+import { ContactPage, PricingPage, SitePage } from "./SitePage";
+import { ContactForm } from "@/components/site/ContactForm";
 import { uiStringsFor, type UiStrings } from "@/lib/ui-strings";
 import Mp3ToMidiTool from "./tools/Mp3ToMidiTool";
 import { MuffledAudioTool } from "./tools/MuffledAudioTool";
@@ -29,7 +31,14 @@ function tool(Tool: ComponentType<ToolProps>): Entry {
 function converter(variant: "mp3" | "audio"): Entry {
   return function ConverterPage(props) {
     const t = strings(props.config);
-    return <SitePage {...props} tool={<Mp3ToMidiTool t={t} label={props.content.h1} variant={variant} />} />;
+    const home = variant === "mp3";
+    return (
+      <SitePage
+        {...props}
+        tool={<Mp3ToMidiTool t={t} label={props.content.h1} variant={variant} />}
+        beforeFaq={home ? <Section id="message" title="Send a message"><ContactForm source="/" /></Section> : undefined}
+      />
+    );
   };
 }
 
@@ -41,6 +50,7 @@ export const nativeRoutes: Record<string, Entry> = {
   "/audio-speed-changer": tool(SpeedTool),
   "/random-melody-generator": tool(MelodyTool),
   "/contact": ContactPage,
+  "/pricing": PricingPage,
 };
 
 export const nativeFallback: Entry = SitePage;
