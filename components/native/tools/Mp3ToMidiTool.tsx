@@ -157,11 +157,14 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
             {state === "working" ? t.working : t.mp3Start}
           </RunAction>
           {state === "working" ? <Progress label={formatMessage(t.mp3Working, { percent })} percent={percent} /> : null}
-          {state === "error" && error && !fileError ? <ErrorLine message={error} /> : null}
         </div>
       }
       result={
-        <ResultShell state={state === "success" ? "success" : "idle"}>
+        <ResultShell state={state}>
+          {state === "error" && error ? (
+            <ErrorLine message={error} />
+          ) : (
+            <>
           <h2 className="tool-result-title">{t.mp3Result}</h2>
           <PianoRoll notes={notes} duration={Math.max(seconds, 0.5)} label={t.mp3Result} />
           {notes.length === 0 ? <p className="tool-note">{t.mp3Empty}</p> : null}
@@ -175,6 +178,8 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
               </button>
             </div>
           ) : null}
+            </>
+          )}
         </ResultShell>
       }
     >

@@ -68,6 +68,7 @@ export function withMeasurementHosts(policy, extraHosts = []) {
 }
 
 function loadCspManifest(env, requestUrl) {
+  if (!env.ASSETS) return Promise.resolve(null);
   let cached = cspManifestCache.get(env.ASSETS);
   if (!cached) {
     cached = env.ASSETS.fetch(new URL("/__shipsite/csp.json", requestUrl))
@@ -157,12 +158,19 @@ export function cacheControlFor(pathname, status) {
 }
 
 import { handleContact } from "./backend/contact.mjs";
+import { handleEvents } from "./backend/events.mjs";
 
 export default {
   async fetch(request, env) {
     const requestUrl = new URL(request.url);
     if (requestUrl.pathname === "/api/contact" && request.method === "POST") {
       return handleContact(request, env);
+    }
+    if (requestUrl.pathname === "/api/_site/events" && request.method === "POST") {
+      return handleEvents(request, env);
+    }
+    if (requestUrl.pathname === "/api/_site/events" && request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: { "access-control-allow-origin": requestUrl.origin, "access-control-allow-methods": "POST", "access-control-allow-headers": "content-type" } });
     }
     if (requestUrl.pathname === "/api/contact" && request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: { "access-control-allow-origin": requestUrl.origin, "access-control-allow-methods": "POST", "access-control-allow-headers": "content-type" } });
