@@ -14,26 +14,26 @@
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Two paid plans, monthly or yearly. Yearly is the same plan at a lower monthly cost.",
+      "body": "Two paid plans, monthly or yearly. Yearly is the same plan at a lower monthly cost. Paid plans are not on sale yet: each one is marked Coming soon.",
       "items": [
         {
           "title": "Free",
           "body": "$0, no account. Single-track conversion, the [muffled audio maker](/muffled-audio-maker/), the speed changer, the enhancer and the melody generator, all with no account."
         },
         {
-          "title": "Pro",
+          "title": "Pro (Coming soon)",
           "body": "$4.99 for your first month, then $9 a month. For regular users. Cancel anytime."
         },
         {
-          "title": "Pro, billed yearly",
+          "title": "Pro, billed yearly (Coming soon)",
           "body": "$7.50 a month, save 17%, billed $90 a year. For regular users who stay."
         },
         {
-          "title": "Studio",
+          "title": "Studio (Coming soon)",
           "body": "$19 a month. For people who transcribe songs most days. Cancel anytime."
         },
         {
-          "title": "Studio, billed yearly",
+          "title": "Studio, billed yearly (Coming soon)",
           "body": "$15 a month, save 17%, billed $180 a year. For people who transcribe songs most days."
         }
       ]
