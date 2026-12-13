@@ -27,9 +27,10 @@ function tool(Tool: ComponentType<ToolProps>): Entry {
 }
 
 function converter(variant: "mp3" | "audio"): Entry {
+  const route = variant === "mp3" ? "/" : "/audio-to-midi";
   return function ConverterPage(props) {
     const t = strings(props.config);
-    return <SitePage {...props} tool={<Mp3ToMidiTool t={t} label={props.content.h1} variant={variant} />} />;
+    return <SitePage {...props} toolVerb={route === "/" ? t.mp3Start : undefined} tool={<Mp3ToMidiTool t={t} label={props.content.h1} variant={variant} />} />;
   };
 }
 
