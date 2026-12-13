@@ -1,0 +1,150 @@
+{
+  "title": "Video game Melody Generator – Free Online MIDI Melodies",
+  "description": "Generate video game melodies online free. Original tunes in major at about 140 BPM, played instantly and downloaded as MIDI.",
+  "h1": "Video game Melody Generator",
+  "heroText": "This video game melody generator writes original video game melodies with a major scale at about 140 BPM. Play them, adjust the key and length, download the MIDI.",
+  "ctas": [
+    {
+      "label": "Generate my melody",
+      "href": "#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "The generator is tuned to video game: major scale, about 140 BPM, 8 bars. Change the key, tempo and length if you want to move away from the preset.",
+      "steps": [
+        {
+          "title": "Start from the preset",
+          "text": "Video game melodies are written here in major, around 140 BPM."
+        },
+        {
+          "title": "Generate a melody",
+          "text": "The engine picks notes from the scale with a rhythm that fits the genre, and plays the result."
+        },
+        {
+          "title": "Download the MIDI",
+          "text": "Drop the MIDI file into your DAW and assign any instrument you like."
+        }
+      ]
+    },
+    {
+      "id": "the-sound",
+      "title": "What makes a video game melody",
+      "body": "A chip-style loop with quick runs for a level theme. The preset sets a major scale at about 140 BPM over 8 bars; the engine keeps the tune inside a 15-semitone range so it sits where a video game lead sits.",
+      "table": {
+        "caption": "Preset",
+        "columns": [
+          "Setting",
+          "Value"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Scale",
+              "Major"
+            ]
+          },
+          {
+            "cells": [
+              "Tempo",
+              "140 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "Length",
+              "8 bars"
+            ]
+          },
+          {
+            "cells": [
+              "Range",
+              "15 semitones"
+            ]
+          },
+          {
+            "cells": [
+              "Default key",
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "midi",
+      "title": "Why you get a MIDI file",
+      "body": "A MIDI file holds notes, not sound. That means you choose the instrument, move the key and edit any note in your DAW. The melody is original, written by the tool's own rules, and free to use in your own music."
+    },
+    {
+      "id": "more-generators",
+      "title": "More melody generators",
+      "body": "The same engine with other genre presets.",
+      "links": [
+        [
+          {
+            "label": "Lo-fi hip hop",
+            "href": "/lo-fi-hip-hop-melody-generator/"
+          },
+          {
+            "label": "Trap",
+            "href": "/trap-melody-generator/"
+          },
+          {
+            "label": "House",
+            "href": "/house-melody-generator/"
+          },
+          {
+            "label": "Techno",
+            "href": "/techno-melody-generator/"
+          },
+          {
+            "label": "Synthwave",
+            "href": "/synthwave-melody-generator/"
+          },
+          {
+            "label": "EDM",
+            "href": "/edm-melody-generator/"
+          }
+        ],
+        {
+          "label": "MP3 to WAV converter",
+          "href": "/mp3-to-wav-converter/"
+        },
+        {
+          "label": "AI video prompt writer",
+          "href": "/veo-3-prompt-generator/"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the video game melody generator free?",
+      "answer": "Yes. No account and no upload: the melody is written and played in your browser and downloaded as a Standard MIDI File."
+    },
+    {
+      "question": "Is the melody really in the video game style?",
+      "answer": "The preset uses the major scale, about 140 BPM and the rhythm the genre is known for. Choose another scale or tempo to move further."
+    },
+    {
+      "question": "Can I use the melody in a released track?",
+      "answer": "Yes. The tune is generated from plain notes with no samples, and it is yours to use, including commercially."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Video game Melody Generator",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}

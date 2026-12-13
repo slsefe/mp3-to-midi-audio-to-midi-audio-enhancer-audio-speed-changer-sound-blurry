@@ -1,0 +1,391 @@
+{
+  "models": [
+    {
+      "slug": "veo-3",
+      "maker": "Google",
+      "name": "Veo 3",
+      "audio": true,
+      "style": "cinematic",
+      "camera": "push-in",
+      "best": "story clips with spoken lines and sound"
+    },
+    {
+      "slug": "veo-3.1",
+      "maker": "Google",
+      "name": "Veo 3.1",
+      "audio": true,
+      "style": "cinematic",
+      "camera": "push-in",
+      "best": "longer, more consistent story shots with sound"
+    },
+    {
+      "slug": "veo-3-fast",
+      "maker": "Google",
+      "name": "Veo 3 Fast",
+      "audio": true,
+      "style": "cinematic",
+      "camera": "static",
+      "best": "quick drafts of talking and ambient clips"
+    },
+    {
+      "slug": "veo-2",
+      "maker": "Google",
+      "name": "Veo 2",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "push-in",
+      "best": "clean, realistic cinematic shots without sound"
+    },
+    {
+      "slug": "sora-2",
+      "maker": "OpenAI",
+      "name": "Sora 2",
+      "audio": true,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "follow shots with believable motion"
+    },
+    {
+      "slug": "sora-2-pro",
+      "maker": "OpenAI",
+      "name": "Sora 2 Pro",
+      "audio": true,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "higher fidelity versions of the same follow shots"
+    },
+    {
+      "slug": "sora",
+      "maker": "OpenAI",
+      "name": "Sora",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "atmospheric, wide shots"
+    },
+    {
+      "slug": "kling-2.5",
+      "maker": "Kuaishou",
+      "name": "Kling 2.5",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "orbit",
+      "best": "detailed character and product motion"
+    },
+    {
+      "slug": "kling-2.6",
+      "maker": "Kuaishou",
+      "name": "Kling 2.6",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "orbit",
+      "best": "newer shots with steadier faces and hands"
+    },
+    {
+      "slug": "kling-2.1",
+      "maker": "Kuaishou",
+      "name": "Kling 2.1",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "orbit",
+      "best": "image-to-video moves from a still"
+    },
+    {
+      "slug": "kling-2.0-master",
+      "maker": "Kuaishou",
+      "name": "Kling 2.0 Master",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "orbit",
+      "best": "controlled, high-quality short shots"
+    },
+    {
+      "slug": "kling-1.6",
+      "maker": "Kuaishou",
+      "name": "Kling 1.6",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "static",
+      "best": "simple, quick motion tests"
+    },
+    {
+      "slug": "runway-gen-4.5",
+      "maker": "Runway",
+      "name": "Runway Gen-4.5",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "push-in",
+      "best": "consistent characters across shots"
+    },
+    {
+      "slug": "runway-gen-4",
+      "maker": "Runway",
+      "name": "Runway Gen-4",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "push-in",
+      "best": "shots that keep a look from a reference"
+    },
+    {
+      "slug": "runway-gen-4-turbo",
+      "maker": "Runway",
+      "name": "Runway Gen-4 Turbo",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "static",
+      "best": "fast iterations on a shot list"
+    },
+    {
+      "slug": "runway-gen-3-alpha",
+      "maker": "Runway",
+      "name": "Runway Gen-3 Alpha",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "big, sweeping camera moves"
+    },
+    {
+      "slug": "runway-aleph",
+      "maker": "Runway",
+      "name": "Runway Aleph",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "static",
+      "best": "editing and extending a shot you already have"
+    },
+    {
+      "slug": "hailuo-02",
+      "maker": "MiniMax",
+      "name": "Hailuo 02",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "physical, energetic action"
+    },
+    {
+      "slug": "hailuo-2.3",
+      "maker": "MiniMax",
+      "name": "Hailuo 2.3",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "detailed subjects with clear motion"
+    },
+    {
+      "slug": "hailuo-2.3-fast",
+      "maker": "MiniMax",
+      "name": "Hailuo 2.3 Fast",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "static",
+      "best": "cheap, quick previews"
+    },
+    {
+      "slug": "hailuo-i2v",
+      "maker": "MiniMax",
+      "name": "Hailuo I2V",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "push-in",
+      "best": "bringing a photo to life"
+    },
+    {
+      "slug": "pixverse-v5",
+      "maker": "PixVerse",
+      "name": "PixVerse V5",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "orbit",
+      "best": "effects, anime and stylised clips"
+    },
+    {
+      "slug": "pixverse-v4.5",
+      "maker": "PixVerse",
+      "name": "PixVerse V4.5",
+      "audio": false,
+      "style": "anime",
+      "camera": "push-in",
+      "best": "anime and stylised motion"
+    },
+    {
+      "slug": "pixverse-v4",
+      "maker": "PixVerse",
+      "name": "PixVerse V4",
+      "audio": false,
+      "style": "anime",
+      "camera": "static",
+      "best": "short stylised loops"
+    },
+    {
+      "slug": "luma-ray3",
+      "maker": "Luma",
+      "name": "Luma Ray3",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "crane",
+      "best": "smooth, natural camera moves"
+    },
+    {
+      "slug": "luma-dream-machine",
+      "maker": "Luma",
+      "name": "Luma Dream Machine",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "crane",
+      "best": "dreamlike transitions and wide shots"
+    },
+    {
+      "slug": "luma-ray2",
+      "maker": "Luma",
+      "name": "Luma Ray2",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "crane",
+      "best": "fast, simple realistic shots"
+    },
+    {
+      "slug": "pika-2.2",
+      "maker": "Pika",
+      "name": "Pika 2.2",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "push-in",
+      "best": "scenes built from your own images"
+    },
+    {
+      "slug": "pika-2.1",
+      "maker": "Pika",
+      "name": "Pika 2.1",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "static",
+      "best": "quick idea tests"
+    },
+    {
+      "slug": "vidu-q1",
+      "maker": "Shengshu",
+      "name": "Vidu Q1",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "anime and reference-based characters"
+    },
+    {
+      "slug": "vidu-q2",
+      "maker": "Shengshu",
+      "name": "Vidu Q2",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "multi-shot clips that keep one character"
+    },
+    {
+      "slug": "vidu-2",
+      "maker": "Shengshu",
+      "name": "Vidu 2.0",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "static",
+      "best": "fast text-to-video drafts"
+    },
+    {
+      "slug": "wan-2.2",
+      "maker": "Alibaba",
+      "name": "Wan 2.2",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "push-in",
+      "best": "open-weight realistic motion you can run yourself"
+    },
+    {
+      "slug": "wan-2.5",
+      "maker": "Alibaba",
+      "name": "Wan 2.5",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "push-in",
+      "best": "newer open-weight shots with better detail"
+    },
+    {
+      "slug": "wan-2.1",
+      "maker": "Alibaba",
+      "name": "Wan 2.1",
+      "audio": false,
+      "style": "hyperreal",
+      "camera": "static",
+      "best": "a light open model for older GPUs"
+    },
+    {
+      "slug": "hunyuan-video",
+      "maker": "Tencent",
+      "name": "Hunyuan Video",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "realistic open-weight footage"
+    },
+    {
+      "slug": "mochi-1",
+      "maker": "Genmo",
+      "name": "Mochi 1",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "static",
+      "best": "open research model with simple motion"
+    },
+    {
+      "slug": "seedance-1.0",
+      "maker": "ByteDance",
+      "name": "Seedance 1.0",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "smooth, multi-shot storytelling"
+    },
+    {
+      "slug": "seedance-1.0-pro",
+      "maker": "ByteDance",
+      "name": "Seedance 1.0 Pro",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "tracking",
+      "best": "higher fidelity cuts of the same shots"
+    },
+    {
+      "slug": "grok-imagine",
+      "maker": "xAI",
+      "name": "Grok Imagine",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "push-in",
+      "best": "quick, playful clips from a short idea"
+    },
+    {
+      "maker": "Alibaba",
+      "name": "Wan 2.5",
+      "slug": "wan-2-5",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "static",
+      "best": "long, steady shots of a place or a product"
+    },
+    {
+      "maker": "Luma",
+      "name": "Dream Machine",
+      "slug": "dream-machine",
+      "audio": false,
+      "style": "realistic",
+      "camera": "orbit",
+      "best": "smooth camera moves through a real-looking scene"
+    },
+    {
+      "maker": "Pika",
+      "name": "Pika 2.2",
+      "slug": "pika-2-2",
+      "audio": false,
+      "style": "cinematic",
+      "camera": "push-in",
+      "best": "short, punchy clips with strong lighting"
+    }
+  ]
+}

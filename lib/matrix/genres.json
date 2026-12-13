@@ -1,0 +1,28 @@
+{
+  "genres": [
+    { "slug": "lo-fi-hip-hop", "name": "lo-fi hip hop", "scale": "dorian", "bpm": 80, "bars": 8, "range": 9, "rhythm": "syncopated", "key": "A", "use": "a lazy study beat, where a short loop repeats under vinyl crackle" },
+    { "slug": "trap", "name": "trap", "scale": "minor", "bpm": 140, "bars": 4, "range": 12, "rhythm": "syncopated", "key": "C", "use": "a dark, rolling top line over an 808 and a hi-hat pattern" },
+    { "slug": "house", "name": "house", "scale": "pentatonic-minor", "bpm": 124, "bars": 8, "range": 12, "rhythm": "steady", "key": "F", "use": "a four-on-the-floor piano or stab riff a DJ set can loop" },
+    { "slug": "techno", "name": "techno", "scale": "minor", "bpm": 132, "bars": 8, "range": 6, "rhythm": "steady", "key": "G", "use": "a short, narrow synth motif that builds over a long mix" },
+    { "slug": "synthwave", "name": "synthwave", "scale": "minor", "bpm": 100, "bars": 8, "range": 12, "rhythm": "steady", "key": "D", "use": "a wide, nostalgic lead line over a pad and a gated drum" },
+    { "slug": "edm", "name": "EDM", "scale": "minor", "bpm": 128, "bars": 4, "range": 15, "rhythm": "mixed", "key": "F", "use": "a big drop lead with wide jumps and a simple shape the crowd remembers" },
+    { "slug": "boom-bap", "name": "boom bap", "scale": "pentatonic-minor", "bpm": 90, "bars": 4, "range": 12, "rhythm": "mixed", "key": "Eb", "use": "a dusty, sparse sample-style phrase over a swung drum loop" },
+    { "slug": "drill", "name": "drill", "scale": "minor", "bpm": 144, "bars": 4, "range": 12, "rhythm": "syncopated", "key": "Bb", "use": "a sliding, off-beat melody over a sliding 808 and a snare on the third beat" },
+    { "slug": "afrobeats", "name": "afrobeats", "scale": "major", "bpm": 102, "bars": 8, "range": 12, "rhythm": "syncopated", "key": "G", "use": "a bright, bouncy guitar-style line over a shuffling drum pattern" },
+    { "slug": "rnb", "name": "R&B", "scale": "dorian", "bpm": 85, "bars": 4, "range": 12, "rhythm": "syncopated", "key": "C", "use": "a smooth, syncopated line a singer can answer, over warm chords" },
+    { "slug": "pop", "name": "pop", "scale": "major", "bpm": 118, "bars": 8, "range": 12, "rhythm": "mixed", "key": "C", "use": "a singable hook with a clear shape that repeats as a chorus" },
+    { "slug": "indie-folk", "name": "indie folk", "scale": "major", "bpm": 105, "bars": 8, "range": 9, "rhythm": "steady", "key": "G", "use": "a gentle, stepwise line picked on an acoustic guitar or a banjo" },
+    { "slug": "country", "name": "country", "scale": "major", "bpm": 120, "bars": 4, "range": 9, "rhythm": "mixed", "key": "D", "use": "a fiddle or steel-style turnaround over three chords" },
+    { "slug": "jazz", "name": "jazz", "scale": "dorian", "bpm": 110, "bars": 8, "range": 15, "rhythm": "syncopated", "key": "Bb", "use": "an eighth-note line that weaves around a ii-V-I" },
+    { "slug": "blues", "name": "blues", "scale": "blues", "bpm": 90, "bars": 12, "range": 9, "rhythm": "mixed", "key": "E", "use": "a twelve-bar phrase with bent notes over a I-IV-V" },
+    { "slug": "cinematic", "name": "cinematic", "scale": "minor", "bpm": 70, "bars": 8, "range": 12, "rhythm": "steady", "key": "A", "use": "a slow theme for strings or piano under a scene" },
+    { "slug": "horror", "name": "horror", "scale": "minor", "bpm": 60, "bars": 4, "range": 15, "rhythm": "mixed", "key": "D", "use": "a sparse, wide-leaping motif for a tense scene" },
+    { "slug": "christmas", "name": "Christmas", "scale": "major", "bpm": 110, "bars": 4, "range": 9, "rhythm": "steady", "key": "G", "use": "a bell-like line with a jingling, even rhythm" },
+    { "slug": "lullaby", "name": "lullaby", "scale": "pentatonic-major", "bpm": 70, "bars": 4, "range": 7, "rhythm": "steady", "key": "C", "use": "a small, narrow tune in a music-box register" },
+    { "slug": "video-game", "name": "video game", "scale": "major", "bpm": 140, "bars": 8, "range": 15, "rhythm": "mixed", "key": "C", "use": "a chip-style loop with quick runs for a level theme" },
+    { "slug": "ambient", "name": "ambient", "scale": "pentatonic-major", "bpm": 60, "bars": 8, "range": 7, "rhythm": "steady", "key": "F", "use": "long, few notes that sit under a pad" },
+    { "slug": "reggae", "name": "reggae", "scale": "major", "bpm": 80, "bars": 8, "range": 9, "rhythm": "syncopated", "key": "C", "use": "an off-beat skank-style organ line over a one-drop" },
+    { "slug": "reggaeton", "name": "reggaeton", "scale": "minor", "bpm": 96, "bars": 4, "range": 12, "rhythm": "syncopated", "key": "F", "use": "a short, catchy pluck over the dembow pattern" },
+    { "slug": "gospel", "name": "gospel", "scale": "major", "bpm": 90, "bars": 8, "range": 12, "rhythm": "mixed", "key": "G", "use": "a Hammond organ-style line a choir can answer" }
+  ]
+}

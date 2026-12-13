@@ -1,0 +1,126 @@
+{
+  "title": "Convert MP4 to WAV Online Free – No Upload",
+  "description": "Convert MP4 to WAV online free. The file is converted in your browser, never uploaded, and downloaded in seconds.",
+  "h1": "Convert MP4 to WAV",
+  "heroText": "This free mp4 to wav converter turns a phone videos, screen recordings, social video downloads into WAV in your browser. WAV is uncompressed, so every editor, sampler and DAW opens it without a conversion of its own.",
+  "ctas": [
+    {
+      "label": "Convert to WAV",
+      "href": "#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Drop a MP4 file on the tool. Your browser decodes the audio, the site encodes it as WAV, and you download the result. Nothing is uploaded to a server.",
+      "steps": [
+        {
+          "title": "Choose your MP4 file",
+          "text": "MP4 files usually come from phone videos, screen recordings, social video downloads."
+        },
+        {
+          "title": "Convert to WAV",
+          "text": "WAV is uncompressed, so every editor, sampler and DAW opens it without a conversion of its own."
+        },
+        {
+          "title": "Download and use it",
+          "text": "Play the result in the browser, then download the .wav file. It is written on your device, so it works offline."
+        }
+      ]
+    },
+    {
+      "id": "about-the-format",
+      "title": "About the MP4 format",
+      "body": "MP4 is a compressed format: a video container whose audio track is what you keep.",
+      "table": {
+        "caption": "MP4 at a glance",
+        "columns": [
+          "Format",
+          "Type",
+          "Common source"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "MP4",
+              "Compressed",
+              "phone videos, screen recordings, social video downloads"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-convert",
+      "title": "Why make it WAV",
+      "body": "WAV is uncompressed, so every editor, sampler and DAW opens it without a conversion of its own."
+    },
+    {
+      "id": "more-converters",
+      "title": "More converters",
+      "body": "The same engine converts between these formats.",
+      "links": [
+        {
+          "label": "MP3 to WAV",
+          "href": "/mp3-to-wav-converter/"
+        },
+        {
+          "label": "OGG to WAV",
+          "href": "/ogg-to-wav-converter/"
+        },
+        {
+          "label": "FLAC to WAV",
+          "href": "/flac-to-wav-converter/"
+        },
+        {
+          "label": "M4A to WAV",
+          "href": "/m4a-to-wav-converter/"
+        },
+        {
+          "label": "WebM to WAV",
+          "href": "/webm-to-wav-converter/"
+        },
+        {
+          "label": "Opus to WAV",
+          "href": "/opus-to-wav-converter/"
+        },
+        {
+          "label": "AI video prompt writer",
+          "href": "/veo-3-prompt-generator/"
+        },
+        {
+          "label": "Drill melody generator",
+          "href": "/drill-melody-generator/"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this MP4 to WAV converter free?",
+      "answer": "Yes. No account, no payment and no upload: the file is converted in your browser with Web Audio."
+    },
+    {
+      "question": "Will the WAV sound the same as the MP4?",
+      "answer": "WAV keeps every sample, so the result is a faithful, uncompressed copy of what the browser decoded."
+    },
+    {
+      "question": "How large will the WAV file be?",
+      "answer": "WAV is uncompressed: about 10 MB per minute of stereo audio at 44.1 kHz."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Convert MP4 to WAV",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}

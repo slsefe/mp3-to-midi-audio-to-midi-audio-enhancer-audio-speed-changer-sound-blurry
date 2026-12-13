@@ -1,0 +1,126 @@
+{
+  "title": "Convert FLAC to MP3 Online Free – No Upload",
+  "description": "Convert FLAC to MP3 online free. The file is converted in your browser, never uploaded, and downloaded in seconds.",
+  "h1": "Convert FLAC to MP3",
+  "heroText": "This free flac to mp3 converter turns a bandcamp and HDtracks downloads, CD rips, studio masters into MP3 in your browser. MP3 plays in every phone, car, messenger and editor, and it keeps the file small.",
+  "ctas": [
+    {
+      "label": "Convert to MP3",
+      "href": "#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Drop a FLAC file on the tool. Your browser decodes the audio, the site encodes it as MP3, and you download the result. Nothing is uploaded to a server.",
+      "steps": [
+        {
+          "title": "Choose your FLAC file",
+          "text": "FLAC files usually come from bandcamp and HDtracks downloads, CD rips, studio masters."
+        },
+        {
+          "title": "Convert to MP3",
+          "text": "MP3 plays in every phone, car, messenger and editor, and it keeps the file small."
+        },
+        {
+          "title": "Download and use it",
+          "text": "Play the result in the browser, then download the .mp3 file. It is written on your device, so it works offline."
+        }
+      ]
+    },
+    {
+      "id": "about-the-format",
+      "title": "About the FLAC format",
+      "body": "FLAC is a lossless format: lossless but not supported by every phone or messenger.",
+      "table": {
+        "caption": "FLAC at a glance",
+        "columns": [
+          "Format",
+          "Type",
+          "Common source"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "FLAC",
+              "Lossless",
+              "bandcamp and HDtracks downloads, CD rips, studio masters"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-convert",
+      "title": "Why make it MP3",
+      "body": "MP3 plays in every phone, car, messenger and editor, and it keeps the file small."
+    },
+    {
+      "id": "more-converters",
+      "title": "More converters",
+      "body": "The same engine converts between these formats.",
+      "links": [
+        {
+          "label": "WAV to MP3",
+          "href": "/wav-to-mp3-converter/"
+        },
+        {
+          "label": "OGG to MP3",
+          "href": "/ogg-to-mp3-converter/"
+        },
+        {
+          "label": "M4A to MP3",
+          "href": "/m4a-to-mp3-converter/"
+        },
+        {
+          "label": "WebM to MP3",
+          "href": "/webm-to-mp3-converter/"
+        },
+        {
+          "label": "Opus to MP3",
+          "href": "/opus-to-mp3-converter/"
+        },
+        {
+          "label": "AAC to MP3",
+          "href": "/aac-to-mp3-converter/"
+        },
+        {
+          "label": "AI video prompt writer",
+          "href": "/veo-3-prompt-generator/"
+        },
+        {
+          "label": "Drill melody generator",
+          "href": "/drill-melody-generator/"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this FLAC to MP3 converter free?",
+      "answer": "Yes. No account, no payment and no upload: the file is converted in your browser with Web Audio."
+    },
+    {
+      "question": "Will the MP3 sound the same as the FLAC?",
+      "answer": "MP3 is a lossy format, so a little detail goes; at the bitrate used here the difference is not audible on most playback."
+    },
+    {
+      "question": "How large will the MP3 file be?",
+      "answer": "Roughly 1 MB per minute, far smaller than the source when that is uncompressed."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Convert FLAC to MP3",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}

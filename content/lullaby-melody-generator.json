@@ -1,0 +1,150 @@
+{
+  "title": "Lullaby Melody Generator – Free Online MIDI Melodies",
+  "description": "Generate lullaby melodies online free. Original tunes in pentatonic-major at about 70 BPM, played instantly and downloaded as MIDI.",
+  "h1": "Lullaby Melody Generator",
+  "heroText": "This lullaby melody generator writes original lullaby melodies with a pentatonic-major scale at about 70 BPM. Play them, adjust the key and length, download the MIDI.",
+  "ctas": [
+    {
+      "label": "Generate my melody",
+      "href": "#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "The generator is tuned to lullaby: pentatonic-major scale, about 70 BPM, 4 bars. Change the key, tempo and length if you want to move away from the preset.",
+      "steps": [
+        {
+          "title": "Start from the preset",
+          "text": "Lullaby melodies are written here in pentatonic-major, around 70 BPM."
+        },
+        {
+          "title": "Generate a melody",
+          "text": "The engine picks notes from the scale with a rhythm that fits the genre, and plays the result."
+        },
+        {
+          "title": "Download the MIDI",
+          "text": "Drop the MIDI file into your DAW and assign any instrument you like."
+        }
+      ]
+    },
+    {
+      "id": "the-sound",
+      "title": "What makes a lullaby melody",
+      "body": "A small, narrow tune in a music-box register. The preset sets a pentatonic-major scale at about 70 BPM over 4 bars; the engine keeps the tune inside a 7-semitone range so it sits where a lullaby lead sits.",
+      "table": {
+        "caption": "Preset",
+        "columns": [
+          "Setting",
+          "Value"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Scale",
+              "Pentatonic-major"
+            ]
+          },
+          {
+            "cells": [
+              "Tempo",
+              "70 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "Length",
+              "4 bars"
+            ]
+          },
+          {
+            "cells": [
+              "Range",
+              "7 semitones"
+            ]
+          },
+          {
+            "cells": [
+              "Default key",
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "midi",
+      "title": "Why you get a MIDI file",
+      "body": "A MIDI file holds notes, not sound. That means you choose the instrument, move the key and edit any note in your DAW. The melody is original, written by the tool's own rules, and free to use in your own music."
+    },
+    {
+      "id": "more-generators",
+      "title": "More melody generators",
+      "body": "The same engine with other genre presets.",
+      "links": [
+        [
+          {
+            "label": "Lo-fi hip hop",
+            "href": "/lo-fi-hip-hop-melody-generator/"
+          },
+          {
+            "label": "Trap",
+            "href": "/trap-melody-generator/"
+          },
+          {
+            "label": "House",
+            "href": "/house-melody-generator/"
+          },
+          {
+            "label": "Techno",
+            "href": "/techno-melody-generator/"
+          },
+          {
+            "label": "Synthwave",
+            "href": "/synthwave-melody-generator/"
+          },
+          {
+            "label": "EDM",
+            "href": "/edm-melody-generator/"
+          }
+        ],
+        {
+          "label": "MP3 to WAV converter",
+          "href": "/mp3-to-wav-converter/"
+        },
+        {
+          "label": "AI video prompt writer",
+          "href": "/veo-3-prompt-generator/"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the lullaby melody generator free?",
+      "answer": "Yes. No account and no upload: the melody is written and played in your browser and downloaded as a Standard MIDI File."
+    },
+    {
+      "question": "Is the melody really in the lullaby style?",
+      "answer": "The preset uses the pentatonic-major scale, about 70 BPM and the rhythm the genre is known for. Choose another scale or tempo to move further."
+    },
+    {
+      "question": "Can I use the melody in a released track?",
+      "answer": "Yes. The tune is generated from plain notes with no samples, and it is yours to use, including commercially."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Lullaby Melody Generator",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}

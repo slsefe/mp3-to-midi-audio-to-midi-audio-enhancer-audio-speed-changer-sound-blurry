@@ -23,11 +23,15 @@ const SCALES: { value: ScaleId; label: string }[] = [
 ];
 type Run = { state: "idle" | "working" | "done" | "error"; percent: number; error: string | null };
 
-export function MelodyTool({ t }: { t: UiStrings }) {
-  const [key, setKey] = useState(0);
-  const [scale, setScale] = useState<ScaleId>("major");
-  const [bpm, setBpm] = useState("100");
-  const [bars, setBars] = useState("4");
+/** A genre or scene page's settings: the same engine started from its own key, scale, tempo, length, range and rhythm. */
+export type MelodyPreset = { slug: string; scale: ScaleId; bpm: number; bars: number; range: number; rhythm: "steady" | "mixed" | "syncopated"; key: string };
+const KEY_PITCH: Record<string, number> = { C: 0, G: 7, D: 2, A: 9, F: 5, Bb: 10, Eb: 3 };
+
+export function MelodyTool({ t, preset }: { t: UiStrings; preset?: MelodyPreset }) {
+  const [key, setKey] = useState(preset ? KEY_PITCH[preset.key] ?? 0 : 0);
+  const [scale, setScale] = useState<ScaleId>(preset?.scale ?? "major");
+  const [bpm, setBpm] = useState(String(preset?.bpm ?? 100));
+  const [bars, setBars] = useState(String(preset?.bars ?? 4));
   const [run, setRun] = useState<Run>({ state: "idle", percent: 0, error: null });
   const [result, setResult] = useState<{ notes: Note[]; blob: Blob; seconds: number } | null>(null);
   const outUrl = useObjectUrl(result?.blob ?? null);
@@ -48,7 +52,7 @@ export function MelodyTool({ t }: { t: UiStrings }) {
     setResult(null);
     (async () => {
       try {
-        const notes = generateMelody({ scale, key, bars: barsValue, bpm: bpmValue, seed: Date.now() % 2147483647, range: 12, rhythm: "mixed" });
+        const notes = generateMelody({ scale, key, bars: barsValue, bpm: bpmValue, seed: Date.now() % 2147483647, range: preset?.range ?? 12, rhythm: preset?.rhythm ?? "mixed" });
         setRun((r) => ({ ...r, percent: 55 }));
         await new Promise<void>((resolve) => setTimeout(resolve, 30));
         const blob = renderNotesToWav(notes.map((n) => ({ midi: n.midi, pitch: n.midi, start: n.start, end: n.end, velocity: n.velocity })), melodyLengthSeconds(barsValue, bpmValue), "melody");
@@ -89,7 +93,7 @@ export function MelodyTool({ t }: { t: UiStrings }) {
       {run.state === "done" && result ? <>
         <PianoRoll notes={result.notes} duration={result.seconds} label={t.melodyResult} />
         {outUrl ? <Transport src={outUrl} t={t} name={t.playMelody} /> : null}
-        <button type="button" className="ss-secondary" onClick={() => downloadMidi(result.notes as unknown as MidiNote[], "melody.mid")}>{t.melodyDownload}</button>
+        <button type="button" className="ss-secondary" onClick={() => downloadMidi(result.notes as unknown as MidiNote[], preset ? `${preset.slug}.mid` : "melody.mid")}>{t.melodyDownload}</button>
       </> : null}
     </ResultShell>} />
   );

@@ -45,21 +45,51 @@
       "lastModified": "2026-12-12"
     },
     {
-      "path": "/audio-to-midi/",
-      "contentKey": "audio-to-midi",
-      "title": "Audio To MIDI – Free Online Converter in Your Browser",
-      "description": "Turn a WAV, M4A, OGG or FLAC recording into a MIDI file, free and without an account. Notes are found in your browser, so nothing is uploaded.",
+      "path": "/aac-to-mp3-converter/",
+      "contentKey": "aac-to-mp3-converter",
+      "title": "Convert AAC to MP3 Online Free – No Upload",
+      "description": "Convert AAC to MP3 online free, in your browser, with no upload. Download the result in seconds.",
       "index": true,
-      "canonical": "/audio-to-midi/",
-      "navLabel": "Audio To MIDI",
+      "canonical": "/aac-to-mp3-converter/",
+      "navLabel": "Convert AAC to MP3",
       "role": "tool",
       "routeArchetype": "article_guide",
       "indexPolicy": "index",
       "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/audio-to-midi/",
+      "compositionIdOrTemplateFamily": "route:/aac-to-mp3-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/aac-to-wav-converter/",
+      "contentKey": "aac-to-wav-converter",
+      "title": "Convert AAC to WAV Online Free – No Upload",
+      "description": "Convert AAC to WAV online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/aac-to-wav-converter/",
+      "navLabel": "Convert AAC to WAV",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/aac-to-wav-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About MP3 To MIDI: Who Runs It and How It Works",
+      "description": "What this site does for musicians and creators, how its tools treat your files, what they leave out, and who runs the site.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "e99069306e51b28999ed1f1fed3bebf3da70130e49df600c4f540cfee3ab5ba7",
+      "designIrHash": "f806647ebda596ae18dd1694659e27212a86449ad737a78645cd6d3d3ac702cf",
       "requiredStates": [
         "ready"
       ],
@@ -67,27 +97,57 @@
         "navigate_context",
         "follow_contextual_cta"
       ],
-      "copyContractRef": "copy:7d9b65fdf37b60d71818107c41f0a294338074f4f95fb60bdb0800b28241a1a2",
+      "copyContractRef": "copy:ded059786a70f753590ac0667aaa55269d649dcde8706bde79b23d99112832f5",
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-12"
     },
     {
-      "path": "/muffled-audio-maker/",
-      "contentKey": "muffled-audio-maker",
-      "title": "Muffled Audio Maker – Make Any Sound Muffled Online, Free",
-      "description": "Free muffled audio maker in your browser. Low-pass filter with cutoff and intensity, live preview, download as MP3 or WAV. No sign-up, nothing uploaded.",
+      "path": "/afrobeats-melody-generator/",
+      "contentKey": "afrobeats-melody-generator",
+      "title": "Afrobeats Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate afrobeats melodies online free: original tunes in major at about 102 BPM, played in the browser, downloaded as MIDI.",
       "index": true,
-      "canonical": "/muffled-audio-maker/",
-      "navLabel": "Muffled Audio Maker",
+      "canonical": "/afrobeats-melody-generator/",
+      "navLabel": "Afrobeats Melody",
       "role": "tool",
       "routeArchetype": "article_guide",
       "indexPolicy": "index",
       "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/muffled-audio-maker/",
+      "compositionIdOrTemplateFamily": "route:/afrobeats-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/ambient-melody-generator/",
+      "contentKey": "ambient-melody-generator",
+      "title": "Ambient Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate ambient melodies online free: original tunes in pentatonic-major at about 60 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/ambient-melody-generator/",
+      "navLabel": "Ambient Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/ambient-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/audio-enhancer/",
+      "contentKey": "audio-enhancer",
+      "title": "Audio Enhancer – Clean Up Voice and Music Online Free",
+      "description": "Reduce noise, even out the loudness and improve the tone of a voice or music recording in your browser. Free to use, no sign-up, download as WAV or MP3.",
+      "index": true,
+      "canonical": "/audio-enhancer/",
+      "navLabel": "Audio Enhancer",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/audio-enhancer/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "b88768d56d9704b022e43595ff4f845aada3bc8ad2e92ec1271cd52092e860b5",
+      "designIrHash": "f7bc9a8e3ffa9a9b1f96725ffd664c4cd6275e33847aaaf7453c81e107348bda",
       "requiredStates": [
         "ready"
       ],
@@ -95,36 +155,7 @@
         "navigate_context",
         "follow_contextual_cta"
       ],
-      "copyContractRef": "copy:86db725fbc98461efafdfda6cb3b9501f6e7767e83fe52cc38f3a6c8016b18b4",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-12-12"
-    },
-    {
-      "path": "/pricing/",
-      "contentKey": "pricing",
-      "title": "MP3 To MIDI Pro Plans – Simple Pricing",
-      "description": "MP3 To MIDI Pro and Studio plans: more conversions, longer songs and stem-to-MIDI separation. From $9 a month, first month $4.99 for new customers. Cancel anytime.",
-      "index": true,
-      "canonical": "/pricing/",
-      "navLabel": "Pricing",
-      "role": "pricing",
-      "routeArchetype": "pricing",
-      "indexPolicy": "index",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/pricing/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "d14b202bbb46da424237bb5eb36b48845fe1ef6b17e6f184a0b672224626518f",
-      "requiredStates": [
-        "plans_ready",
-        "checkout_unavailable_or_removed"
-      ],
-      "requiredActions": [
-        "inspect_plan_limits",
-        "select_plan_or_contact"
-      ],
-      "copyContractRef": "copy:ce76e51f18897dc92d434ce0ffe68597141ebcfc4812464d8b14e371219addde",
+      "copyContractRef": "copy:4c1c50b5609e68cb95bc3594b5e40031ea4d9dde016653640f75e299fdfc3bcf",
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-12"
@@ -158,21 +189,21 @@
       "lastModified": "2026-12-12"
     },
     {
-      "path": "/random-melody-generator/",
-      "contentKey": "random-melody-generator",
-      "title": "Random Melody Generator – Create a MIDI Melody Online",
-      "description": "Free random melody generator: pick a key, a scale and a length, get an original tune you can play and download as a MIDI file. Runs in your browser, no sign-up.",
+      "path": "/audio-to-midi/",
+      "contentKey": "audio-to-midi",
+      "title": "Audio To MIDI – Free Online Converter in Your Browser",
+      "description": "Turn a WAV, M4A, OGG or FLAC recording into a MIDI file, free and without an account. Notes are found in your browser, so nothing is uploaded.",
       "index": true,
-      "canonical": "/random-melody-generator/",
-      "navLabel": "Random Melody Generator",
+      "canonical": "/audio-to-midi/",
+      "navLabel": "Audio To MIDI",
       "role": "tool",
       "routeArchetype": "article_guide",
       "indexPolicy": "index",
       "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/random-melody-generator/",
+      "compositionIdOrTemplateFamily": "route:/audio-to-midi/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "546bec066dc56cf2a7e84eeab8726e30b9efdbdf3ec5019df865cac742308090",
+      "designIrHash": "e99069306e51b28999ed1f1fed3bebf3da70130e49df600c4f540cfee3ab5ba7",
       "requiredStates": [
         "ready"
       ],
@@ -180,66 +211,70 @@
         "navigate_context",
         "follow_contextual_cta"
       ],
-      "copyContractRef": "copy:53ef2d77d8de3352d0baf2e1d5be18c4d9030b5f1e467429cc0b425379a124a6",
+      "copyContractRef": "copy:7d9b65fdf37b60d71818107c41f0a294338074f4f95fb60bdb0800b28241a1a2",
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-12"
     },
     {
-      "path": "/audio-enhancer/",
-      "contentKey": "audio-enhancer",
-      "title": "Audio Enhancer – Clean Up Voice and Music Online Free",
-      "description": "Reduce noise, even out the loudness and improve the tone of a voice or music recording in your browser. Free to use, no sign-up, download as WAV or MP3.",
+      "path": "/blues-melody-generator/",
+      "contentKey": "blues-melody-generator",
+      "title": "Blues Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate blues melodies online free: original tunes in blues at about 90 BPM, played in the browser, downloaded as MIDI.",
       "index": true,
-      "canonical": "/audio-enhancer/",
-      "navLabel": "Audio Enhancer",
+      "canonical": "/blues-melody-generator/",
+      "navLabel": "Blues Melody",
       "role": "tool",
       "routeArchetype": "article_guide",
       "indexPolicy": "index",
       "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/audio-enhancer/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "f7bc9a8e3ffa9a9b1f96725ffd664c4cd6275e33847aaaf7453c81e107348bda",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:4c1c50b5609e68cb95bc3594b5e40031ea4d9dde016653640f75e299fdfc3bcf",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-12-12"
+      "compositionIdOrTemplateFamily": "route:/blues-melody-generator/",
+      "lastModified": "2026-12-13"
     },
     {
-      "path": "/about/",
-      "contentKey": "about",
-      "title": "About MP3 To MIDI: Who Runs It and How It Works",
-      "description": "What this site does for musicians and creators, how its tools treat your files, what they leave out, and who runs the site.",
-      "index": false,
-      "canonical": "/about/",
-      "navLabel": "About",
-      "role": "about",
+      "path": "/boom-bap-melody-generator/",
+      "contentKey": "boom-bap-melody-generator",
+      "title": "Boom bap Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate boom bap melodies online free: original tunes in pentatonic-minor at about 90 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/boom-bap-melody-generator/",
+      "navLabel": "Boom bap Melody",
+      "role": "tool",
       "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/about/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "f806647ebda596ae18dd1694659e27212a86449ad737a78645cd6d3d3ac702cf",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:ded059786a70f753590ac0667aaa55269d649dcde8706bde79b23d99112832f5",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-12-12"
+      "compositionIdOrTemplateFamily": "route:/boom-bap-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/christmas-melody-generator/",
+      "contentKey": "christmas-melody-generator",
+      "title": "Christmas Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate Christmas melodies online free: original tunes in major at about 110 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/christmas-melody-generator/",
+      "navLabel": "Christmas Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/christmas-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/cinematic-melody-generator/",
+      "contentKey": "cinematic-melody-generator",
+      "title": "Cinematic Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate cinematic melodies online free: original tunes in minor at about 70 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/cinematic-melody-generator/",
+      "navLabel": "Cinematic Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cinematic-melody-generator/",
+      "lastModified": "2026-12-13"
     },
     {
       "path": "/contact/",
@@ -265,6 +300,791 @@
         "follow_contextual_cta"
       ],
       "copyContractRef": "copy:39447f21eaa19f053c0b9eeeb9339a06a3a731a2dfa647b89197dc393bcf1743",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy – MP3 To MIDI",
+      "description": "What this site stores in your browser: a sign-in session and checkout handled by the payment provider. Your audio is converted on your device.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy – MP3 To MIDI",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "108e7fcb17761955390b5b70345f7768493e9389242e10d1c9a1e481017304c3",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:435e760eee6ef02bc241722badf2aa48e7c4271456651da1a7972d3846db45eb",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/country-melody-generator/",
+      "contentKey": "country-melody-generator",
+      "title": "Country Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate country melodies online free: original tunes in major at about 120 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/country-melody-generator/",
+      "navLabel": "Country Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/country-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/dream-machine-prompt-generator/",
+      "contentKey": "dream-machine-prompt-generator",
+      "title": "Luma Dream Machine Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Dream Machine prompts online free. One line in, a structured prompt out, matched to what Dream Machine does best.",
+      "index": true,
+      "canonical": "/dream-machine-prompt-generator/",
+      "navLabel": "Dream Machine Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/dream-machine-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/drill-melody-generator/",
+      "contentKey": "drill-melody-generator",
+      "title": "Drill Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate drill melodies online free: original tunes in minor at about 144 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/drill-melody-generator/",
+      "navLabel": "Drill Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/drill-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/edm-melody-generator/",
+      "contentKey": "edm-melody-generator",
+      "title": "EDM Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate EDM melodies online free: original tunes in minor at about 128 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/edm-melody-generator/",
+      "navLabel": "EDM Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/edm-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/flac-to-mp3-converter/",
+      "contentKey": "flac-to-mp3-converter",
+      "title": "Convert FLAC to MP3 Online Free – No Upload",
+      "description": "Convert FLAC to MP3 online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/flac-to-mp3-converter/",
+      "navLabel": "Convert FLAC to MP3",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/flac-to-mp3-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/flac-to-wav-converter/",
+      "contentKey": "flac-to-wav-converter",
+      "title": "Convert FLAC to WAV Online Free – No Upload",
+      "description": "Convert FLAC to WAV online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/flac-to-wav-converter/",
+      "navLabel": "Convert FLAC to WAV",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/flac-to-wav-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/gospel-melody-generator/",
+      "contentKey": "gospel-melody-generator",
+      "title": "Gospel Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate gospel melodies online free: original tunes in major at about 90 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/gospel-melody-generator/",
+      "navLabel": "Gospel Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/gospel-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/grok-imagine-prompt-generator/",
+      "contentKey": "grok-imagine-prompt-generator",
+      "title": "xAI Grok Imagine Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Grok Imagine prompts online free. One line in, a structured prompt out, matched to what Grok Imagine does best.",
+      "index": true,
+      "canonical": "/grok-imagine-prompt-generator/",
+      "navLabel": "Grok Imagine Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/grok-imagine-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/hailuo-02-prompt-generator/",
+      "contentKey": "hailuo-02-prompt-generator",
+      "title": "MiniMax Hailuo 02 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Hailuo 02 prompts online free. One line in, a structured prompt out, matched to what Hailuo 02 does best.",
+      "index": true,
+      "canonical": "/hailuo-02-prompt-generator/",
+      "navLabel": "Hailuo 02 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/hailuo-02-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/hailuo-2.3-fast-prompt-generator/",
+      "contentKey": "hailuo-2.3-fast-prompt-generator",
+      "title": "MiniMax Hailuo 2.3 Fast Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Hailuo 2.3 Fast prompts online free. One line in, a structured prompt out, matched to what Hailuo 2.3 Fast does best.",
+      "index": true,
+      "canonical": "/hailuo-2.3-fast-prompt-generator/",
+      "navLabel": "Hailuo 2.3 Fast Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/hailuo-2.3-fast-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/hailuo-2.3-prompt-generator/",
+      "contentKey": "hailuo-2.3-prompt-generator",
+      "title": "MiniMax Hailuo 2.3 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Hailuo 2.3 prompts online free. One line in, a structured prompt out, matched to what Hailuo 2.3 does best.",
+      "index": true,
+      "canonical": "/hailuo-2.3-prompt-generator/",
+      "navLabel": "Hailuo 2.3 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/hailuo-2.3-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/hailuo-i2v-prompt-generator/",
+      "contentKey": "hailuo-i2v-prompt-generator",
+      "title": "MiniMax Hailuo I2V Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Hailuo I2V prompts online free. One line in, a structured prompt out, matched to what Hailuo I2V does best.",
+      "index": true,
+      "canonical": "/hailuo-i2v-prompt-generator/",
+      "navLabel": "Hailuo I2V Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/hailuo-i2v-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/horror-melody-generator/",
+      "contentKey": "horror-melody-generator",
+      "title": "Horror Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate horror melodies online free: original tunes in minor at about 60 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/horror-melody-generator/",
+      "navLabel": "Horror Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/horror-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/house-melody-generator/",
+      "contentKey": "house-melody-generator",
+      "title": "House Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate house melodies online free: original tunes in pentatonic-minor at about 124 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/house-melody-generator/",
+      "navLabel": "House Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/house-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/hunyuan-video-prompt-generator/",
+      "contentKey": "hunyuan-video-prompt-generator",
+      "title": "Tencent Hunyuan Video Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Hunyuan Video prompts online free. One line in, a structured prompt out, matched to what Hunyuan Video does best.",
+      "index": true,
+      "canonical": "/hunyuan-video-prompt-generator/",
+      "navLabel": "Hunyuan Video Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/hunyuan-video-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/indie-folk-melody-generator/",
+      "contentKey": "indie-folk-melody-generator",
+      "title": "Indie folk Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate indie folk melodies online free: original tunes in major at about 105 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/indie-folk-melody-generator/",
+      "navLabel": "Indie folk Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/indie-folk-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/jazz-melody-generator/",
+      "contentKey": "jazz-melody-generator",
+      "title": "Jazz Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate jazz melodies online free: original tunes in dorian at about 110 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/jazz-melody-generator/",
+      "navLabel": "Jazz Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/jazz-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/kling-1.6-prompt-generator/",
+      "contentKey": "kling-1.6-prompt-generator",
+      "title": "Kuaishou Kling 1.6 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Kling 1.6 prompts online free. One line in, a structured prompt out, matched to what Kling 1.6 does best.",
+      "index": true,
+      "canonical": "/kling-1.6-prompt-generator/",
+      "navLabel": "Kling 1.6 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/kling-1.6-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/kling-2.0-master-prompt-generator/",
+      "contentKey": "kling-2.0-master-prompt-generator",
+      "title": "Kuaishou Kling 2.0 Master Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Kling 2.0 Master prompts online free. One line in, a structured prompt out, matched to what Kling 2.0 Master does best.",
+      "index": true,
+      "canonical": "/kling-2.0-master-prompt-generator/",
+      "navLabel": "Kling 2.0 Master Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/kling-2.0-master-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/kling-2.1-prompt-generator/",
+      "contentKey": "kling-2.1-prompt-generator",
+      "title": "Kuaishou Kling 2.1 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Kling 2.1 prompts online free. One line in, a structured prompt out, matched to what Kling 2.1 does best.",
+      "index": true,
+      "canonical": "/kling-2.1-prompt-generator/",
+      "navLabel": "Kling 2.1 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/kling-2.1-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/kling-2.5-prompt-generator/",
+      "contentKey": "kling-2.5-prompt-generator",
+      "title": "Kuaishou Kling 2.5 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Kling 2.5 prompts online free. One line in, a structured prompt out, matched to what Kling 2.5 does best.",
+      "index": true,
+      "canonical": "/kling-2.5-prompt-generator/",
+      "navLabel": "Kling 2.5 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/kling-2.5-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/kling-2.6-prompt-generator/",
+      "contentKey": "kling-2.6-prompt-generator",
+      "title": "Kuaishou Kling 2.6 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Kling 2.6 prompts online free. One line in, a structured prompt out, matched to what Kling 2.6 does best.",
+      "index": true,
+      "canonical": "/kling-2.6-prompt-generator/",
+      "navLabel": "Kling 2.6 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/kling-2.6-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/lo-fi-hip-hop-melody-generator/",
+      "contentKey": "lo-fi-hip-hop-melody-generator",
+      "title": "Lo-fi hip hop Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate lo-fi hip hop melodies online free: original tunes in dorian at about 80 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/lo-fi-hip-hop-melody-generator/",
+      "navLabel": "Lo-fi hip hop Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/lo-fi-hip-hop-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/lullaby-melody-generator/",
+      "contentKey": "lullaby-melody-generator",
+      "title": "Lullaby Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate lullaby melodies online free: original tunes in pentatonic-major at about 70 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/lullaby-melody-generator/",
+      "navLabel": "Lullaby Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/lullaby-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/luma-dream-machine-prompt-generator/",
+      "contentKey": "luma-dream-machine-prompt-generator",
+      "title": "Luma Luma Dream Machine Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Luma Dream Machine prompts online free. One line in, a structured prompt out, matched to what Luma Dream Machine does best.",
+      "index": true,
+      "canonical": "/luma-dream-machine-prompt-generator/",
+      "navLabel": "Luma Dream Machine Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/luma-dream-machine-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/luma-ray2-prompt-generator/",
+      "contentKey": "luma-ray2-prompt-generator",
+      "title": "Luma Luma Ray2 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Luma Ray2 prompts online free. One line in, a structured prompt out, matched to what Luma Ray2 does best.",
+      "index": true,
+      "canonical": "/luma-ray2-prompt-generator/",
+      "navLabel": "Luma Ray2 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/luma-ray2-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/luma-ray3-prompt-generator/",
+      "contentKey": "luma-ray3-prompt-generator",
+      "title": "Luma Luma Ray3 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Luma Ray3 prompts online free. One line in, a structured prompt out, matched to what Luma Ray3 does best.",
+      "index": true,
+      "canonical": "/luma-ray3-prompt-generator/",
+      "navLabel": "Luma Ray3 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/luma-ray3-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/m4a-to-mp3-converter/",
+      "contentKey": "m4a-to-mp3-converter",
+      "title": "Convert M4A to MP3 Online Free – No Upload",
+      "description": "Convert M4A to MP3 online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/m4a-to-mp3-converter/",
+      "navLabel": "Convert M4A to MP3",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/m4a-to-mp3-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/m4a-to-wav-converter/",
+      "contentKey": "m4a-to-wav-converter",
+      "title": "Convert M4A to WAV Online Free – No Upload",
+      "description": "Convert M4A to WAV online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/m4a-to-wav-converter/",
+      "navLabel": "Convert M4A to WAV",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/m4a-to-wav-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/mochi-1-prompt-generator/",
+      "contentKey": "mochi-1-prompt-generator",
+      "title": "Genmo Mochi 1 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Mochi 1 prompts online free. One line in, a structured prompt out, matched to what Mochi 1 does best.",
+      "index": true,
+      "canonical": "/mochi-1-prompt-generator/",
+      "navLabel": "Mochi 1 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/mochi-1-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/mov-to-mp3-converter/",
+      "contentKey": "mov-to-mp3-converter",
+      "title": "Convert MOV to MP3 Online Free – No Upload",
+      "description": "Convert MOV to MP3 online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/mov-to-mp3-converter/",
+      "navLabel": "Convert MOV to MP3",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/mov-to-mp3-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/mov-to-wav-converter/",
+      "contentKey": "mov-to-wav-converter",
+      "title": "Convert MOV to WAV Online Free – No Upload",
+      "description": "Convert MOV to WAV online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/mov-to-wav-converter/",
+      "navLabel": "Convert MOV to WAV",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/mov-to-wav-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/mp3-to-midi-in-audacity/",
+      "contentKey": "mp3-to-midi-in-audacity",
+      "routeArchetype": "article_guide",
+      "title": "Audacity MP3 to MIDI: Can It, How To, and What to Expect",
+      "description": "Can Audacity convert MP3 to MIDI? A plain answer, the closest workflow inside Audacity, why results get messy, and a no-plugin browser route.",
+      "index": true,
+      "navLabel": "Audacity Guide",
+      "lastModified": "2026-12-13",
+      "canonical": "/mp3-to-midi-in-audacity/"
+    },
+    {
+      "path": "/mp3-to-wav-converter/",
+      "contentKey": "mp3-to-wav-converter",
+      "title": "Convert MP3 to WAV Online Free – No Upload",
+      "description": "Convert MP3 to WAV online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/mp3-to-wav-converter/",
+      "navLabel": "Convert MP3 to WAV",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/mp3-to-wav-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/mp4-to-mp3-converter/",
+      "contentKey": "mp4-to-mp3-converter",
+      "title": "Convert MP4 to MP3 Online Free – No Upload",
+      "description": "Convert MP4 to MP3 online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/mp4-to-mp3-converter/",
+      "navLabel": "Convert MP4 to MP3",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/mp4-to-mp3-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/mp4-to-wav-converter/",
+      "contentKey": "mp4-to-wav-converter",
+      "title": "Convert MP4 to WAV Online Free – No Upload",
+      "description": "Convert MP4 to WAV online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/mp4-to-wav-converter/",
+      "navLabel": "Convert MP4 to WAV",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/mp4-to-wav-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/muffled-audio-maker/",
+      "contentKey": "muffled-audio-maker",
+      "title": "Muffled Audio Maker – Make Any Sound Muffled Online, Free",
+      "description": "Free muffled audio maker in your browser. Low-pass filter with cutoff and intensity, live preview, download as MP3 or WAV. No sign-up, nothing uploaded.",
+      "index": true,
+      "canonical": "/muffled-audio-maker/",
+      "navLabel": "Muffled Audio Maker",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/muffled-audio-maker/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b88768d56d9704b022e43595ff4f845aada3bc8ad2e92ec1271cd52092e860b5",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:86db725fbc98461efafdfda6cb3b9501f6e7767e83fe52cc38f3a6c8016b18b4",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/ogg-to-mp3-converter/",
+      "contentKey": "ogg-to-mp3-converter",
+      "title": "Convert OGG to MP3 Online Free – No Upload",
+      "description": "Convert OGG to MP3 online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/ogg-to-mp3-converter/",
+      "navLabel": "Convert OGG to MP3",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/ogg-to-mp3-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/ogg-to-wav-converter/",
+      "contentKey": "ogg-to-wav-converter",
+      "title": "Convert OGG to WAV Online Free – No Upload",
+      "description": "Convert OGG to WAV online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/ogg-to-wav-converter/",
+      "navLabel": "Convert OGG to WAV",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/ogg-to-wav-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/opus-to-mp3-converter/",
+      "contentKey": "opus-to-mp3-converter",
+      "title": "Convert Opus to MP3 Online Free – No Upload",
+      "description": "Convert Opus to MP3 online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/opus-to-mp3-converter/",
+      "navLabel": "Convert Opus to MP3",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/opus-to-mp3-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/opus-to-wav-converter/",
+      "contentKey": "opus-to-wav-converter",
+      "title": "Convert Opus to WAV Online Free – No Upload",
+      "description": "Convert Opus to WAV online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/opus-to-wav-converter/",
+      "navLabel": "Convert Opus to WAV",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/opus-to-wav-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/pika-2-2-prompt-generator/",
+      "contentKey": "pika-2-2-prompt-generator",
+      "title": "Pika Pika 2.2 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Pika 2.2 prompts online free. One line in, a structured prompt out, matched to what Pika 2.2 does best.",
+      "index": true,
+      "canonical": "/pika-2-2-prompt-generator/",
+      "navLabel": "Pika 2.2 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pika-2-2-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/pika-2.1-prompt-generator/",
+      "contentKey": "pika-2.1-prompt-generator",
+      "title": "Pika Pika 2.1 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Pika 2.1 prompts online free. One line in, a structured prompt out, matched to what Pika 2.1 does best.",
+      "index": true,
+      "canonical": "/pika-2.1-prompt-generator/",
+      "navLabel": "Pika 2.1 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pika-2.1-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/pika-2.2-prompt-generator/",
+      "contentKey": "pika-2.2-prompt-generator",
+      "title": "Pika Pika 2.2 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Pika 2.2 prompts online free. One line in, a structured prompt out, matched to what Pika 2.2 does best.",
+      "index": true,
+      "canonical": "/pika-2.2-prompt-generator/",
+      "navLabel": "Pika 2.2 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pika-2.2-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/pixverse-v4-prompt-generator/",
+      "contentKey": "pixverse-v4-prompt-generator",
+      "title": "PixVerse PixVerse V4 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write PixVerse V4 prompts online free. One line in, a structured prompt out, matched to what PixVerse V4 does best.",
+      "index": true,
+      "canonical": "/pixverse-v4-prompt-generator/",
+      "navLabel": "PixVerse V4 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pixverse-v4-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/pixverse-v4.5-prompt-generator/",
+      "contentKey": "pixverse-v4.5-prompt-generator",
+      "title": "PixVerse PixVerse V4.5 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write PixVerse V4.5 prompts online free. One line in, a structured prompt out, matched to what PixVerse V4.5 does best.",
+      "index": true,
+      "canonical": "/pixverse-v4.5-prompt-generator/",
+      "navLabel": "PixVerse V4.5 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pixverse-v4.5-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/pixverse-v5-prompt-generator/",
+      "contentKey": "pixverse-v5-prompt-generator",
+      "title": "PixVerse PixVerse V5 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write PixVerse V5 prompts online free. One line in, a structured prompt out, matched to what PixVerse V5 does best.",
+      "index": true,
+      "canonical": "/pixverse-v5-prompt-generator/",
+      "navLabel": "PixVerse V5 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pixverse-v5-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/pop-melody-generator/",
+      "contentKey": "pop-melody-generator",
+      "title": "Pop Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate pop melodies online free: original tunes in major at about 118 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/pop-melody-generator/",
+      "navLabel": "Pop Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pop-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "MP3 To MIDI Pro Plans – Simple Pricing",
+      "description": "MP3 To MIDI Pro and Studio plans: more conversions, longer songs and stem-to-MIDI separation. From $9 a month, first month $4.99 for new customers. Cancel anytime.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "d14b202bbb46da424237bb5eb36b48845fe1ef6b17e6f184a0b672224626518f",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:ce76e51f18897dc92d434ce0ffe68597141ebcfc4812464d8b14e371219addde",
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-12"
@@ -298,56 +1118,29 @@
       "lastModified": "2026-12-12"
     },
     {
-      "path": "/terms/",
-      "contentKey": "terms",
-      "title": "Terms of Service – MP3 To MIDI",
-      "description": "The rules for using this site's tools and paid plans: your content, accounts, billing, renewals, cancellations and refunds.",
-      "index": false,
-      "canonical": "/terms/",
-      "navLabel": "Terms",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
+      "path": "/random-melody-generator/",
+      "contentKey": "random-melody-generator",
+      "title": "Random Melody Generator – Create a MIDI Melody Online",
+      "description": "Free random melody generator: pick a key, a scale and a length, get an original tune you can play and download as a MIDI file. Runs in your browser, no sign-up.",
+      "index": true,
+      "canonical": "/random-melody-generator/",
+      "navLabel": "Random Melody Generator",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
       "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/terms/",
+      "compositionIdOrTemplateFamily": "route:/random-melody-generator/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "f95566952dc770358a0eec59da31ccf2f1c44babcae4eba00526063f867ec3be",
+      "designIrHash": "546bec066dc56cf2a7e84eeab8726e30b9efdbdf3ec5019df865cac742308090",
       "requiredStates": [
         "ready"
       ],
       "requiredActions": [
-        "navigate_document",
-        "return_to_product"
+        "navigate_context",
+        "follow_contextual_cta"
       ],
-      "copyContractRef": "copy:73491d4568094de21c3bbd342ccddaacc054ee4cc68fa7333bd5a8e252594b4d",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-12-12"
-    },
-    {
-      "path": "/cookies/",
-      "contentKey": "cookies",
-      "title": "Cookie Policy – MP3 To MIDI",
-      "description": "What this site stores in your browser: a sign-in session and checkout handled by the payment provider. Your audio is converted on your device.",
-      "index": false,
-      "canonical": "/cookies/",
-      "navLabel": "Cookie Policy – MP3 To MIDI",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/cookies/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "108e7fcb17761955390b5b70345f7768493e9389242e10d1c9a1e481017304c3",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:435e760eee6ef02bc241722badf2aa48e7c4271456651da1a7972d3846db45eb",
+      "copyContractRef": "copy:53ef2d77d8de3352d0baf2e1d5be18c4d9030b5f1e467429cc0b425379a124a6",
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-12"
@@ -380,15 +1173,497 @@
       "lastModified": "2026-12-12"
     },
     {
-      "path": "/mp3-to-midi-in-audacity/",
-      "contentKey": "mp3-to-midi-in-audacity",
-      "routeArchetype": "article_guide",
-      "title": "Audacity MP3 to MIDI: Can It, How To, and What to Expect",
-      "description": "Can Audacity convert MP3 to MIDI? A plain answer, the closest workflow inside Audacity, why results get messy, and a no-plugin browser route.",
+      "path": "/reggae-melody-generator/",
+      "contentKey": "reggae-melody-generator",
+      "title": "Reggae Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate reggae melodies online free: original tunes in major at about 80 BPM, played in the browser, downloaded as MIDI.",
       "index": true,
-      "navLabel": "Audacity Guide",
-      "lastModified": "2026-12-13",
-      "canonical": "/mp3-to-midi-in-audacity/"
+      "canonical": "/reggae-melody-generator/",
+      "navLabel": "Reggae Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/reggae-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/reggaeton-melody-generator/",
+      "contentKey": "reggaeton-melody-generator",
+      "title": "Reggaeton Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate reggaeton melodies online free: original tunes in minor at about 96 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/reggaeton-melody-generator/",
+      "navLabel": "Reggaeton Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/reggaeton-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/rnb-melody-generator/",
+      "contentKey": "rnb-melody-generator",
+      "title": "R&B Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate R&B melodies online free: original tunes in dorian at about 85 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/rnb-melody-generator/",
+      "navLabel": "R&B Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/rnb-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/runway-aleph-prompt-generator/",
+      "contentKey": "runway-aleph-prompt-generator",
+      "title": "Runway Runway Aleph Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Runway Aleph prompts online free. One line in, a structured prompt out, matched to what Runway Aleph does best.",
+      "index": true,
+      "canonical": "/runway-aleph-prompt-generator/",
+      "navLabel": "Runway Aleph Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/runway-aleph-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/runway-gen-3-alpha-prompt-generator/",
+      "contentKey": "runway-gen-3-alpha-prompt-generator",
+      "title": "Runway Runway Gen-3 Alpha Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Runway Gen-3 Alpha prompts online free. One line in, a structured prompt out, matched to what Runway Gen-3 Alpha does best.",
+      "index": true,
+      "canonical": "/runway-gen-3-alpha-prompt-generator/",
+      "navLabel": "Runway Gen-3 Alpha Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/runway-gen-3-alpha-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/runway-gen-4-prompt-generator/",
+      "contentKey": "runway-gen-4-prompt-generator",
+      "title": "Runway Runway Gen-4 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Runway Gen-4 prompts online free. One line in, a structured prompt out, matched to what Runway Gen-4 does best.",
+      "index": true,
+      "canonical": "/runway-gen-4-prompt-generator/",
+      "navLabel": "Runway Gen-4 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/runway-gen-4-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/runway-gen-4-turbo-prompt-generator/",
+      "contentKey": "runway-gen-4-turbo-prompt-generator",
+      "title": "Runway Runway Gen-4 Turbo Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Runway Gen-4 Turbo prompts online free. One line in, a structured prompt out, matched to what Runway Gen-4 Turbo does best.",
+      "index": true,
+      "canonical": "/runway-gen-4-turbo-prompt-generator/",
+      "navLabel": "Runway Gen-4 Turbo Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/runway-gen-4-turbo-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/runway-gen-4.5-prompt-generator/",
+      "contentKey": "runway-gen-4.5-prompt-generator",
+      "title": "Runway Runway Gen-4.5 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Runway Gen-4.5 prompts online free. One line in, a structured prompt out, matched to what Runway Gen-4.5 does best.",
+      "index": true,
+      "canonical": "/runway-gen-4.5-prompt-generator/",
+      "navLabel": "Runway Gen-4.5 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/runway-gen-4.5-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/seedance-1.0-pro-prompt-generator/",
+      "contentKey": "seedance-1.0-pro-prompt-generator",
+      "title": "ByteDance Seedance 1.0 Pro Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Seedance 1.0 Pro prompts online free. One line in, a structured prompt out, matched to what Seedance 1.0 Pro does best.",
+      "index": true,
+      "canonical": "/seedance-1.0-pro-prompt-generator/",
+      "navLabel": "Seedance 1.0 Pro Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/seedance-1.0-pro-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/seedance-1.0-prompt-generator/",
+      "contentKey": "seedance-1.0-prompt-generator",
+      "title": "ByteDance Seedance 1.0 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Seedance 1.0 prompts online free. One line in, a structured prompt out, matched to what Seedance 1.0 does best.",
+      "index": true,
+      "canonical": "/seedance-1.0-prompt-generator/",
+      "navLabel": "Seedance 1.0 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/seedance-1.0-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/sora-2-pro-prompt-generator/",
+      "contentKey": "sora-2-pro-prompt-generator",
+      "title": "OpenAI Sora 2 Pro Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Sora 2 Pro prompts online free. One line in, a structured prompt out, matched to what Sora 2 Pro does best.",
+      "index": true,
+      "canonical": "/sora-2-pro-prompt-generator/",
+      "navLabel": "Sora 2 Pro Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/sora-2-pro-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/sora-2-prompt-generator/",
+      "contentKey": "sora-2-prompt-generator",
+      "title": "OpenAI Sora 2 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Sora 2 prompts online free. One line in, a structured prompt out, matched to what Sora 2 does best.",
+      "index": true,
+      "canonical": "/sora-2-prompt-generator/",
+      "navLabel": "Sora 2 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/sora-2-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/sora-prompt-generator/",
+      "contentKey": "sora-prompt-generator",
+      "title": "OpenAI Sora Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Sora prompts online free. One line in, a structured prompt out, matched to what Sora does best.",
+      "index": true,
+      "canonical": "/sora-prompt-generator/",
+      "navLabel": "Sora Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/sora-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/synthwave-melody-generator/",
+      "contentKey": "synthwave-melody-generator",
+      "title": "Synthwave Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate synthwave melodies online free: original tunes in minor at about 100 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/synthwave-melody-generator/",
+      "navLabel": "Synthwave Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/synthwave-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/techno-melody-generator/",
+      "contentKey": "techno-melody-generator",
+      "title": "Techno Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate techno melodies online free: original tunes in minor at about 132 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/techno-melody-generator/",
+      "navLabel": "Techno Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/techno-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service – MP3 To MIDI",
+      "description": "The rules for using this site's tools and paid plans: your content, accounts, billing, renewals, cancellations and refunds.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f95566952dc770358a0eec59da31ccf2f1c44babcae4eba00526063f867ec3be",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:73491d4568094de21c3bbd342ccddaacc054ee4cc68fa7333bd5a8e252594b4d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/trap-melody-generator/",
+      "contentKey": "trap-melody-generator",
+      "title": "Trap Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate trap melodies online free: original tunes in minor at about 140 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/trap-melody-generator/",
+      "navLabel": "Trap Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/trap-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/veo-2-prompt-generator/",
+      "contentKey": "veo-2-prompt-generator",
+      "title": "Google Veo 2 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Veo 2 prompts online free. One line in, a structured prompt out, matched to what Veo 2 does best.",
+      "index": true,
+      "canonical": "/veo-2-prompt-generator/",
+      "navLabel": "Veo 2 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/veo-2-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/veo-3-fast-prompt-generator/",
+      "contentKey": "veo-3-fast-prompt-generator",
+      "title": "Google Veo 3 Fast Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Veo 3 Fast prompts online free. One line in, a structured prompt out, matched to what Veo 3 Fast does best.",
+      "index": true,
+      "canonical": "/veo-3-fast-prompt-generator/",
+      "navLabel": "Veo 3 Fast Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/veo-3-fast-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/veo-3-prompt-generator/",
+      "contentKey": "veo-3-prompt-generator",
+      "title": "Google Veo 3 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Veo 3 prompts online free. One line in, a structured prompt out, matched to what Veo 3 does best.",
+      "index": true,
+      "canonical": "/veo-3-prompt-generator/",
+      "navLabel": "Veo 3 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/veo-3-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/veo-3.1-prompt-generator/",
+      "contentKey": "veo-3.1-prompt-generator",
+      "title": "Google Veo 3.1 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Veo 3.1 prompts online free. One line in, a structured prompt out, matched to what Veo 3.1 does best.",
+      "index": true,
+      "canonical": "/veo-3.1-prompt-generator/",
+      "navLabel": "Veo 3.1 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/veo-3.1-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/video-game-melody-generator/",
+      "contentKey": "video-game-melody-generator",
+      "title": "Video game Melody Generator – Free Online MIDI Melodies",
+      "description": "Generate video game melodies online free: original tunes in major at about 140 BPM, played in the browser, downloaded as MIDI.",
+      "index": true,
+      "canonical": "/video-game-melody-generator/",
+      "navLabel": "Video game Melody",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/video-game-melody-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/vidu-2-prompt-generator/",
+      "contentKey": "vidu-2-prompt-generator",
+      "title": "Shengshu Vidu 2.0 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Vidu 2.0 prompts online free. One line in, a structured prompt out, matched to what Vidu 2.0 does best.",
+      "index": true,
+      "canonical": "/vidu-2-prompt-generator/",
+      "navLabel": "Vidu 2.0 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/vidu-2-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/vidu-q1-prompt-generator/",
+      "contentKey": "vidu-q1-prompt-generator",
+      "title": "Shengshu Vidu Q1 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Vidu Q1 prompts online free. One line in, a structured prompt out, matched to what Vidu Q1 does best.",
+      "index": true,
+      "canonical": "/vidu-q1-prompt-generator/",
+      "navLabel": "Vidu Q1 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/vidu-q1-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/vidu-q2-prompt-generator/",
+      "contentKey": "vidu-q2-prompt-generator",
+      "title": "Shengshu Vidu Q2 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Vidu Q2 prompts online free. One line in, a structured prompt out, matched to what Vidu Q2 does best.",
+      "index": true,
+      "canonical": "/vidu-q2-prompt-generator/",
+      "navLabel": "Vidu Q2 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/vidu-q2-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/wan-2-5-prompt-generator/",
+      "contentKey": "wan-2-5-prompt-generator",
+      "title": "Alibaba Wan 2.5 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Wan 2.5 prompts online free. One line in, a structured prompt out, matched to what Wan 2.5 does best.",
+      "index": true,
+      "canonical": "/wan-2-5-prompt-generator/",
+      "navLabel": "Wan 2.5 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/wan-2-5-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/wan-2.1-prompt-generator/",
+      "contentKey": "wan-2.1-prompt-generator",
+      "title": "Alibaba Wan 2.1 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Wan 2.1 prompts online free. One line in, a structured prompt out, matched to what Wan 2.1 does best.",
+      "index": true,
+      "canonical": "/wan-2.1-prompt-generator/",
+      "navLabel": "Wan 2.1 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/wan-2.1-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/wan-2.2-prompt-generator/",
+      "contentKey": "wan-2.2-prompt-generator",
+      "title": "Alibaba Wan 2.2 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Wan 2.2 prompts online free. One line in, a structured prompt out, matched to what Wan 2.2 does best.",
+      "index": true,
+      "canonical": "/wan-2.2-prompt-generator/",
+      "navLabel": "Wan 2.2 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/wan-2.2-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/wan-2.5-prompt-generator/",
+      "contentKey": "wan-2.5-prompt-generator",
+      "title": "Alibaba Wan 2.5 Prompt Generator – Free Online Prompt Writer",
+      "description": "Write Wan 2.5 prompts online free. One line in, a structured prompt out, matched to what Wan 2.5 does best.",
+      "index": true,
+      "canonical": "/wan-2.5-prompt-generator/",
+      "navLabel": "Wan 2.5 Prompt",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/wan-2.5-prompt-generator/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/wav-to-mp3-converter/",
+      "contentKey": "wav-to-mp3-converter",
+      "title": "Convert WAV to MP3 Online Free – No Upload",
+      "description": "Convert WAV to MP3 online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/wav-to-mp3-converter/",
+      "navLabel": "Convert WAV to MP3",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/wav-to-mp3-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/webm-to-mp3-converter/",
+      "contentKey": "webm-to-mp3-converter",
+      "title": "Convert WebM to MP3 Online Free – No Upload",
+      "description": "Convert WebM to MP3 online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/webm-to-mp3-converter/",
+      "navLabel": "Convert WebM to MP3",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/webm-to-mp3-converter/",
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/webm-to-wav-converter/",
+      "contentKey": "webm-to-wav-converter",
+      "title": "Convert WebM to WAV Online Free – No Upload",
+      "description": "Convert WebM to WAV online free, in your browser, with no upload. Download the result in seconds.",
+      "index": true,
+      "canonical": "/webm-to-wav-converter/",
+      "navLabel": "Convert WebM to WAV",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/webm-to-wav-converter/",
+      "lastModified": "2026-12-13"
     }
   ],
   "nav": [
@@ -2723,6 +3998,398 @@
         {
           "label": "Cancellation & Refunds",
           "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "More tools",
+      "links": [
+        {
+          "label": "AAC to MP3",
+          "href": "/aac-to-mp3-converter/"
+        },
+        {
+          "label": "WAV to MP3",
+          "href": "/wav-to-mp3-converter/"
+        },
+        {
+          "label": "MP3 to WAV",
+          "href": "/mp3-to-wav-converter/"
+        },
+        {
+          "label": "Drill melody",
+          "href": "/drill-melody-generator/"
+        },
+        {
+          "label": "Trap melody",
+          "href": "/trap-melody-generator/"
+        },
+        {
+          "label": "Veo prompt",
+          "href": "/veo-3-prompt-generator/"
+        },
+        {
+          "label": "Kling prompt",
+          "href": "/kling-2.5-prompt-generator/"
+        },
+        {
+          "label": "Sora prompt",
+          "href": "/sora-2-prompt-generator/"
+        }
+      ]
+    },
+    {
+      "title": "Format converters",
+      "links": [
+        {
+          "label": "WAV to MP3",
+          "href": "/wav-to-mp3-converter/"
+        },
+        {
+          "label": "OGG to MP3",
+          "href": "/ogg-to-mp3-converter/"
+        },
+        {
+          "label": "FLAC to MP3",
+          "href": "/flac-to-mp3-converter/"
+        },
+        {
+          "label": "M4A to MP3",
+          "href": "/m4a-to-mp3-converter/"
+        },
+        {
+          "label": "WEBM to MP3",
+          "href": "/webm-to-mp3-converter/"
+        },
+        {
+          "label": "OPUS to MP3",
+          "href": "/opus-to-mp3-converter/"
+        },
+        {
+          "label": "AAC to MP3",
+          "href": "/aac-to-mp3-converter/"
+        },
+        {
+          "label": "MP4 to MP3",
+          "href": "/mp4-to-mp3-converter/"
+        },
+        {
+          "label": "MOV to MP3",
+          "href": "/mov-to-mp3-converter/"
+        },
+        {
+          "label": "MP3 to WAV",
+          "href": "/mp3-to-wav-converter/"
+        },
+        {
+          "label": "OGG to WAV",
+          "href": "/ogg-to-wav-converter/"
+        },
+        {
+          "label": "FLAC to WAV",
+          "href": "/flac-to-wav-converter/"
+        },
+        {
+          "label": "M4A to WAV",
+          "href": "/m4a-to-wav-converter/"
+        },
+        {
+          "label": "WEBM to WAV",
+          "href": "/webm-to-wav-converter/"
+        },
+        {
+          "label": "OPUS to WAV",
+          "href": "/opus-to-wav-converter/"
+        },
+        {
+          "label": "AAC to WAV",
+          "href": "/aac-to-wav-converter/"
+        },
+        {
+          "label": "MP4 to WAV",
+          "href": "/mp4-to-wav-converter/"
+        },
+        {
+          "label": "MOV to WAV",
+          "href": "/mov-to-wav-converter/"
+        }
+      ]
+    },
+    {
+      "title": "Melody generators",
+      "links": [
+        {
+          "label": "Lo-fi hip hop melody",
+          "href": "/lo-fi-hip-hop-melody-generator/"
+        },
+        {
+          "label": "Trap melody",
+          "href": "/trap-melody-generator/"
+        },
+        {
+          "label": "House melody",
+          "href": "/house-melody-generator/"
+        },
+        {
+          "label": "Techno melody",
+          "href": "/techno-melody-generator/"
+        },
+        {
+          "label": "Synthwave melody",
+          "href": "/synthwave-melody-generator/"
+        },
+        {
+          "label": "EDM melody",
+          "href": "/edm-melody-generator/"
+        },
+        {
+          "label": "Boom bap melody",
+          "href": "/boom-bap-melody-generator/"
+        },
+        {
+          "label": "Drill melody",
+          "href": "/drill-melody-generator/"
+        },
+        {
+          "label": "Afrobeats melody",
+          "href": "/afrobeats-melody-generator/"
+        },
+        {
+          "label": "R&B melody",
+          "href": "/rnb-melody-generator/"
+        },
+        {
+          "label": "Pop melody",
+          "href": "/pop-melody-generator/"
+        },
+        {
+          "label": "Indie folk melody",
+          "href": "/indie-folk-melody-generator/"
+        },
+        {
+          "label": "Country melody",
+          "href": "/country-melody-generator/"
+        },
+        {
+          "label": "Jazz melody",
+          "href": "/jazz-melody-generator/"
+        },
+        {
+          "label": "Blues melody",
+          "href": "/blues-melody-generator/"
+        },
+        {
+          "label": "Cinematic melody",
+          "href": "/cinematic-melody-generator/"
+        },
+        {
+          "label": "Horror melody",
+          "href": "/horror-melody-generator/"
+        },
+        {
+          "label": "Christmas melody",
+          "href": "/christmas-melody-generator/"
+        },
+        {
+          "label": "Lullaby melody",
+          "href": "/lullaby-melody-generator/"
+        },
+        {
+          "label": "Video game melody",
+          "href": "/video-game-melody-generator/"
+        },
+        {
+          "label": "Ambient melody",
+          "href": "/ambient-melody-generator/"
+        },
+        {
+          "label": "Reggae melody",
+          "href": "/reggae-melody-generator/"
+        },
+        {
+          "label": "Reggaeton melody",
+          "href": "/reggaeton-melody-generator/"
+        },
+        {
+          "label": "Gospel melody",
+          "href": "/gospel-melody-generator/"
+        }
+      ]
+    },
+    {
+      "title": "AI video prompts",
+      "links": [
+        {
+          "label": "Veo 3 prompt",
+          "href": "/veo-3-prompt-generator/"
+        },
+        {
+          "label": "Veo 3.1 prompt",
+          "href": "/veo-3.1-prompt-generator/"
+        },
+        {
+          "label": "Veo 3 Fast prompt",
+          "href": "/veo-3-fast-prompt-generator/"
+        },
+        {
+          "label": "Veo 2 prompt",
+          "href": "/veo-2-prompt-generator/"
+        },
+        {
+          "label": "Sora 2 prompt",
+          "href": "/sora-2-prompt-generator/"
+        },
+        {
+          "label": "Sora 2 Pro prompt",
+          "href": "/sora-2-pro-prompt-generator/"
+        },
+        {
+          "label": "Sora prompt",
+          "href": "/sora-prompt-generator/"
+        },
+        {
+          "label": "Kling 2.5 prompt",
+          "href": "/kling-2.5-prompt-generator/"
+        },
+        {
+          "label": "Kling 2.6 prompt",
+          "href": "/kling-2.6-prompt-generator/"
+        },
+        {
+          "label": "Kling 2.1 prompt",
+          "href": "/kling-2.1-prompt-generator/"
+        },
+        {
+          "label": "Kling 2.0 Master prompt",
+          "href": "/kling-2.0-master-prompt-generator/"
+        },
+        {
+          "label": "Kling 1.6 prompt",
+          "href": "/kling-1.6-prompt-generator/"
+        },
+        {
+          "label": "Runway Gen-4.5 prompt",
+          "href": "/runway-gen-4.5-prompt-generator/"
+        },
+        {
+          "label": "Runway Gen-4 prompt",
+          "href": "/runway-gen-4-prompt-generator/"
+        },
+        {
+          "label": "Runway Gen-4 Turbo prompt",
+          "href": "/runway-gen-4-turbo-prompt-generator/"
+        },
+        {
+          "label": "Runway Gen-3 Alpha prompt",
+          "href": "/runway-gen-3-alpha-prompt-generator/"
+        },
+        {
+          "label": "Runway Aleph prompt",
+          "href": "/runway-aleph-prompt-generator/"
+        },
+        {
+          "label": "Hailuo 02 prompt",
+          "href": "/hailuo-02-prompt-generator/"
+        },
+        {
+          "label": "Hailuo 2.3 prompt",
+          "href": "/hailuo-2.3-prompt-generator/"
+        },
+        {
+          "label": "Hailuo 2.3 Fast prompt",
+          "href": "/hailuo-2.3-fast-prompt-generator/"
+        },
+        {
+          "label": "Hailuo I2V prompt",
+          "href": "/hailuo-i2v-prompt-generator/"
+        },
+        {
+          "label": "PixVerse V5 prompt",
+          "href": "/pixverse-v5-prompt-generator/"
+        },
+        {
+          "label": "PixVerse V4.5 prompt",
+          "href": "/pixverse-v4.5-prompt-generator/"
+        },
+        {
+          "label": "PixVerse V4 prompt",
+          "href": "/pixverse-v4-prompt-generator/"
+        },
+        {
+          "label": "Luma Ray3 prompt",
+          "href": "/luma-ray3-prompt-generator/"
+        },
+        {
+          "label": "Luma Dream Machine prompt",
+          "href": "/luma-dream-machine-prompt-generator/"
+        },
+        {
+          "label": "Luma Ray2 prompt",
+          "href": "/luma-ray2-prompt-generator/"
+        },
+        {
+          "label": "Pika 2.2 prompt",
+          "href": "/pika-2.2-prompt-generator/"
+        },
+        {
+          "label": "Pika 2.1 prompt",
+          "href": "/pika-2.1-prompt-generator/"
+        },
+        {
+          "label": "Vidu Q1 prompt",
+          "href": "/vidu-q1-prompt-generator/"
+        },
+        {
+          "label": "Vidu Q2 prompt",
+          "href": "/vidu-q2-prompt-generator/"
+        },
+        {
+          "label": "Vidu 2.0 prompt",
+          "href": "/vidu-2-prompt-generator/"
+        },
+        {
+          "label": "Wan 2.2 prompt",
+          "href": "/wan-2.2-prompt-generator/"
+        },
+        {
+          "label": "Wan 2.5 prompt",
+          "href": "/wan-2.5-prompt-generator/"
+        },
+        {
+          "label": "Wan 2.1 prompt",
+          "href": "/wan-2.1-prompt-generator/"
+        },
+        {
+          "label": "Hunyuan Video prompt",
+          "href": "/hunyuan-video-prompt-generator/"
+        },
+        {
+          "label": "Mochi 1 prompt",
+          "href": "/mochi-1-prompt-generator/"
+        },
+        {
+          "label": "Seedance 1.0 prompt",
+          "href": "/seedance-1.0-prompt-generator/"
+        },
+        {
+          "label": "Seedance 1.0 Pro prompt",
+          "href": "/seedance-1.0-pro-prompt-generator/"
+        },
+        {
+          "label": "Grok Imagine prompt",
+          "href": "/grok-imagine-prompt-generator/"
+        },
+        {
+          "label": "Wan 2.5 prompt",
+          "href": "/wan-2-5-prompt-generator/"
+        },
+        {
+          "label": "Dream Machine prompt",
+          "href": "/dream-machine-prompt-generator/"
+        },
+        {
+          "label": "Pika 2.2 prompt",
+          "href": "/pika-2-2-prompt-generator/"
         }
       ]
     }

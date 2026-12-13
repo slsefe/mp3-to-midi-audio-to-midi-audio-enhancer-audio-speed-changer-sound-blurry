@@ -1,0 +1,150 @@
+{
+  "title": "Lo-fi hip hop Melody Generator – Free Online MIDI Melodies",
+  "description": "Generate lo-fi hip hop melodies online free. Original tunes in dorian at about 80 BPM, played instantly and downloaded as MIDI.",
+  "h1": "Lo-fi hip hop Melody Generator",
+  "heroText": "This lo-fi hip hop melody generator writes original lo-fi hip hop melodies with a dorian scale at about 80 BPM. Play them, adjust the key and length, download the MIDI.",
+  "ctas": [
+    {
+      "label": "Generate my melody",
+      "href": "#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "The generator is tuned to lo-fi hip hop: dorian scale, about 80 BPM, 8 bars. Change the key, tempo and length if you want to move away from the preset.",
+      "steps": [
+        {
+          "title": "Start from the preset",
+          "text": "Lo-fi hip hop melodies are written here in dorian, around 80 BPM."
+        },
+        {
+          "title": "Generate a melody",
+          "text": "The engine picks notes from the scale with a rhythm that fits the genre, and plays the result."
+        },
+        {
+          "title": "Download the MIDI",
+          "text": "Drop the MIDI file into your DAW and assign any instrument you like."
+        }
+      ]
+    },
+    {
+      "id": "the-sound",
+      "title": "What makes a lo-fi hip hop melody",
+      "body": "A lazy study beat, where a short loop repeats under vinyl crackle. The preset sets a dorian scale at about 80 BPM over 8 bars; the engine keeps the tune inside a 9-semitone range so it sits where a lo-fi hip hop lead sits.",
+      "table": {
+        "caption": "Preset",
+        "columns": [
+          "Setting",
+          "Value"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Scale",
+              "Dorian"
+            ]
+          },
+          {
+            "cells": [
+              "Tempo",
+              "80 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "Length",
+              "8 bars"
+            ]
+          },
+          {
+            "cells": [
+              "Range",
+              "9 semitones"
+            ]
+          },
+          {
+            "cells": [
+              "Default key",
+              "A"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "midi",
+      "title": "Why you get a MIDI file",
+      "body": "A MIDI file holds notes, not sound. That means you choose the instrument, move the key and edit any note in your DAW. The melody is original, written by the tool's own rules, and free to use in your own music."
+    },
+    {
+      "id": "more-generators",
+      "title": "More melody generators",
+      "body": "The same engine with other genre presets.",
+      "links": [
+        [
+          {
+            "label": "Trap",
+            "href": "/trap-melody-generator/"
+          },
+          {
+            "label": "House",
+            "href": "/house-melody-generator/"
+          },
+          {
+            "label": "Techno",
+            "href": "/techno-melody-generator/"
+          },
+          {
+            "label": "Synthwave",
+            "href": "/synthwave-melody-generator/"
+          },
+          {
+            "label": "EDM",
+            "href": "/edm-melody-generator/"
+          },
+          {
+            "label": "Boom bap",
+            "href": "/boom-bap-melody-generator/"
+          }
+        ],
+        {
+          "label": "MP3 to WAV converter",
+          "href": "/mp3-to-wav-converter/"
+        },
+        {
+          "label": "AI video prompt writer",
+          "href": "/veo-3-prompt-generator/"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the lo-fi hip hop melody generator free?",
+      "answer": "Yes. No account and no upload: the melody is written and played in your browser and downloaded as a Standard MIDI File."
+    },
+    {
+      "question": "Is the melody really in the lo-fi hip hop style?",
+      "answer": "The preset uses the dorian scale, about 80 BPM and the rhythm the genre is known for. Choose another scale or tempo to move further."
+    },
+    {
+      "question": "Can I use the melody in a released track?",
+      "answer": "Yes. The tune is generated from plain notes with no samples, and it is yours to use, including commercially."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Lo-fi hip hop Melody Generator",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}

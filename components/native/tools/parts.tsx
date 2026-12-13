@@ -47,6 +47,8 @@ export function AudioDownloads({
   mp3?: boolean;
   /** A finished file, for a tool whose result is already encoded. */
   blob?: Blob | null;
+  /** An already-encoded MP3: the only download offered. */
+  mp3Blob?: Blob | null;
   outName?: string;
 }) {
   const fileName = outName ?? name ?? "audio";
@@ -79,7 +81,12 @@ export function AudioDownloads({
 
   return (
     <div className="tool-actions">
-      {wave ? (
+      {mp3Bytes ? (
+        <button type="button" className="tool-download" onClick={() => downloadBlob(mp3Bytes, `${fileName}.mp3`, "audio/mpeg")}>
+          <DownloadGlyph />
+          {t.downloadMp3}
+        </button>
+      ) : wave ? (
         <button type="button" className="ss-primary tool-download" onClick={() => downloadBlob(wave as Blob, `${fileName}.wav`, "audio/wav")}>
           <DownloadGlyph />
           {t.downloadWav}

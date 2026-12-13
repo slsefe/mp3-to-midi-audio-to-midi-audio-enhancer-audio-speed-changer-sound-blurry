@@ -1,0 +1,22 @@
+{
+  "formats": [
+    { "id": "wav", "name": "WAV", "ext": ".wav", "accept": ".wav,wave,audio/wav,audio/wave", "source": "Windows and Mac recorders, DAW and editor exports", "lossless": true, "note": "uncompressed, so files are large" },
+    { "id": "mp3", "name": "MP3", "ext": ".mp3", "accept": ".mp3,audio/mpeg", "source": "music downloads, voice recorders, exports from other tools", "lossless": false, "note": "compressed, plays everywhere" },
+    { "id": "ogg", "name": "OGG", "ext": ".ogg", "accept": ".ogg,.oga,audio/ogg", "source": "Firefox and Chrome recordings, open-source games and apps", "lossless": true, "note": "Vorbis, which Apple devices do not play" },
+    { "id": "flac", "name": "FLAC", "ext": ".flac", "accept": ".flac,audio/flac,audio/x-flac", "source": "bandcamp and HDtracks downloads, CD rips, studio masters", "lossless": true, "note": "lossless but not supported by every phone or messenger" },
+    { "id": "m4a", "name": "M4A", "ext": ".m4a", "accept": ".m4a,.mp4,audio/mp4,audio/x-m4a", "source": "iPhone voice memos, iTunes and Apple Music downloads", "lossless": false, "note": "AAC in an MP4 container" },
+    { "id": "webm", "name": "WebM", "ext": ".webm", "accept": ".webm,.weba,video/webm,audio/webm", "source": "Chrome and Firefox screen or tab recordings, web recordings", "lossless": false, "note": "usually Opus or Vorbis audio" },
+    { "id": "opus", "name": "Opus", "ext": ".opus", "accept": ".opus,.ogg,.webm,audio/opus,audio/ogg", "source": "Discord, WhatsApp voice notes, web calls and podcasts feeds", "lossless": false, "note": "built for speech and low bit rates" },
+    { "id": "aac", "name": "AAC", "ext": ".aac", "accept": ".aac,.m4a,.mp4,audio/aac,audio/x-hx-aac-adts", "source": "older recorders, Android exports, streamed radio captures", "lossless": false, "note": "a bare stream that some browsers refuse to open" },
+    { "id": "mp4", "name": "MP4", "ext": ".mp4", "accept": ".mp4,.m4v,video/mp4,video/mp4v", "source": "phone videos, screen recordings, social video downloads", "lossless": false, "note": "a video container whose audio track is what you keep" },
+    { "id": "mov", "name": "MOV", "ext": ".mov", "accept": ".mov,.qt,video/quicktime", "source": "iPhone and QuickTime recordings, camera footage", "lossless": false, "note": "the QuickTime container, read the same way as MP4" }
+  ],
+  "to": [
+    { "id": "mp3", "name": "MP3", "ext": ".mp3", "why": "MP3 plays in every phone, car, messenger and editor, and it keeps the file small." },
+    { "id": "wav", "name": "WAV", "ext": ".wav", "why": "WAV is uncompressed, so every editor, sampler and DAW opens it without a conversion of its own." }
+  ],
+  "pairs": [
+    { "from": "wav", "to": "mp3" }, { "from": "ogg", "to": "mp3" }, { "from": "flac", "to": "mp3" }, { "from": "m4a", "to": "mp3" }, { "from": "webm", "to": "mp3" }, { "from": "opus", "to": "mp3" }, { "from": "aac", "to": "mp3" }, { "from": "mp4", "to": "mp3" }, { "from": "mov", "to": "mp3" },
+    { "from": "mp3", "to": "wav" }, { "from": "ogg", "to": "wav" }, { "from": "flac", "to": "wav" }, { "from": "m4a", "to": "wav" }, { "from": "webm", "to": "wav" }, { "from": "opus", "to": "wav" }, { "from": "aac", "to": "wav" }, { "from": "mp4", "to": "wav" }, { "from": "mov", "to": "wav" }
+  ]
+}

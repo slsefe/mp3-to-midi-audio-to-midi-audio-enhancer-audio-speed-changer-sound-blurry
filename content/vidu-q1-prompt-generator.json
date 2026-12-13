@@ -1,0 +1,150 @@
+{
+  "title": "Shengshu Vidu Q1 Prompt Generator – Free Online Prompt Writer",
+  "description": "Write Vidu Q1 prompts online free. One line in, a structured prompt out: camera, lighting, style and motion, matched to what Vidu Q1 does best.",
+  "h1": "Shengshu Vidu Q1 Prompt Generator",
+  "heroText": "This Shengshu Vidu Q1 prompt generator turns one line into a structured Vidu Q1 prompt: subject, scene, camera, lighting, style and motion, set up for anime and reference-based characters.",
+  "ctas": [
+    {
+      "label": "Write my prompt",
+      "href": "#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Describe your shot in a line. The generator shapes it into the structure Vidu Q1 reads best: subject, scene, camera, lighting, style and motion.",
+      "steps": [
+        {
+          "title": "Describe the shot",
+          "text": "One line is enough: who or what, and what it does."
+        },
+        {
+          "title": "Build the Vidu Q1 prompt",
+          "text": "The engine picks a cinematic look and a tracking camera move by default, matched to what Shengshu's model does well: anime and reference-based characters."
+        },
+        {
+          "title": "Copy it into the model",
+          "text": "Paste the prompt into the model's own prompt box. Add the sound line only if the model records audio."
+        }
+      ]
+    },
+    {
+      "id": "prompt-structure",
+      "title": "What a Vidu Q1 prompt needs",
+      "body": "Vidu Q1 works from a structured prompt: one subject, one setting, a camera move, a light, a style and a motion. Too many ideas in one prompt and the model picks none of them.",
+      "table": {
+        "caption": "Default settings",
+        "columns": [
+          "Part",
+          "Default"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Camera",
+              "tracking"
+            ]
+          },
+          {
+            "cells": [
+              "Style",
+              "cinematic"
+            ]
+          },
+          {
+            "cells": [
+              "Length",
+              "8 seconds"
+            ]
+          },
+          {
+            "cells": [
+              "Aspect",
+              "16:9"
+            ]
+          },
+          {
+            "cells": [
+              "Sound",
+              "Silent: sound is added later"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-prompts",
+      "title": "Why prompts matter",
+      "body": "A model follows a prompt the way a crew reads a shot list. Naming the camera move, the light and the tempo tells it which look to make; leaving them out leaves the choice to the model."
+    },
+    {
+      "id": "more-generators",
+      "title": "More prompt generators",
+      "body": "The same engine with presets for other models.",
+      "links": [
+        [
+          {
+            "label": "Google Veo 3",
+            "href": "/veo-3-prompt-generator/"
+          },
+          {
+            "label": "Google Veo 3.1",
+            "href": "/veo-3.1-prompt-generator/"
+          },
+          {
+            "label": "Google Veo 3 Fast",
+            "href": "/veo-3-fast-prompt-generator/"
+          },
+          {
+            "label": "Google Veo 2",
+            "href": "/veo-2-prompt-generator/"
+          },
+          {
+            "label": "OpenAI Sora 2",
+            "href": "/sora-2-prompt-generator/"
+          },
+          {
+            "label": "OpenAI Sora 2 Pro",
+            "href": "/sora-2-pro-prompt-generator/"
+          }
+        ],
+        {
+          "label": "Drill melody generator",
+          "href": "/drill-melody-generator/"
+        },
+        {
+          "label": "WAV to MP3 converter",
+          "href": "/wav-to-mp3-converter/"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the Shengshu Vidu Q1 prompt generator free?",
+      "answer": "Yes. The prompt is assembled in your browser from your line and the preset. No account, no upload."
+    },
+    {
+      "question": "Does it generate the video?",
+      "answer": "No. It writes the prompt; you paste it into Vidu Q1 on Shengshu's own site or app."
+    },
+    {
+      "question": "Does Vidu Q1 make sound?",
+      "answer": "Vidu Q1 makes silent video. Add sound in your editor, or in a model that records audio."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Shengshu Vidu Q1 Prompt Generator",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}
