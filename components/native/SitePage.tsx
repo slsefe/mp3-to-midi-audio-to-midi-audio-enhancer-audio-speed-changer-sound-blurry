@@ -11,8 +11,10 @@ import type { PageContent, Route, SiteConfig } from "@/lib/content";
 
 export type NativePageProps = { route: Route; content: PageContent; config: SiteConfig };
 
-export function SitePage({ route, content, config, tool, after }: NativePageProps & { tool?: ReactNode; after?: ReactNode }) {
+export function SitePage({ route, content, config, tool, after, toolVerb }: NativePageProps & { tool?: ReactNode; after?: ReactNode; toolVerb?: string }) {
   const sections = content.sections ?? [];
+  // The tool's anchor; a closing action at the end of the page links back to it.
+  const toolAnchor = route.path === "/" ? "converter" : undefined;
   const [first, ...rest] = sections;
   const faq = content.faq ?? [];
   // Without a tool the intro repeats heroText as its lead; the first section
@@ -63,6 +65,14 @@ export function SitePage({ route, content, config, tool, after }: NativePageProp
           </Section>
         ))}
         {faq.length ? <Section id="faq" title="Questions and answers"><Faq items={faq} /></Section> : null}
+        {tool && toolAnchor ? (
+          <section id="start" className="ss-section ss-lines ss-closing" aria-labelledby="start-title">
+            <div className="ss-container">
+              <h2 id="start-title">Ready to start?</h2>
+              <p className="ss-closing-action"><a className="ss-primary" href={`#${toolAnchor}`}>{toolVerb}</a></p>
+            </div>
+          </section>
+        ) : null}
       </main>
       <SiteFooter config={config} />
     </>
