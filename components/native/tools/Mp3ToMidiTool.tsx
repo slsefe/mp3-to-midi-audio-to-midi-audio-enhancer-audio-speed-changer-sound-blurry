@@ -107,6 +107,7 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
   const limit = formatBytes(MAX_BYTES);
 
   return (
+    <div data-capability="mp3-to-midi" className="ss-tool-wrap">
     <ToolFrame
       id={id}
       label={label}
@@ -164,5 +165,6 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
         }
       }} aria-hidden="true" />
     </ToolFrame>
+    </div>
   );
 }

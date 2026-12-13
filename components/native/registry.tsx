@@ -1,7 +1,7 @@
-"use client";
-
 // Route path → the page's own interior. Tools keep their native component;
 // every other page is the site's own composition of its approved copy.
+// This module stays a server module: its record is read as data by the server
+// renderer, and only its entries (SitePage and the tools) are client components.
 
 import type { ComponentType } from "react";
 import type { NativePageProps } from "./SitePage";
