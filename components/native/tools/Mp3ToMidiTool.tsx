@@ -160,7 +160,7 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
         </div>
       }
       result={
-        <ResultShell state={state}>
+        <ResultShell state={frameState}>
           {state === "error" && error ? (
             <ErrorLine message={error} />
           ) : (

@@ -361,6 +361,3 @@
    navy header, unreadable). Two element names: above a bare `a {}` rule, below any class rule of the site's. The menus
    that open on their own surface keep the site's link colour. */
 header:where(.ss-header) a:where(:not(.ss-primary, .ss-secondary, .ss-header-drop a, .ss-header-drawer a)) { color: inherit; text-decoration: none; }
-
-/* A guide page's calls to action, under its opening answer. */
-.ss-guide-ctas { display: flex; flex-wrap: wrap; gap: var(--space-s); margin-block-start: var(--space-l); }
