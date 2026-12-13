@@ -1,0 +1,95 @@
+{
+  "title": "Contact MP3 To MIDI – Send a Message",
+  "description": "Report a wrong result, ask for a feature, question a charge or request a deletion. The form on this page reaches the site's owner.",
+  "h1": "Contact",
+  "heroText": "Use the form on this page to reach the person who runs this site. Messages arrive straight in the site's own inbox and are read by the owner, not a call centre.",
+  "ctas": [
+    {
+      "label": "Convert a song to MIDI",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into four kinds. The more you include, the faster each one can be answered.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Say which tool you used, the length and format of the file, and what you expected against what you got. A screenshot of the result helps."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Describe the job you were trying to do. That tells us more than a list of buttons."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "Include the email you signed in with and, for a charge, the date and amount. Card details are never needed."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Name the email of your account and what should be removed. You can read what is kept on the [privacy page](/privacy)."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What to expect",
+      "body": "The owner answers messages personally, in the order they arrive. A question about the plans is answered from their terms, which you can also read on the [pricing page](/pricing)."
+    },
+    {
+      "id": "not-covered",
+      "title": "What this site cannot help with",
+      "body": "Some requests are outside what the owner can do.",
+      "items": [
+        {
+          "title": "Recovering an edited file",
+          "body": "Files are handled on your device and are not stored, so a lost download cannot be sent back to you. Run the tool again instead."
+        },
+        {
+          "title": "Rights to a recording",
+          "body": "Questions about who owns a song or a sample go to the people who made it or released it."
+        },
+        {
+          "title": "Other companies' software",
+          "body": "Problems with an editor, a payment card account or a sign-in provider belong with that provider's own support."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "#org",
+        "name": "MP3 To MIDI",
+        "url": "https://site.example/",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "url": "https://site.example/contact/"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "#site",
+        "url": "https://site.example/",
+        "name": "MP3 To MIDI",
+        "publisher": {
+          "@id": "#org"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://site.example/contact/",
+        "name": "Contact",
+        "isPartOf": {
+          "@id": "#site"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "title": "Terms of Service – MP3 To MIDI",
+  "description": "The rules for using this site's tools and paid plans: your content, accounts, billing, renewals, cancellations and refunds.",
+  "h1": "Terms of Service",
+  "heroText": "These terms govern your use of this site and its paid plans. By using a tool or buying a plan you accept them.",
+  "ctas": [
+    {
+      "label": "Go to the converter",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "using-the-site",
+      "title": "Using the site",
+      "body": "The tools are free to use without an account. You may use them for personal and commercial work, including recordings you release or publish.",
+      "items": [
+        {
+          "title": "Fair use",
+          "body": "Do not overload the service, attempt to bypass plan limits, or use the tools to break the law, such as by processing material you have no right to use."
+        },
+        {
+          "title": "Availability",
+          "body": "Tools are provided as they are. Maintenance or a browser change can make one unavailable for a time."
+        },
+        {
+          "title": "Changes",
+          "body": "Features, allowances and these terms may change. The version on this page always applies."
+        }
+      ]
+    },
+    {
+      "id": "accounts-and-plans",
+      "title": "Accounts and paid plans",
+      "body": "A plan needs a Google sign-in and starts paying immediately after checkout.",
+      "items": [
+        {
+          "title": "Introductory price",
+          "body": "New customers pay $4.99 for their first month of Pro, then $9 a month. The offer applies to Pro monthly only."
+        },
+        {
+          "title": "Renewal",
+          "body": "Each plan renews automatically at the end of its billing period until you cancel. Cancel anytime from your account; the plan then runs to the end of the period you already paid for."
+        },
+        {
+          "title": "Allowances",
+          "body": "Monthly use limits differ per plan and are listed on the [pricing page](/pricing). Unused allowance carries over for a limited number of months, as shown there."
+        },
+        {
+          "title": "Refunds",
+          "body": "Charges are refunded under the conditions on the [refund page](/refund/)."
+        }
+      ],
+      "table": {
+        "caption": "Plans and prices",
+        "columns": [
+          "Plan",
+          "Price",
+          "Billed"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Pro",
+              "$9 a month",
+              "Monthly"
+            ]
+          },
+          {
+            "cells": [
+              "Pro",
+              "$90 a year",
+              "Yearly"
+            ]
+          },
+          {
+            "cells": [
+              "Studio",
+              "$19 a month",
+              "Monthly"
+            ]
+          },
+          {
+            "cells": [
+              "Studio",
+              "$180 a year",
+              "Yearly"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-12"
+      }
+    },
+    {
+      "id": "your-content",
+      "title": "Your content",
+      "body": "You keep all rights to the audio you process and the files you download.",
+      "items": [
+        {
+          "title": "Your responsibility",
+          "body": "You must have the right to use every recording you load, including the consent of performers and the permission of rights holders for songs you did not make."
+        },
+        {
+          "title": "No ownership by the site",
+          "body": "The site claims no rights over your recordings or results and stores none of the audio itself. See the [privacy policy](/privacy)."
+        }
+      ]
+    },
+    {
+      "id": "disclaimers",
+      "title": "Disclaimers and liability",
+      "body": "Results are produced automatically and may contain errors, such as wrong or missing notes.",
+      "items": [
+        {
+          "title": "No warranty",
+          "body": "The tools are offered without warranties of any kind, express or implied, including fitness for a particular purpose."
+        },
+        {
+          "title": "Limit of liability",
+          "body": "To the extent the law allows, the site's liability is limited to the amount you paid for your plan in the twelve months before the claim."
+        },
+        {
+          "title": "Independent site",
+          "body": "This site is independent and is not affiliated with Google, Stripe, or the makers of any audio format or editing software named on its pages."
+        }
+      ]
+    },
+    {
+      "id": "closing-note",
+      "title": "Questions about these terms",
+      "body": "Ask through the form on the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "#org",
+        "name": "MP3 To MIDI",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "#site",
+        "url": "https://site.example/",
+        "name": "MP3 To MIDI",
+        "publisher": {
+          "@id": "#org"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://site.example/terms/",
+        "name": "Terms of Service",
+        "isPartOf": {
+          "@id": "#site"
+        }
+      }
+    ]
+  }
+}

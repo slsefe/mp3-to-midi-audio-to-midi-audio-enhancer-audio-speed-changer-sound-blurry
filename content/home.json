@@ -1,0 +1,129 @@
+{
+  "title": "MP3 To MIDI – Free Online Converter, No Sign-Up",
+  "description": "Convert an MP3 to a MIDI file free, with no sign-up. Notes are found in your browser, so your song is never uploaded. Listen, then download.",
+  "h1": "MP3 To MIDI",
+  "heroText": "This free MP3 to MIDI converter turns a song into notes you can edit. Drop a file and get a MIDI file back with no account, because the conversion runs in your browser and nothing is uploaded. Listen to the result before you download it.",
+  "ctas": [
+    {
+      "label": "Convert my MP3",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the Pro plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Four steps take you from a finished song to notes in your software. Each one happens on this page.",
+      "steps": [
+        {
+          "title": "Drop your song",
+          "body": "Drag an MP3 onto the page or pick it from your device. Convert the whole file, or select only the verse or riff you need on its waveform."
+        },
+        {
+          "title": "The notes are found on your device",
+          "body": "An open-source note-recognition model [published by Spotify's researchers](https://engineering.atspotify.com/2022/6/meet-basic-pitch) listens for each pitch and when it starts and stops. Your audio never leaves your computer."
+        },
+        {
+          "title": "Check it by ear",
+          "body": "The result opens as a piano roll: time runs left to right and pitch runs bottom to top. Press play to hear the detected notes and compare them with the original."
+        },
+        {
+          "title": "Download the MIDI file",
+          "body": "Save a single-track Standard MIDI File. It opens in any DAW or notation program that imports .mid files."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What to expect",
+      "body": "The free conversion gives you one honest track, and it is stronger on some material than on others. Know these limits before you start.",
+      "items": [
+        {
+          "title": "Everything lands on one track",
+          "body": "Notes from every instrument are written into a single MIDI track. The Pro plan separates a song into vocals, drums, bass and other and gives each its own [track in one file](/pricing/)."
+        },
+        {
+          "title": "Dense mixes lose detail",
+          "body": "A full band with reverb and overlapping parts gives messier notes than a clean recording of one instrument. Try a short section first."
+        },
+        {
+          "title": "Drums are not notated",
+          "body": "The model follows pitched notes. Percussion can appear as stray low notes, which you delete in your DAW."
+        }
+      ]
+    },
+    {
+      "id": "use-the-notes",
+      "title": "Put the notes to work",
+      "body": "A transcription is a starting point. These are the usual next steps once the file is saved.",
+      "items": [
+        {
+          "title": "Fix the odd wrong note",
+          "body": "Open the file in your DAW and drag any note that sits a semitone off. Editing MIDI tracks takes seconds where writing them by hand takes an evening."
+        },
+        {
+          "title": "Learn a part slowly",
+          "body": "Load the original recording into the [audio speed changer](/audio-speed-changer/) to hear a fast passage at half speed while the pitch stays put."
+        },
+        {
+          "title": "Start from a cleaner recording",
+          "body": "A noisy voice memo transcribes better after the [audio enhancer](/audio-enhancer/) removes noise and evens out the loudness."
+        },
+        {
+          "title": "Need an idea, not a transcription",
+          "body": "The [random melody generator](/random-melody-generator/) writes a new tune and saves it as a MIDI file."
+        }
+      ]
+    },
+    {
+      "id": "start-now",
+      "title": "Convert your MP3 now",
+      "body": "The tool at the top of this page is ready for your file. Convert my MP3 now."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a MIDI file?",
+      "answer": "A MIDI file stores notes as data: which pitch started when and how long it held. It holds no sound, so your software plays it with whatever instrument you choose. Standard MIDI Files come in a single-track kind and a multi-track kind; the free conversion here writes the single-track one, as [McGill University's overview](https://caml.music.mcgill.ca/~gary/306/week9/smf.html) explains."
+    },
+    {
+      "question": "Can Audacity convert MP3 to MIDI?",
+      "answer": "No. Audacity records and edits sound; it has no way to find notes in a recording, and its [manual's export page](https://www.audacityteam.org/manual/menu-bar/export-menu) lists the MIDI export as not yet enabled. To get notes from an MP3 you need a note-recognition tool such as this one."
+    },
+    {
+      "question": "Does it produce sheet music?",
+      "answer": "No. You get a MIDI file, not a score. Import the file into a notation program and it will lay the notes out on staves, which you then tidy up."
+    },
+    {
+      "question": "Does it hear chords?",
+      "answer": "Yes. The model performs polyphonic transcription, so several notes sounding at once are written as a chord rather than as a single line."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can Audacity convert MP3 to MIDI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Audacity records and edits sound; it has no way to find notes in a recording, and its manual's export page lists the MIDI export as not yet enabled. To get notes from an MP3 you need a note-recognition tool such as this one."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

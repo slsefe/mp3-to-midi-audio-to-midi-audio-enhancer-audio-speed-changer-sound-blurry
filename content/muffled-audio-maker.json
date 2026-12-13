@@ -1,0 +1,154 @@
+{
+  "title": "Muffled Audio Maker – Make Any Sound Muffled Online, Free",
+  "description": "Free muffled audio maker in your browser. Low-pass filter with cutoff and intensity, live preview, download as MP3 or WAV. No sign-up, nothing uploaded.",
+  "h1": "Muffled Audio Maker",
+  "heroText": "Drop an audio file and this free muffled audio maker softens it in your browser: a low-pass filter thins out the high frequencies, you hear the result live, and you download it as MP3 or WAV. No sign-up, and the file never leaves your device.",
+  "ctas": [
+    {
+      "label": "Download my muffled audio",
+      "href": "/muffled-audio-maker/",
+      "primary": true
+    },
+    {
+      "label": "See the Pro plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "The whole job takes three steps and runs on your device, so a long file costs no upload time.",
+      "steps": [
+        {
+          "title": "Add your audio",
+          "body": "Drop a file on the tool or select one from your device. Voice recordings, music and sound effects all work."
+        },
+        {
+          "title": "Set the muffle",
+          "body": "Choose a preset or move the cutoff point, where the highs start to fade, and set how strongly it is applied. Hear each change at once."
+        },
+        {
+          "title": "Download",
+          "body": "Save the result as MP3 to share, or as WAV to keep full quality for a DAW such as Reaper, Ableton Live or Audacity."
+        }
+      ]
+    },
+    {
+      "id": "why-it-sounds-muffled",
+      "title": "Why it sounds muffled",
+      "body": "Muffling is a physics effect you already know, and one filter reproduces it. A [low-pass filter](https://en.wikipedia.org/wiki/Low-pass_filter) lets frequencies below a chosen cutoff through and weakens everything above it, and that is what a wall, a door or an old speaker does to sound.",
+      "items": [
+        {
+          "title": "High cutoff",
+          "body": "Only the very top of the sound is softened. Speech stays clear and just loses its edge."
+        },
+        {
+          "title": "Low cutoff",
+          "body": "Most highs are gone. Words blur together and the clip sounds like it is playing in another room."
+        },
+        {
+          "title": "Intensity",
+          "body": "Blends the filtered signal with the original, so the effect can be slight or total at the same cutoff point."
+        }
+      ]
+    },
+    {
+      "id": "what-people-use-it-for",
+      "title": "What people use it for",
+      "body": "The same effect solves different jobs depending on what you feed it.",
+      "items": [
+        {
+          "title": "Voice through a wall",
+          "body": "Dialogue or a phone call that a character overhears from the next room, common in short films and audio dramas."
+        },
+        {
+          "title": "Flashback and memory scenes",
+          "body": "Old dialogue that should feel distant rather than sharp."
+        },
+        {
+          "title": "Music from another room",
+          "body": "A party or a gig heard from outside, without moving the recording position."
+        },
+        {
+          "title": "Lo-fi and vintage texture",
+          "body": "Drums or samples with the bright edge taken off."
+        }
+      ]
+    },
+    {
+      "id": "getting-the-sound-right",
+      "title": "Getting the sound right",
+      "body": "Small choices at the start save a second export.",
+      "items": [
+        {
+          "title": "Start from a clean recording",
+          "body": "Noise and hiss are mostly high frequency, so the filter removes them too. A noisy input can end up quieter than expected."
+        },
+        {
+          "title": "Muffle before you add reverb",
+          "body": "The effect sits more naturally when it comes first in the chain."
+        },
+        {
+          "title": "Test on a phone speaker",
+          "body": "Small speakers carry few lows, so check that the result is still audible there."
+        },
+        {
+          "title": "Keep the original",
+          "body": "Downloads are new files; the file you added is never changed."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Finish the clip",
+      "body": "A muffled clip is often one piece of a job. If it now runs at the wrong pace, the [audio speed changer](/audio-speed-changer/) makes it faster or slower without moving its pitch. If a noisy take needs to be clearer rather than duller, use the [audio enhancer](/audio-enhancer/). To work with the notes instead of the sound, the [MP3 to MIDI converter](/) runs note detection with the Basic Pitch model and gives you a MIDI file."
+    },
+    {
+      "id": "start-now",
+      "title": "Muffle your audio now",
+      "body": "Add a file and hear the result in seconds."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the muffled audio maker free?",
+      "answer": "Yes. Making and downloading muffled audio is free, with no account needed. The paid plans on the [pricing page](/pricing/) are for the multi-track song separation, not for this tool."
+    },
+    {
+      "question": "What file types can I use?",
+      "answer": "Common audio formats such as MP3, WAV, M4A, OGG and FLAC load straight in. The download is MP3 or WAV."
+    },
+    {
+      "question": "Will my file be uploaded?",
+      "answer": "No. The filter runs in your browser on your own device, so the audio is not sent to a server. A recent browser such as Chrome, Edge, Firefox or Safari is all it needs."
+    },
+    {
+      "question": "Why does my voice sound quiet after muffling?",
+      "answer": "Consonants like s and t carry most of speech's energy in the high frequencies, and the filter removes those. Raise the cutoff point or lower the intensity to bring some of them back."
+    },
+    {
+      "question": "What is the difference between muffled and slowed audio?",
+      "answer": "Muffled means the high frequencies are removed. Slowed means the clip plays for longer. To do both, muffle it here, then run the file through the [audio speed changer](/audio-speed-changer/)."
+    },
+    {
+      "question": "Can I use the result in my video or podcast?",
+      "answer": "Yes. The download is a normal audio file you can place on the timeline of any editor. You are responsible for having the rights to the audio you start from."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Muffled Audio Maker",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Any",
+    "url": "https://site.example/muffled-audio-maker/",
+    "description": "Free browser tool that makes audio sound muffled with a low-pass filter, live preview and MP3 or WAV download.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}
