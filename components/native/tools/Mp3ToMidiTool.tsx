@@ -49,12 +49,14 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
       source.focusInput();
       return;
     }
-    if (!source.audio) {
+    // A click that lands while the file is still decoding waits for it instead of failing.
+    const ready = source.audio ?? (await source.whenDecoded());
+    if (!ready) {
       setError(source.error ?? t.readError);
       setState("error");
       return;
     }
-    const audio = source.audio;
+    const audio = ready;
     let start = 0;
     let end = audio.duration;
     if (mode === "selection") {
