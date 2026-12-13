@@ -7,8 +7,6 @@ import { useRef, useState } from "react";
 import { Field, Fields, ToolFrame } from "@/components/Layout";
 import { transcribe } from "@/lib/audio/transcribe";
 import { writeMidi, type Note } from "@/lib/audio/midi";
-import { capabilityRunners, MP3_TO_MIDI_BPM, type Mp3ToMidiRun, type Mp3ToMidiValues, type Mp3ToMidiContext } from "@/lib/capabilities";
-import type { CapabilityValue } from "@/lib/capability-runtime";
 import { renderNotesToWav } from "@/lib/audio/synth";
 import { silentBed } from "@/lib/audio/effects";
 import { encodeWav } from "@/lib/audio/wav";
@@ -75,28 +73,12 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
     setState("working");
     setPercent(4);
     const name = baseName(source.file.name);
+    let found: Note[] = [];
+    let length = 0;
     try {
-      // The capability runner does the transcription; without one, the same steps run here.
-      let found: Note[];
-      let length: number;
-      let file: Uint8Array;
-      const runner = capabilityRunners["mp3-to-midi"];
-      if (runner) {
-        // The file is already decoded by the source; the runner takes it instead of decoding again.
-        const values: Mp3ToMidiValues = { source: source.file, audio };
-        const context: Mp3ToMidiContext = { params: { part: mode, start, end }, onProgress: (p: number) => setPercent(4 + Math.round(p * 88)) };
-        const result = (await runner(
-          values as unknown as Record<string, CapabilityValue>,
-          context,
-        )) as Mp3ToMidiRun;
-        if (result.file?.url) URL.revokeObjectURL(result.file.url);
-        if (result.status !== "success" || !result.notes || !result.midi) throw new Error(result.message ?? "transcribe");
-        found = result.notes;
-        length = result.seconds ?? audio.duration;
-        file = result.midi;
-      } else {
+      {
         let span = 0;
-        found = [];
+
         if (audio.empty || audio.mono.length === 0) {
           await new Promise((resolve) => setTimeout(resolve, 30));
         } else {
@@ -107,9 +89,9 @@ export default function Mp3ToMidiTool({ t, id = "mp3-to-midi", label, variant = 
           found = result.notes.map((note) => ({ ...note, start: note.start + start, end: note.end + start }));
           span = result.seconds;
         }
-        file = writeMidi(found, MP3_TO_MIDI_BPM);
         length = mode === "selection" ? end - start : span || audio.duration;
       }
+      const file = writeMidi(found, 120);
       const bed = audio.channels.length ? silentBed(audio.sampleRate, 0.5) : undefined;
       const wav = bed && found.length === 0 ? encodeWav(bed, audio.sampleRate) : renderNotesToWav(found.map(toMidi), Math.max(length, 0.5), t.notes);
       setNotes(found);

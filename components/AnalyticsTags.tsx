@@ -16,7 +16,7 @@ function addScript(src: string, attrs?: Record<string, string>) {
 export default function AnalyticsTags() {
   useEffect(() => {
     if (process.env.NEXT_PUBLIC_BUILD_ENV !== "production") return;
-    const tags = (siteConfig.analyticsTags ?? {}) as Tags;
+    const tags = ((siteConfig as { analyticsTags?: Tags }).analyticsTags ?? {}) as Tags;
     const w = window as unknown as Record<string, any>;
     if (tags.ga4) {
       w.dataLayer = w.dataLayer || [];

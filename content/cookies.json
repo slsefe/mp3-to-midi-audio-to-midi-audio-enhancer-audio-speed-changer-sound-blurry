@@ -1,33 +1,25 @@
 {
-  "title": "Cookies | MP3 To MIDI",
-  "description": "The cookies MP3 To MIDI sets: one keeps you signed in, one remembers your choices. Nothing is set for advertising and no third party tracks you.",
-  "h1": "Cookies",
-  "heroText": "This site sets very few cookies. This page lists each one and why it exists.",
+  "title": "Cookie Policy — MP3 To MIDI, Audio To MIDI & Audio Enhancer",
+  "description": "Cookie Policy for MP3 To MIDI，Audio To MIDI，Audio Enhancer、Audio Speed Changer，Sound Blurry（声音变模糊）: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for MP3 To MIDI，Audio To MIDI，Audio Enhancer、Audio Speed Changer，Sound Blurry（声音变模糊）. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "list",
-      "title": "Cookies this site sets",
-      "body": "There are no advertising cookies and no third-party trackers on any tool page.",
-      "items": [
-        {
-          "title": "Sign-in cookie",
-          "body": "Keeps you signed in after you buy a plan. It is set only when you sign in."
-        },
-        {
-          "title": "Preference cookie",
-          "body": "Remembers choices such as the playback mode you last used. It is set when you change a setting."
-        }
-      ]
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "controls",
-      "title": "Managing cookies",
-      "body": "You can block or delete these cookies in your browser settings. Blocking the sign-in cookie logs you out; the free tools keep working. Questions go through the [contact page](/contact/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-13"
   }
 }

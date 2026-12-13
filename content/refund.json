@@ -1,40 +1,25 @@
 {
-  "title": "Refund Policy | MP3 To MIDI",
-  "description": "How refunds work at MP3 To MIDI: subscriptions cancel to the end of the paid period, how unused pack credits are treated, and how to ask.",
-  "h1": "Refund policy",
-  "heroText": "This page explains what happens when you cancel a plan or ask for your money back. Prices are on the [pricing page](/pricing/).",
+  "title": "Refund Policy — MP3 To MIDI, Audio To MIDI & Audio Enhancer",
+  "description": "Refund Policy for MP3 To MIDI，Audio To MIDI，Audio Enhancer、Audio Speed Changer，Sound Blurry（声音变模糊）: data practices, commitments, and how to reach the operator.",
+  "h1": "Refund Policy",
+  "heroText": "This page states the refund policy for MP3 To MIDI，Audio To MIDI，Audio Enhancer、Audio Speed Changer，Sound Blurry（声音变模糊）. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cancel",
-      "title": "Cancelling a subscription",
-      "body": "Cancel any time from your account. The plan stays active to the end of the period you paid for, and it does not renew.",
-      "items": [
-        {
-          "title": "After the paid period",
-          "body": "Once the period you paid for ends, the plan stops and no further charge is made."
-        }
-      ]
+      "id": "refund",
+      "title": "Refund",
+      "body": "This site does not sell goods or process payments directly; no purchase-related refund situations arise."
     },
     {
-      "id": "refunds",
-      "title": "Asking for a refund",
-      "body": "A separation that failed and was never completed is refunded. Ask through the form on the [contact page](/contact/) with the date and your plan.",
-      "items": [
-        {
-          "title": "The 5-Song Pack",
-          "body": "Credits you have not used yet are refunded when you ask within the withdrawal period your country's law gives you; used credits are not."
-        }
-      ]
-    },
-    {
-      "id": "law",
-      "title": "Your statutory rights",
-      "body": "Nothing here limits rights the law of your country gives you."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "dateModified": "2026-12-13"
   }
 }
