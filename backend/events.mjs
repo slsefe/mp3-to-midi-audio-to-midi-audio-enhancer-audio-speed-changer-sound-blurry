@@ -17,13 +17,16 @@ export async function handleEvents(request, env) {
   const list = Array.isArray(body) ? body : Array.isArray(body?.events) ? body.events : [body];
   if (list.length === 0 || list.length > 50) return json(400, { ok: false, error: "Send between 1 and 50 events." });
   const now = new Date();
+  // P27: every stored event names the environment it came from, so the sync
+  // to the platform's event endpoint carries "environment" on every send path.
+  const environment = env.SHIPSITE_ENVIRONMENT === "preview" ? "preview" : "production";
   const rows = [];
   for (const item of list) {
     const name = String(item?.name ?? "").trim().slice(0, 100);
     if (!name) return json(400, { ok: false, error: "An event needs a name." });
     if (RESERVED.has(name)) return json(400, { ok: false, error: `${name} is recorded by the site's checkout, not by the page.` });
     const path = String(item?.path ?? "/").trim().slice(0, 500) || "/";
-    const props = JSON.stringify(item?.props && typeof item.props === "object" ? item.props : {});
+    const props = JSON.stringify({ ...(item?.props && typeof item.props === "object" ? item.props : {}), environment });
     const occurred = new Date(item?.occurred_at ?? now.toISOString());
     const occurredAt = Number.isNaN(occurred.getTime()) ? now.toISOString() : occurred.toISOString();
     rows.push(["evt_" + hex(8), name, path, props, occurredAt, now.toISOString()]);

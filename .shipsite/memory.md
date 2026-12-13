@@ -18,6 +18,7 @@ _(none yet)_
 - 2026-12-12 · 关键词数据（2026-12-12 提供）：mp3 to midi 月搜索 5.4K、KD 28；audio to midi 4.4K、KD 27；Audio Enhancer 全球 57K、美国 3.6K、KD 69，搜索最多的国家是印度。Audio Speed Changer 和 Sound Blurry（声音变模糊）暂无数据。 — why: 本工作区没有接关键词搜索量工具，这些数字是手工查的，后续调研、选题和页面规划应以它为准，不要再写"未测量"。 (from dijiang:turn_db4d251da7af4c89aaa1)
 
 ## Open issues
+- 2026-12-13 · MP3 To MIDI 设计契约（卷帘日光）已通过 check_design；首页首屏草稿已写成（深橄榄炭底、黄色音符条卷帘、三种听法），但站长 Cloudflare 浏览器额度用尽，至今没有任何渲染图。下一轮只需渲染一次核对，不要重做设计或重写草稿。 — why: 连续多轮因 daily_allowance_spent 无法渲染；缺少渲染证据不是改设计的理由。 (from run_230929a4-aaf-design)
 - 2026-12-13 · MP3 To MIDI 设计契约（卷帘日光）已通过，方向不要改；首页首屏只是尚未渲染核对（浏览器额度用尽），新额度下渲染一次即可。 — why: Folds m1qf4y and m1jyc6: no rendering evidence yet, and that is not a reason to redo the design. (from run_dac6d8a0-c26)
 - 2026-12-13 · MP3 To MIDI 设计契约（卷帘日光）已通过 check_design 并被持有；首页首屏仍未渲染（站长浏览器额度用尽），方向已确认，下一轮只需在新额度下渲染一次核对。 — why: 两轮以上没有渲染证据；契约已过，渲染不是重做设计的理由。 (from run_3958e858-734-design)
 
